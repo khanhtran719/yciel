@@ -1,0 +1,257 @@
+{
+  "task": "full-review-2",
+  "set": "set-02",
+  "date": "2026-12-09",
+  "reviewer": "Một critic Codex độc lập với người viết, thực hiện cả S3 và S4.",
+  "model_requested": "gpt-6.2-astra",
+  "reasoning_effort_requested": "high",
+  "requested_configuration": "gpt-6.2-astra/high",
+  "model_actual": "UNKNOWN",
+  "reasoning_effort_actual": "UNKNOWN",
+  "input_delivery": "preloaded_full_text_with_line_numbers",
+  "full_read": true,
+  "inputs": [
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-02/brief.md",
+      "sha256": "6ea27bdbc00be7ed9f8651b2a1a71c326133eb292ca9867b0d84a8c7618dd8fd",
+      "ranges_read": [
+        [
+          1,
+          9
+        ]
+      ],
+      "full_read": true,
+      "content_read_via": "inline",
+      "hash_basis": "local_file_bytes"
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-02/V9641.md",
+      "sha256": "71d723f06e8d0a729032fbe96e0a7985f9d2ade4ece08c17460085c60d3475a2",
+      "ranges_read": [
+        [
+          1,
+          40
+        ],
+        [
+          41,
+          80
+        ],
+        [
+          81,
+          95
+        ]
+      ],
+      "full_read": true,
+      "content_read_via": "inline",
+      "hash_basis": "local_file_bytes"
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-02/V4108.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "ranges_read": [
+        [
+          1,
+          40
+        ],
+        [
+          41,
+          80
+        ],
+        [
+          81,
+          116
+        ]
+      ],
+      "full_read": true,
+      "content_read_via": "inline",
+      "hash_basis": "local_file_bytes"
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-02/V7335.md",
+      "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+      "ranges_read": [
+        [
+          1,
+          40
+        ],
+        [
+          41,
+          80
+        ],
+        [
+          81,
+          118
+        ]
+      ],
+      "full_read": true,
+      "content_read_via": "inline",
+      "hash_basis": "local_file_bytes"
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-02/source-context.md",
+      "sha256": "9ee602bddc6a78e1bf1dab0bd7f75eb979536324a6d6e8bfaf9379d969a976fc",
+      "ranges_read": [
+        [
+          1,
+          15
+        ]
+      ],
+      "full_read": true,
+      "content_read_via": "inline",
+      "hash_basis": "local_file_bytes"
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-02/simulation-oracle.md",
+      "sha256": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25",
+      "ranges_read": [
+        [
+          1,
+          20
+        ]
+      ],
+      "full_read": true,
+      "content_read_via": "inline",
+      "hash_basis": "local_file_bytes"
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-02/packaging-common.md",
+      "sha256": "1e6cd047f4e54d6c89eae857a99eb4785b5b00bab6d2cf6bcf2d0f56791a81ce",
+      "ranges_read": [
+        [
+          1,
+          7
+        ]
+      ],
+      "full_read": true,
+      "content_read_via": "inline",
+      "hash_basis": "local_file_bytes"
+    },
+    {
+      "path": "skills/narrative-editorial-review/SKILL.md",
+      "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "ranges_read": [
+        [
+          1,
+          30
+        ]
+      ],
+      "full_read": true,
+      "content_read_via": "inline",
+      "hash_basis": "local_file_bytes"
+    },
+    {
+      "path": "skills/narrative-integrity-audit/SKILL.md",
+      "sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+      "ranges_read": [
+        [
+          1,
+          30
+        ]
+      ],
+      "full_read": true,
+      "content_read_via": "inline",
+      "hash_basis": "local_file_bytes"
+    },
+    {
+      "path": "benchmarks/narrative-quality-rubric.md",
+      "sha256": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+      "ranges_read": [
+        [
+          1,
+          40
+        ],
+        [
+          41,
+          80
+        ],
+        [
+          81,
+          120
+        ],
+        [
+          121,
+          160
+        ],
+        [
+          161,
+          185
+        ]
+      ],
+      "full_read": true,
+      "content_read_via": "inline",
+      "hash_basis": "local_file_bytes"
+    },
+    {
+      "path": "benchmarks/script-quality-rubric.md",
+      "sha256": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29",
+      "ranges_read": [
+        [
+          1,
+          40
+        ],
+        [
+          41,
+          56
+        ]
+      ],
+      "full_read": true,
+      "content_read_via": "inline",
+      "hash_basis": "local_file_bytes"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-plan.md",
+      "sha256": "d2f33e6b402511d04789f053a064bf8c28c9aa88043d2f4a69d36baea741ba61",
+      "ranges_read": [
+        [
+          1,
+          26
+        ]
+      ],
+      "full_read": true,
+      "content_read_via": "inline",
+      "hash_basis": "local_file_bytes"
+    },
+    {
+      "path": "research/youtube-content-optimization/sources/calibration-preregistration.md",
+      "sha256": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+      "ranges_read": [
+        [
+          1,
+          11
+        ]
+      ],
+      "full_read": true,
+      "content_read_via": "inline",
+      "hash_basis": "local_file_bytes"
+    }
+  ],
+  "script_order": [
+    "V9641",
+    "V4108",
+    "V7335"
+  ],
+  "conditions_accessed": false,
+  "author_identity": "UNKNOWN",
+  "source_pages_directly_read": false,
+  "source_evidence": "Kế thừa source-context; kiểm bằng simulation-oracle chỉ trong mô phỏng.",
+  "execution": "Đọc nội dung qua các khối inline. Công cụ cục bộ đối chiếu SHA và số dòng, đếm đơn vị ước tính thời lượng, lưu và kiểm hồ sơ. Một critic, không có phiên Codex khác.",
+  "benchmark_comparison": "NOT_RUN",
+  "listener_test": "NOT_RUN",
+  "CTR": "UNKNOWN",
+  "retention": "UNKNOWN",
+  "recall": "UNKNOWN",
+  "agreement": "Không ước lượng từ một critic.",
+  "validation": {
+    "ratings_rows": 99,
+    "dimensions_per_variant": 33,
+    "weights_anchors_ne_arithmetic": "PASS",
+    "critical_gates_per_variant": 8
+  },
+  "output_hash_algorithm": "SHA-256",
+  "output_hashes": {
+    "ratings.csv": "914eef285e980322fbf2f0b476750d85a7309569dbaf45842879217fbf6e4c31",
+    "Review.md": "9ba7352556e4419e806b79949ab12390216bdf281f48560ee4dbe0f6d3e49314",
+    "Preferences.json": "546b72cef596205c9e6704f7ec9956d18953bac453b801ae496b4d677ac0eaa4"
+  },
+  "lock_scope": "SHA256SUMS khóa ba đầu ra nội dung và Receipt.json. Manifest không tự băm."
+}

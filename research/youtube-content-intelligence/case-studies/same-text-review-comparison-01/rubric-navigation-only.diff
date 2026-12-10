@@ -1,0 +1,11 @@
+--- Historical reviewer rubric
++++ YCIEL pilot rubric
+@@ -171,7 +171,7 @@
+ 
+ Ghi một dòng mỗi chiều: ID; mức neo; điểm có trọng số; locator evidence; counterevidence hoặc lý do chưa lên mức kế; confidence định tính. Thêm: tổng hoặc NE; brief compliance; critical status riêng; ít nhất hai điểm mạnh, hai hạn chế thật có locator (nếu không thấy đủ, nói không thấy, không tạo lỗi); tỷ lệ/đoạn exposition theo quy tắc được nêu nếu dùng; khả năng reviewer đoán condition và lý do **sau khi đã khóa điểm**.
+ 
+-Khi hai reviewer bất đồng, giữ raw score của từng người. Có thể báo trung bình mô tả cùng range nhưng không dùng trung bình để che CF/HOLD hoặc coi là verdict thống kê. Không sửa rubric theo output experiment chính. Calibration record nằm ở [protocol](calibration/protocol.md); bản này chỉ được gọi frozen khi coordinator lưu hash/time và disposition trước generation.
++Khi hai reviewer bất đồng, giữ raw score của từng người. Có thể báo trung bình mô tả cùng range nhưng không dùng trung bình để che CF/HOLD hoặc coi là verdict thống kê. Không sửa rubric theo output experiment chính. Calibration record nằm ở protocol (hồ sơ calibration ngoài gói này); bản này chỉ được gọi frozen khi coordinator lưu hash/time và disposition trước generation.
+ 
+ ## Làm rõ cách áp dụng từ calibration — candidate revision 1
+ 

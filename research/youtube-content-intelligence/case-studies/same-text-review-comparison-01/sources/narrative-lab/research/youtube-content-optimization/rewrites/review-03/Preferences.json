@@ -1,0 +1,13 @@
+{
+  "preferred": [
+    "V6817"
+  ],
+  "decision": "prefer",
+  "reason": "Tấm ảnh thay lời nhờ ở L5–7, cách Mai đọc chữ “thôi” ở L55 và lần Vân chịu đợi báo giá ở L89 cho thấy hai người đã học được cách giữ tình bạn khi không còn chung một bàn làm việc.",
+  "tradeoffs": [
+    "V3094 định vị cuối năm 2024 trực tiếp ở L9 và đặt hai ước muốn nghề cạnh nhau ngay L19–21.",
+    "V5286 nối lời hứa lúc dọn phòng với khoảng cách bảy năm ở L7–9, nhưng người nghe phải đổi mốc lần nữa ở L13.",
+    "V6817 dành phần đầu dài cho Vân rồi mới quay về 2015 với Mai ở L39; cuộc trò chuyện L77 phải mang cả hai lần lỡ hẹn."
+  ],
+  "material_blockers": []
+}

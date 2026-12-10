@@ -1,0 +1,21 @@
+claim_id,claim,classification,source_url,boundary
+C01,"Recommendation nhiều tín hiệu, khác nhau theo bề mặt",OFFICIAL_CONFIRMED,https://support.google.com/youtube/answer/16089387?hl=en,Không có trọng số công khai
+C02,CTR cao đảm bảo phân phối rộng,CONTRADICTED,https://support.google.com/youtube/answer/7628154?hl=en,Audience mix và đối thủ cùng ảnh hưởng
+C03,Có retention công khai của đối thủ,CONTRADICTED,https://developers.google.com/youtube/analytics/reference/reports/query,Owner authorization bắt buộc
+C04,Early views có ích cho dự báo sau phát hành,EMPIRICALLY_SUPPORTED,https://arxiv.org/abs/0811.0405,Không chuyển sang script-only
+C05,Script-only dự báo chính xác views,UNSUPPORTED,https://arxiv.org/abs/0811.0405,Chưa có validation phù hợp trong review
+C06,LLM có human alignment ở một số benchmark,PARTIALLY_SUPPORTED,https://arxiv.org/abs/2306.05685,"Phụ thuộc ties, model, domain"
+C07,Nhiều AI judge đồng nghĩa bằng chứng độc lập,UNSUPPORTED,https://arxiv.org/abs/2306.05685,Shared bias; không độc lập nguồn
+C08,Information gap có thể hữu ích cho hook,INDUSTRY_HYPOTHESIS,https://doi.org/10.1037/0033-2909.116.1.75,Cần thử nghiệm video Việt
+C09,CTR bằng tổng views chia impressions,CONTRADICTED,https://support.google.com/youtube/answer/7628154?hl=en,Sai mẫu số/tập views
+C10,Native A/B title-thumbnail tối ưu watch time,OFFICIAL_CONFIRMED,https://support.google.com/youtube/answer/13861714?hl=en,Có eligibility và inconclusive
+C11,search.list luôn tốn 100 units pool chung,CONTRADICTED,https://developers.google.com/youtube/v3/determine_quota_cost,2026 bucket riêng: 100 calls/ngày mặc định
+C12,API không có impressions/CTR ở đâu cả,CONTRADICTED,https://developers.google.com/youtube/analytics/revision_history,Reporting reach reports từ 15/01/2026
+C13,API key cho quyền derived metrics và lưu 36 tháng,CONTRADICTED,https://developers.google.com/youtube/terms/revision-history,Cần audited analytics use case được chấp thuận
+C14,Trends API public cho mọi developer,CONTRADICTED,https://developers.google.com/search/apis/trends,Trang hiện tại vẫn alpha/application
+C15,Trends API có YouTube Search property,UNKNOWN,https://developers.google.com/search/apis/trends,Tài liệu công khai chưa xác nhận
+C16,Trends là số search tuyệt đối,CONTRADICTED,https://developers.google.com/search/blog/2025/07/trends-api,Consistently scaled vẫn relative
+C17,Views giữ nguyên định nghĩa qua các năm,CONTRADICTED,https://developers.google.com/youtube/v3/revision_history,Shorts 2025; first-frame/co-views 2026
+C18,Judge có bias vị trí/độ dài trong benchmark,EMPIRICALLY_SUPPORTED,https://arxiv.org/abs/2404.04475,Đo lại trên tiếng Việt
+C19,Retention drop chứng minh lỗi script,UNSUPPORTED,https://support.google.com/youtube/answer/9314415?hl=en,Không loại được confounders
+C20,Derived amendment tự cấp quyền AI training,UNKNOWN,https://developers.google.com/youtube/terms/derived-metrics-policy,Không có blanket grant được xác minh

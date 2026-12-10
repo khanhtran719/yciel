@@ -1,0 +1,252 @@
+{
+  "artifact": "B002-v2",
+  "checked_at": "2026-12-10T21:26:18.675173+07:00",
+  "paths_relative_to": "this directory",
+  "actor": "current coordinator/author session",
+  "independence": "SELF_REVIEW",
+  "scope": "Static preservation, revision boundaries, fictional ledger arithmetic, text counts and local links. Semantic self-review is in revision-note.md.",
+  "checks": [
+    {
+      "check": "frozen_artifact_hashes",
+      "status": "PASS",
+      "details": {
+        "baseline_scripts": {
+          "files_checked": 9,
+          "mismatches": []
+        },
+        "reference_artifacts": {
+          "files_checked": 33,
+          "mismatches": []
+        },
+        "commission": {
+          "files_checked": 1,
+          "mismatches": []
+        },
+        "stage_a": {
+          "files_checked": 38,
+          "mismatches": []
+        }
+      }
+    },
+    {
+      "check": "prior_ai_review_preserved",
+      "status": "PASS",
+      "details": {
+        "files_checked": 10,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "revision_boundaries",
+      "status": "PASS",
+      "details": {
+        "changed_sections": [
+          "C2",
+          "C7"
+        ],
+        "unchanged_sections": [
+          "header",
+          "C1",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C8"
+        ],
+        "first_two_c7_paragraphs_unchanged": true,
+        "source_sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+        "revision_sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71"
+      }
+    },
+    {
+      "check": "simulation_arithmetic",
+      "status": "PASS",
+      "details": {
+        "unit": "million VND",
+        "period": "one fictional 2024 project",
+        "oracle": "../../../../../projects/YT-EXP-002/financial-simulation.md",
+        "oracle_rows_read": 10,
+        "each_cash_transition_matches": true,
+        "observed": {
+          "initial_capital": 120,
+          "thursday_cash": 28,
+          "friday_after_worker_payment": 44,
+          "friday_closing_cash": 2,
+          "monday_receipt": 220,
+          "monday_closing_cash": 222,
+          "total_customer_receipts": 1222,
+          "total_payments": 1110,
+          "total_incurred_cost": 1110,
+          "final_cash": 232,
+          "project_difference_before_tax_and_owner_labor": 112
+        },
+        "expected_from_script_and_dossier": {
+          "initial_capital": 120,
+          "thursday_cash": 28,
+          "friday_after_worker_payment": 44,
+          "friday_closing_cash": 2,
+          "monday_receipt": 220,
+          "monday_closing_cash": 222,
+          "total_customer_receipts": 1222,
+          "total_payments": 1110,
+          "total_incurred_cost": 1110,
+          "final_cash": 232,
+          "project_difference_before_tax_and_owner_labor": 112
+        },
+        "limit": "Arithmetic only. All inputs are fictional; grouped periods do not establish daily liquidity."
+      }
+    },
+    {
+      "check": "text_counts",
+      "status": "PASS",
+      "details": {
+        "unit": "whitespace-delimited units, excluding headings, blank lines and disclosure",
+        "counts": {
+          "whole_body": {
+            "before": 2920,
+            "after": 2662
+          },
+          "c2_body": {
+            "before": 501,
+            "after": 290
+          },
+          "c7_revised_tail": {
+            "before": 165,
+            "after": 118
+          }
+        },
+        "disclosure_units": 29,
+        "body_reduction_percent": 8.835616438356164,
+        "duration_assumption_units_per_minute": 175,
+        "estimated_narration_minutes": 15.211428571428572,
+        "estimated_with_pauses_minutes": [
+          16.73257142857143,
+          19.014285714285716
+        ],
+        "audio_or_listening_measured": false
+      }
+    },
+    {
+      "check": "local_links",
+      "status": "PASS",
+      "details": {
+        "links_checked": 70,
+        "scope": [
+          "script.md",
+          "revision-note.md",
+          "../../README.md",
+          "../../owner-review.md"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "check": "git_change_scope",
+      "status": "PASS",
+      "details": {
+        "tracked_changes": [
+          "research/youtube-content-optimization/phase-13-validation/README.md",
+          "research/youtube-content-optimization/phase-13-validation/owner-review.md"
+        ],
+        "new_files": [
+          "research/youtube-content-optimization/phase-13-validation/editorial-revisions/B002-v2/revision-note.md",
+          "research/youtube-content-optimization/phase-13-validation/editorial-revisions/B002-v2/script.md",
+          "research/youtube-content-optimization/phase-13-validation/editorial-revisions/B002-v2/verification.json"
+        ],
+        "unexpected_paths": [],
+        "baseline_head": "f0cc40e367c6d2c67022fd4525698742c4662746"
+      }
+    },
+    {
+      "check": "diff_and_whitespace",
+      "status": "PASS",
+      "details": {
+        "git_diff_check_exit_code": 0,
+        "git_diff_check_output": "",
+        "trailing_whitespace": []
+      }
+    }
+  ],
+  "summary": {
+    "PASS": 8,
+    "FAIL": 0
+  },
+  "snapshots": [
+    {
+      "path": "../../../rewrites/script-02/B-targeted.md",
+      "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f"
+    },
+    {
+      "path": "script.md",
+      "sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71"
+    },
+    {
+      "path": "../../../../../projects/YT-EXP-002/financial-simulation.md",
+      "sha256": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25"
+    },
+    {
+      "path": "../../../../../projects/YT-EXP-002/brief.md",
+      "sha256": "6ea27bdbc00be7ed9f8651b2a1a71c326133eb292ca9867b0d84a8c7618dd8fd"
+    },
+    {
+      "path": "../../../rewrites/script-02/Dossier.md",
+      "sha256": "6abb0a45dd91a2b93f2b3d706fd8327783ff931ad774dc6ce51a9544dae8af7e"
+    },
+    {
+      "path": "../../market-listener-review/report.md",
+      "sha256": "724bb91e6a5b27045a05df1b53d022c7cf98b5bf9aeba46fba4f3c32ec387a04"
+    },
+    {
+      "path": "../../market-listener-review/raw-final.json",
+      "sha256": "0af70025c9d8ba756100316b7a2694addd54f2f1653e97f3d8056e946492cd03"
+    },
+    {
+      "path": "../../validation-baseline.json",
+      "sha256": "152a91390619ba128fdb08255dd39380a1ada2fdaa534754b8cf55c6dce4906a"
+    },
+    {
+      "path": "../../evidence/readiness-freeze.json",
+      "sha256": "570266ffb5bfc91bf7bd522a20f9adc854dc3eefa47ac78f62469046c830bb2e"
+    },
+    {
+      "path": "revision-note.md",
+      "sha256": "f5156c5d9c990dcdd74a909580f997d95885718eee5f745d3680b2f48f8185aa"
+    },
+    {
+      "path": "../../README.md",
+      "sha256": "9cb32dee548ae43744b03128a7604f8f9963688abe207230deb60a30456247eb"
+    },
+    {
+      "path": "../../owner-review.md",
+      "sha256": "64dda2002b39e986fa74b65617be89eb1f22a796ee2223c61a888bf6466b274c"
+    }
+  ],
+  "semantic_self_review": {
+    "report": "revision-note.md",
+    "full_original_read": "L1-L118",
+    "full_revision_read": "L1-L112; then reread refined C2 L17-L23",
+    "method": "Read complete script and explicit causal/chronology/financial passages; compare with unchanged brief, dossier and ledger. No independent reviewer."
+  },
+  "independent_review_of_v2": "NOT_RUN",
+  "audience_experiment": {
+    "disposition": "SKIPPED_BY_OWNER",
+    "evidence": "NOT_RUN"
+  },
+  "owner_acceptance": "PENDING_OWNER_REVIEW",
+  "G5": "PENDING",
+  "publication": "NOT_RUN",
+  "limitations": [
+    "PASS means the named check passed within its scope, not literary approval or audience efficacy.",
+    "No fresh rubric scores, measured audio duration, CTR, retention or market winner.",
+    "No runtime code was changed; software tests are not applicable to this prose revision."
+  ],
+  "prior_draft_check": {
+    "checked_at": "2026-12-10T21:23:36.544099+07:00",
+    "script_sha256": "07ee75e89542018b6c3b97e9b7bad9060449bc437edf696b1b57b8f7a8e4eebc",
+    "summary": {
+      "PASS": 8,
+      "FAIL": 0
+    },
+    "superseded_reason": "Final prose refinement at C2 L19/L21 restores explicit introduction of Duyen as homeowner and her separate cabinetry order. All eight checks rerun on final snapshot."
+  }
+}

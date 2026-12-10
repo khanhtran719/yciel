@@ -1,0 +1,2687 @@
+{
+  "scope": "Byte identity, recorded receipt bindings, arithmetic and descriptive extraction. Not semantic validation, new independent review, audience evidence or complete event-log audit.",
+  "checks": [
+    {
+      "check": "review-1 locked Preferences.json",
+      "actual": "06b119859101827af7a52735649140ede58e28389b370f0791941fb3b4ee95e1",
+      "expected": "06b119859101827af7a52735649140ede58e28389b370f0791941fb3b4ee95e1",
+      "pass": true
+    },
+    {
+      "check": "review-1 locked Receipt.json",
+      "actual": "bf166f7edd5a97e737e3e2e4900f2856312c896b8df12783aaa92b3c501ebf56",
+      "expected": "bf166f7edd5a97e737e3e2e4900f2856312c896b8df12783aaa92b3c501ebf56",
+      "pass": true
+    },
+    {
+      "check": "review-1 locked Review.md",
+      "actual": "e29b716a9c3b08195619d7728c7a5c9ffdccb0c5f536c61312f0783311ad5def",
+      "expected": "e29b716a9c3b08195619d7728c7a5c9ffdccb0c5f536c61312f0783311ad5def",
+      "pass": true
+    },
+    {
+      "check": "review-1 locked SHA256SUMS",
+      "actual": "07bae01655efceefbbd9aed72286d798c323dcbe7deb7df55f4e52a001359385",
+      "expected": "07bae01655efceefbbd9aed72286d798c323dcbe7deb7df55f4e52a001359385",
+      "pass": true
+    },
+    {
+      "check": "review-1 locked ratings.csv",
+      "actual": "f65e62b136eab15dd2b99094fbcc5a788ddf76044fcbdf7ca28687155174010f",
+      "expected": "f65e62b136eab15dd2b99094fbcc5a788ddf76044fcbdf7ca28687155174010f",
+      "pass": true
+    },
+    {
+      "check": "review-1 execution exit",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "review-1 input research/youtube-content-optimization/rewrites/review-packets/set-01/brief.md",
+      "actual": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132",
+      "expected": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132",
+      "pass": true
+    },
+    {
+      "check": "review-1 input research/youtube-content-optimization/rewrites/review-packets/set-01/V2510.md",
+      "actual": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+      "expected": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+      "pass": true
+    },
+    {
+      "check": "review-1 input research/youtube-content-optimization/rewrites/review-packets/set-01/V6138.md",
+      "actual": "ef4d505b4306781507f0dd2edb84f05509e21e37bb94a40097828602eb079119",
+      "expected": "ef4d505b4306781507f0dd2edb84f05509e21e37bb94a40097828602eb079119",
+      "pass": true
+    },
+    {
+      "check": "review-1 input research/youtube-content-optimization/rewrites/review-packets/set-01/V8702.md",
+      "actual": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "expected": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "pass": true
+    },
+    {
+      "check": "review-1 input research/youtube-content-optimization/rewrites/review-packets/set-01/packaging-common.md",
+      "actual": "8aa94c2b74f019dd181be583b720e2d4870e1b93c237dff0f1c455e832b26910",
+      "expected": "8aa94c2b74f019dd181be583b720e2d4870e1b93c237dff0f1c455e832b26910",
+      "pass": true
+    },
+    {
+      "check": "review-1 input research/youtube-content-optimization/rewrites/review-packets/set-01/simulation-oracle.md",
+      "actual": "7dc1127bf9ab6a58fa5f79f41d9d869a7996bff9fa0bf14a9238b440525e59a3",
+      "expected": "7dc1127bf9ab6a58fa5f79f41d9d869a7996bff9fa0bf14a9238b440525e59a3",
+      "pass": true
+    },
+    {
+      "check": "review-1 input research/youtube-content-optimization/rewrites/review-packets/set-01/source-context.md",
+      "actual": "d346b4639479700bd910ce980820ac99d3572a0ee3bb60af68886fd125202d04",
+      "expected": "d346b4639479700bd910ce980820ac99d3572a0ee3bb60af68886fd125202d04",
+      "pass": true
+    },
+    {
+      "check": "review-1 input skills/narrative-editorial-review/SKILL.md",
+      "actual": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "expected": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "pass": true
+    },
+    {
+      "check": "review-1 input skills/narrative-integrity-audit/SKILL.md",
+      "actual": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+      "expected": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+      "pass": true
+    },
+    {
+      "check": "review-1 input benchmarks/narrative-quality-rubric.md",
+      "actual": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+      "expected": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+      "pass": true
+    },
+    {
+      "check": "review-1 input benchmarks/script-quality-rubric.md",
+      "actual": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29",
+      "expected": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29",
+      "pass": true
+    },
+    {
+      "check": "review-1 input docs/youtube-content-experiment-round-01-plan.md",
+      "actual": "d2f33e6b402511d04789f053a064bf8c28c9aa88043d2f4a69d36baea741ba61",
+      "expected": "d2f33e6b402511d04789f053a064bf8c28c9aa88043d2f4a69d36baea741ba61",
+      "pass": true
+    },
+    {
+      "check": "review-1 input research/youtube-content-optimization/sources/calibration-preregistration.md",
+      "actual": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+      "expected": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 variant mapping",
+      "actual": "V8702",
+      "expected": "V8702",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 identical original",
+      "actual": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "expected": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 identical review packet",
+      "actual": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "expected": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 mapping hash",
+      "actual": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "expected": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 receipt covers all source lines",
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 narrative dimensions",
+      "actual": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "expected": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001-r1 dimension ids",
+      "actual": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "expected": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001-r2 dimension ids",
+      "actual": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "expected": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001-r3 dimension ids",
+      "actual": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "expected": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001-r4 dimension ids",
+      "actual": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "expected": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 recalculated YCIEL totals",
+      "actual": [
+        83.75,
+        86.25,
+        86.25,
+        88.75
+      ],
+      "expected": [
+        83.75,
+        86.25,
+        86.25,
+        88.75
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N01 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N01 weighted score",
+      "actual": 7.5,
+      "expected": 7.5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N02 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N02 weighted score",
+      "actual": 10.0,
+      "expected": 10.0,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N03 weight",
+      "actual": 15,
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N03 weighted score",
+      "actual": 11.25,
+      "expected": 11.25,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N04 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N04 weighted score",
+      "actual": 7.5,
+      "expected": 7.5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N05 weight",
+      "actual": 15,
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N05 weighted score",
+      "actual": 11.25,
+      "expected": 11.25,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N06 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N06 weighted score",
+      "actual": 7.5,
+      "expected": 7.5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N07 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N07 weighted score",
+      "actual": 7.5,
+      "expected": 7.5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N08 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N08 weighted score",
+      "actual": 7.5,
+      "expected": 7.5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N09 weight",
+      "actual": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N09 weighted score",
+      "actual": 5.0,
+      "expected": 5.0,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N10 weight",
+      "actual": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-001 N10 weighted score",
+      "actual": 5.0,
+      "expected": 5.0,
+      "pass": true
+    },
+    {
+      "check": "review-2 locked Preferences.json",
+      "actual": "546b72cef596205c9e6704f7ec9956d18953bac453b801ae496b4d677ac0eaa4",
+      "expected": "546b72cef596205c9e6704f7ec9956d18953bac453b801ae496b4d677ac0eaa4",
+      "pass": true
+    },
+    {
+      "check": "review-2 locked Receipt.json",
+      "actual": "975bf662197fb9d716aa876f18ee1969eed7bcba426a27c8dc0614b2152d314e",
+      "expected": "975bf662197fb9d716aa876f18ee1969eed7bcba426a27c8dc0614b2152d314e",
+      "pass": true
+    },
+    {
+      "check": "review-2 locked Review.md",
+      "actual": "9ba7352556e4419e806b79949ab12390216bdf281f48560ee4dbe0f6d3e49314",
+      "expected": "9ba7352556e4419e806b79949ab12390216bdf281f48560ee4dbe0f6d3e49314",
+      "pass": true
+    },
+    {
+      "check": "review-2 locked SHA256SUMS",
+      "actual": "9c5c46fa2c6244a6edd7d461ca3c8a3f8695ca15547389830111e54e8a0c197f",
+      "expected": "9c5c46fa2c6244a6edd7d461ca3c8a3f8695ca15547389830111e54e8a0c197f",
+      "pass": true
+    },
+    {
+      "check": "review-2 locked ratings.csv",
+      "actual": "914eef285e980322fbf2f0b476750d85a7309569dbaf45842879217fbf6e4c31",
+      "expected": "914eef285e980322fbf2f0b476750d85a7309569dbaf45842879217fbf6e4c31",
+      "pass": true
+    },
+    {
+      "check": "review-2 execution exit",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "review-2 input research/youtube-content-optimization/rewrites/review-packets/set-02/brief.md",
+      "actual": "6ea27bdbc00be7ed9f8651b2a1a71c326133eb292ca9867b0d84a8c7618dd8fd",
+      "expected": "6ea27bdbc00be7ed9f8651b2a1a71c326133eb292ca9867b0d84a8c7618dd8fd",
+      "pass": true
+    },
+    {
+      "check": "review-2 input research/youtube-content-optimization/rewrites/review-packets/set-02/V9641.md",
+      "actual": "71d723f06e8d0a729032fbe96e0a7985f9d2ade4ece08c17460085c60d3475a2",
+      "expected": "71d723f06e8d0a729032fbe96e0a7985f9d2ade4ece08c17460085c60d3475a2",
+      "pass": true
+    },
+    {
+      "check": "review-2 input research/youtube-content-optimization/rewrites/review-packets/set-02/V4108.md",
+      "actual": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "expected": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "pass": true
+    },
+    {
+      "check": "review-2 input research/youtube-content-optimization/rewrites/review-packets/set-02/V7335.md",
+      "actual": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+      "expected": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+      "pass": true
+    },
+    {
+      "check": "review-2 input research/youtube-content-optimization/rewrites/review-packets/set-02/source-context.md",
+      "actual": "9ee602bddc6a78e1bf1dab0bd7f75eb979536324a6d6e8bfaf9379d969a976fc",
+      "expected": "9ee602bddc6a78e1bf1dab0bd7f75eb979536324a6d6e8bfaf9379d969a976fc",
+      "pass": true
+    },
+    {
+      "check": "review-2 input research/youtube-content-optimization/rewrites/review-packets/set-02/simulation-oracle.md",
+      "actual": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25",
+      "expected": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25",
+      "pass": true
+    },
+    {
+      "check": "review-2 input research/youtube-content-optimization/rewrites/review-packets/set-02/packaging-common.md",
+      "actual": "1e6cd047f4e54d6c89eae857a99eb4785b5b00bab6d2cf6bcf2d0f56791a81ce",
+      "expected": "1e6cd047f4e54d6c89eae857a99eb4785b5b00bab6d2cf6bcf2d0f56791a81ce",
+      "pass": true
+    },
+    {
+      "check": "review-2 input skills/narrative-editorial-review/SKILL.md",
+      "actual": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "expected": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "pass": true
+    },
+    {
+      "check": "review-2 input skills/narrative-integrity-audit/SKILL.md",
+      "actual": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+      "expected": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+      "pass": true
+    },
+    {
+      "check": "review-2 input benchmarks/narrative-quality-rubric.md",
+      "actual": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+      "expected": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+      "pass": true
+    },
+    {
+      "check": "review-2 input benchmarks/script-quality-rubric.md",
+      "actual": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29",
+      "expected": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29",
+      "pass": true
+    },
+    {
+      "check": "review-2 input docs/youtube-content-experiment-round-01-plan.md",
+      "actual": "d2f33e6b402511d04789f053a064bf8c28c9aa88043d2f4a69d36baea741ba61",
+      "expected": "d2f33e6b402511d04789f053a064bf8c28c9aa88043d2f4a69d36baea741ba61",
+      "pass": true
+    },
+    {
+      "check": "review-2 input research/youtube-content-optimization/sources/calibration-preregistration.md",
+      "actual": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+      "expected": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 variant mapping",
+      "actual": "V4108",
+      "expected": "V4108",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 identical original",
+      "actual": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "expected": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 identical review packet",
+      "actual": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "expected": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 mapping hash",
+      "actual": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "expected": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 receipt covers all source lines",
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 narrative dimensions",
+      "actual": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "expected": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002-r1 dimension ids",
+      "actual": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "expected": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 recalculated YCIEL totals",
+      "actual": [
+        91.25
+      ],
+      "expected": [
+        91.25
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N01 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N01 weighted score",
+      "actual": 7.5,
+      "expected": 7.5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N02 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N02 weighted score",
+      "actual": 10.0,
+      "expected": 10.0,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N03 weight",
+      "actual": 15,
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N03 weighted score",
+      "actual": 11.25,
+      "expected": 11.25,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N04 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N04 weighted score",
+      "actual": 10.0,
+      "expected": 10.0,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N05 weight",
+      "actual": 15,
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N05 weighted score",
+      "actual": 15.0,
+      "expected": 15.0,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N06 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N06 weighted score",
+      "actual": 7.5,
+      "expected": 7.5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N07 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N07 weighted score",
+      "actual": 7.5,
+      "expected": 7.5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N08 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N08 weighted score",
+      "actual": 7.5,
+      "expected": 7.5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N09 weight",
+      "actual": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N09 weighted score",
+      "actual": 5.0,
+      "expected": 5.0,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N10 weight",
+      "actual": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-002 N10 weighted score",
+      "actual": 5.0,
+      "expected": 5.0,
+      "pass": true
+    },
+    {
+      "check": "review-3 locked Preferences.json",
+      "actual": "368ad4dac8d8522cfe62038c837cd2400a4ee27acd698c7ab0a452360f4ac678",
+      "expected": "368ad4dac8d8522cfe62038c837cd2400a4ee27acd698c7ab0a452360f4ac678",
+      "pass": true
+    },
+    {
+      "check": "review-3 locked Receipt.json",
+      "actual": "fdc8c4adfb8f5961d989557c47e825521bcedbb61d822b082448d87cfa349e07",
+      "expected": "fdc8c4adfb8f5961d989557c47e825521bcedbb61d822b082448d87cfa349e07",
+      "pass": true
+    },
+    {
+      "check": "review-3 locked Review.md",
+      "actual": "cffd783af42ed109879b0ef7cda0b46a8ed79e746e1d137d5d9e481226b31421",
+      "expected": "cffd783af42ed109879b0ef7cda0b46a8ed79e746e1d137d5d9e481226b31421",
+      "pass": true
+    },
+    {
+      "check": "review-3 locked SHA256SUMS",
+      "actual": "b126b0300f84c0e966805a7db6f52fb82b2b675d5d93617b3697a95bc24f716c",
+      "expected": "b126b0300f84c0e966805a7db6f52fb82b2b675d5d93617b3697a95bc24f716c",
+      "pass": true
+    },
+    {
+      "check": "review-3 locked ratings.csv",
+      "actual": "2fdf491bc21981502cc9d203177973427e45f56cfa64708b2a7788be8ee634f6",
+      "expected": "2fdf491bc21981502cc9d203177973427e45f56cfa64708b2a7788be8ee634f6",
+      "pass": true
+    },
+    {
+      "check": "review-3 execution exit",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "review-3 input research/youtube-content-optimization/rewrites/review-packets/set-03/brief.md",
+      "actual": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16",
+      "expected": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16",
+      "pass": true
+    },
+    {
+      "check": "review-3 input research/youtube-content-optimization/rewrites/review-packets/set-03/V5286.md",
+      "actual": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "expected": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "pass": true
+    },
+    {
+      "check": "review-3 input research/youtube-content-optimization/rewrites/review-packets/set-03/V3094.md",
+      "actual": "adccffc62265e4a86548258c30e8f9c3668641df11429f2027723cbdad1dce5f",
+      "expected": "adccffc62265e4a86548258c30e8f9c3668641df11429f2027723cbdad1dce5f",
+      "pass": true
+    },
+    {
+      "check": "review-3 input research/youtube-content-optimization/rewrites/review-packets/set-03/V6817.md",
+      "actual": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+      "expected": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+      "pass": true
+    },
+    {
+      "check": "review-3 input research/youtube-content-optimization/rewrites/review-packets/set-03/source-context.md",
+      "actual": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588",
+      "expected": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588",
+      "pass": true
+    },
+    {
+      "check": "review-3 input research/youtube-content-optimization/rewrites/review-packets/set-03/simulation-oracle.md",
+      "actual": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a",
+      "expected": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a",
+      "pass": true
+    },
+    {
+      "check": "review-3 input research/youtube-content-optimization/rewrites/review-packets/set-03/packaging-common.md",
+      "actual": "9db8c86c33236d5b5a114baa8bb7cd9812eb7e95b0a27f02c9279d0ed5024c40",
+      "expected": "9db8c86c33236d5b5a114baa8bb7cd9812eb7e95b0a27f02c9279d0ed5024c40",
+      "pass": true
+    },
+    {
+      "check": "review-3 input skills/narrative-editorial-review/SKILL.md",
+      "actual": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "expected": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "pass": true
+    },
+    {
+      "check": "review-3 input skills/narrative-integrity-audit/SKILL.md",
+      "actual": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+      "expected": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+      "pass": true
+    },
+    {
+      "check": "review-3 input benchmarks/narrative-quality-rubric.md",
+      "actual": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+      "expected": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+      "pass": true
+    },
+    {
+      "check": "review-3 input benchmarks/script-quality-rubric.md",
+      "actual": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29",
+      "expected": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29",
+      "pass": true
+    },
+    {
+      "check": "review-3 input docs/youtube-content-experiment-round-01-plan.md",
+      "actual": "d2f33e6b402511d04789f053a064bf8c28c9aa88043d2f4a69d36baea741ba61",
+      "expected": "d2f33e6b402511d04789f053a064bf8c28c9aa88043d2f4a69d36baea741ba61",
+      "pass": true
+    },
+    {
+      "check": "review-3 input research/youtube-content-optimization/sources/calibration-preregistration.md",
+      "actual": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+      "expected": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 variant mapping",
+      "actual": "V5286",
+      "expected": "V5286",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 identical original",
+      "actual": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "expected": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 identical review packet",
+      "actual": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "expected": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 mapping hash",
+      "actual": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "expected": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 receipt covers all source lines",
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 narrative dimensions",
+      "actual": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "expected": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003-r1 dimension ids",
+      "actual": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "expected": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003-r2 dimension ids",
+      "actual": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "expected": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 recalculated YCIEL totals",
+      "actual": [
+        97.5,
+        97.5
+      ],
+      "expected": [
+        97.5,
+        97.5
+      ],
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N01 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N01 weighted score",
+      "actual": 7.5,
+      "expected": 7.5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N02 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N02 weighted score",
+      "actual": 10.0,
+      "expected": 10.0,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N03 weight",
+      "actual": 15,
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N03 weighted score",
+      "actual": 15.0,
+      "expected": 15.0,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N04 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N04 weighted score",
+      "actual": 10.0,
+      "expected": 10.0,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N05 weight",
+      "actual": 15,
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N05 weighted score",
+      "actual": 11.25,
+      "expected": 11.25,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N06 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N06 weighted score",
+      "actual": 10.0,
+      "expected": 10.0,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N07 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N07 weighted score",
+      "actual": 10.0,
+      "expected": 10.0,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N08 weight",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N08 weighted score",
+      "actual": 7.5,
+      "expected": 7.5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N09 weight",
+      "actual": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N09 weighted score",
+      "actual": 5.0,
+      "expected": 5.0,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N10 weight",
+      "actual": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "check": "YT-EXP-003 N10 weighted score",
+      "actual": 5.0,
+      "expected": 5.0,
+      "pass": true
+    },
+    {
+      "check": "historical totals",
+      "actual": [
+        80.0,
+        86.25,
+        91.25
+      ],
+      "expected": [
+        80,
+        86.25,
+        91.25
+      ],
+      "pass": true
+    },
+    {
+      "check": "rubric byte identity is different",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "check": "rubric only differing physical line",
+      "actual": [
+        174
+      ],
+      "expected": [
+        174
+      ],
+      "pass": true
+    },
+    {
+      "check": "rubric both line counts",
+      "actual": [
+        185,
+        185
+      ],
+      "expected": [
+        185,
+        185
+      ],
+      "pass": true
+    },
+    {
+      "check": "rubric line 174 navigation-only substitution",
+      "actual": "Khi hai reviewer bất đồng, giữ raw score của từng người. Có thể báo trung bình mô tả cùng range nhưng không dùng trung bình để che CF/HOLD hoặc coi là verdict thống kê. Không sửa rubric theo output experiment chính. Calibration record nằm ở protocol (hồ sơ calibration ngoài gói này); bản này chỉ được gọi frozen khi coordinator lưu hash/time và disposition trước generation.",
+      "expected": "Khi hai reviewer bất đồng, giữ raw score của từng người. Có thể báo trung bình mô tả cùng range nhưng không dùng trung bình để che CF/HOLD hoặc coi là verdict thống kê. Không sửa rubric theo output experiment chính. Calibration record nằm ở protocol (hồ sơ calibration ngoài gói này); bản này chỉ được gọi frozen khi coordinator lưu hash/time và disposition trước generation.",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen protocol.md",
+      "actual": "b62ad3588ef9b1019ae03efa5344826c3b282d8eb4a6403369d2acc398ef78fb",
+      "expected": "b62ad3588ef9b1019ae03efa5344826c3b282d8eb4a6403369d2acc398ef78fb",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen pilot.py",
+      "actual": "a28d3705775e966a2329dc777ce0ac74e8ca0eca01a00f7e4c293d29fbdde1bd",
+      "expected": "a28d3705775e966a2329dc777ce0ac74e8ca0eca01a00f7e4c293d29fbdde1bd",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen test_pilot.py",
+      "actual": "8a49175962a64931d36bd3160295c41dd7d3cac5b1710bbb24c7e5bd4420f2e7",
+      "expected": "8a49175962a64931d36bd3160295c41dd7d3cac5b1710bbb24c7e5bd4420f2e7",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen output.schema.json",
+      "actual": "08938b2890ea29985d83ddae31078911e7a5aaca1cd7eaf54291463bb5ea08b5",
+      "expected": "08938b2890ea29985d83ddae31078911e7a5aaca1cd7eaf54291463bb5ea08b5",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen input-manifest.json",
+      "actual": "37f6b9fbf2583e569e5e789cd6f705c087ad9d36f0cfb096eb314abaaa5a766a",
+      "expected": "37f6b9fbf2583e569e5e789cd6f705c087ad9d36f0cfb096eb314abaaa5a766a",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen ai_engineer.toml",
+      "actual": "d7931ab1de69321b383396c4812fed4fa18f9c65f8a6344536f960aa83f4d9b9",
+      "expected": "d7931ab1de69321b383396c4812fed4fa18f9c65f8a6344536f960aa83f4d9b9",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen inputs/YT-EXP-001/brief.md",
+      "actual": "5a3e861987c67c4b16dd556ffcb431237eb35dd0bb76e30416f9be388a822f0a",
+      "expected": "5a3e861987c67c4b16dd556ffcb431237eb35dd0bb76e30416f9be388a822f0a",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen inputs/YT-EXP-001/packaging.md",
+      "actual": "a0512c6412379e08f9ca3d03de21ec8b11b73d98f73c62b46cc033576f156195",
+      "expected": "a0512c6412379e08f9ca3d03de21ec8b11b73d98f73c62b46cc033576f156195",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen inputs/YT-EXP-001/script.md",
+      "actual": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "expected": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen inputs/YT-EXP-002/brief.md",
+      "actual": "e36d3ba8d9ec7e6b4869fd5ab071966cad51ec2a6d6a817763e4fdfed5f0f7b5",
+      "expected": "e36d3ba8d9ec7e6b4869fd5ab071966cad51ec2a6d6a817763e4fdfed5f0f7b5",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen inputs/YT-EXP-002/packaging.md",
+      "actual": "d32466f7e721023c5f93964adb30b68b95359cb07a0b29b613b2e2ae9648421b",
+      "expected": "d32466f7e721023c5f93964adb30b68b95359cb07a0b29b613b2e2ae9648421b",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen inputs/YT-EXP-002/script.md",
+      "actual": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "expected": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen inputs/YT-EXP-003/brief.md",
+      "actual": "55d639a42a18e7c58b2a344b0477712e8c830a75aadcbdeba7599f2cda7a7539",
+      "expected": "55d639a42a18e7c58b2a344b0477712e8c830a75aadcbdeba7599f2cda7a7539",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen inputs/YT-EXP-003/packaging.md",
+      "actual": "8fb5722b78609130ae649acbb67099ac3b023ebf0f5ef3836a80c96237595950",
+      "expected": "8fb5722b78609130ae649acbb67099ac3b023ebf0f5ef3836a80c96237595950",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen inputs/YT-EXP-003/script.md",
+      "actual": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "expected": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen inputs/rubrics/narrative-quality-rubric.md",
+      "actual": "aaaf3fef561a56f8c2cfe14bad5c1c027ae1c0143872fd51df48c8ac768f788d",
+      "expected": "aaaf3fef561a56f8c2cfe14bad5c1c027ae1c0143872fd51df48c8ac768f788d",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen prompts/YT-EXP-001.txt",
+      "actual": "8042c08ac57ba2e3a557facb73b6f040428980a0a4295f8cc164a13d49f177cc",
+      "expected": "8042c08ac57ba2e3a557facb73b6f040428980a0a4295f8cc164a13d49f177cc",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen prompts/YT-EXP-002.txt",
+      "actual": "b84501326accc77bbc64e3d8c2f53e1ef4c0019aa6fdd2e3ec1c15b0554e6de8",
+      "expected": "b84501326accc77bbc64e3d8c2f53e1ef4c0019aa6fdd2e3ec1c15b0554e6de8",
+      "pass": true
+    },
+    {
+      "check": "pilot frozen prompts/YT-EXP-003.txt",
+      "actual": "923033af91004b00f86c83769ee5c221c827d17cc0805053bbdc4404cf475fc2",
+      "expected": "923033af91004b00f86c83769ee5c221c827d17cc0805053bbdc4404cf475fc2",
+      "pass": true
+    },
+    {
+      "check": "market receipt raw-final.json",
+      "actual": "0af70025c9d8ba756100316b7a2694addd54f2f1653e97f3d8056e946492cd03",
+      "expected": "0af70025c9d8ba756100316b7a2694addd54f2f1653e97f3d8056e946492cd03",
+      "pass": true
+    },
+    {
+      "check": "market receipt prompt.md",
+      "actual": "1bdc77ddbba2ae4aaec706a8df345eb624072a03e0cec24f3953b051485fd4cc",
+      "expected": "1bdc77ddbba2ae4aaec706a8df345eb624072a03e0cec24f3953b051485fd4cc",
+      "pass": true
+    },
+    {
+      "check": "market receipt input-freeze.json",
+      "actual": "0e64ef642511b914156366d2ea91b71282c219da510ac5086e89c978ec13f8cf",
+      "expected": "0e64ef642511b914156366d2ea91b71282c219da510ac5086e89c978ec13f8cf",
+      "pass": true
+    },
+    {
+      "check": "market invocation prompt.md",
+      "actual": "1bdc77ddbba2ae4aaec706a8df345eb624072a03e0cec24f3953b051485fd4cc",
+      "expected": "1bdc77ddbba2ae4aaec706a8df345eb624072a03e0cec24f3953b051485fd4cc",
+      "pass": true
+    },
+    {
+      "check": "market invocation schema.json",
+      "actual": "c19ca88cff14c2a6616b87cf4f98c0df5a13df619eb5c69737f364cbb9e000b4",
+      "expected": "c19ca88cff14c2a6616b87cf4f98c0df5a13df619eb5c69737f364cbb9e000b4",
+      "pass": true
+    },
+    {
+      "check": "market invocation input-freeze.json",
+      "actual": "0e64ef642511b914156366d2ea91b71282c219da510ac5086e89c978ec13f8cf",
+      "expected": "0e64ef642511b914156366d2ea91b71282c219da510ac5086e89c978ec13f8cf",
+      "pass": true
+    },
+    {
+      "check": "market input research/youtube-content-optimization/rewrites/script-01/B-targeted.md",
+      "actual": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+      "expected": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+      "pass": true
+    },
+    {
+      "check": "market input research/youtube-content-optimization/rewrites/script-02/B-targeted.md",
+      "actual": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+      "expected": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+      "pass": true
+    },
+    {
+      "check": "market input research/youtube-content-optimization/rewrites/script-03/C-structural.md",
+      "actual": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+      "expected": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+      "pass": true
+    },
+    {
+      "check": "market input research/youtube-content-optimization/audience-research/04-audience-segmentation.md",
+      "actual": "fb44895de63bed85fb40596310495597d9a910725eb0c38636def3fd25b22cc6",
+      "expected": "fb44895de63bed85fb40596310495597d9a910725eb0c38636def3fd25b22cc6",
+      "pass": true
+    },
+    {
+      "check": "market input research/youtube-content-optimization/supplement-02/market-report.md",
+      "actual": "4d0b58719a113eb64da535ae5302e7fb4ad653aa7a83ffeda07651f92b57bef8",
+      "expected": "4d0b58719a113eb64da535ae5302e7fb4ad653aa7a83ffeda07651f92b57bef8",
+      "pass": true
+    },
+    {
+      "check": "market input research/youtube-content-optimization/supplement-02/topic-evidence.md",
+      "actual": "119669973e8ebd0da11372aa58e5fc05b7f872a3e5176bce747fda5a3e66d4be",
+      "expected": "119669973e8ebd0da11372aa58e5fc05b7f872a3e5176bce747fda5a3e66d4be",
+      "pass": true
+    },
+    {
+      "check": "market input research/youtube-content-optimization/phase-13-validation/market-listener-review/market-context.md",
+      "actual": "d3571316e98e8450b17c166c9e8661f6d9cd079777f304d43018af7dbe8677c1",
+      "expected": "d3571316e98e8450b17c166c9e8661f6d9cd079777f304d43018af7dbe8677c1",
+      "pass": true
+    },
+    {
+      "check": "market reviewer count",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "check": "market exit",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "owner decision contains PENDING_OWNER_REVIEW",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "owner decision contains OWNER_ONLY_REVIEW",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "owner decision contains AI_MARKET_LISTENER_REVIEW",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "002 only replacement span",
+      "actual": [
+        {
+          "operation": "replace",
+          "a_lines": [
+            103,
+            103
+          ],
+          "b_lines": [
+            103,
+            103
+          ]
+        },
+        {
+          "operation": "replace",
+          "a_lines": [
+            105,
+            105
+          ],
+          "b_lines": [
+            105,
+            107
+          ]
+        }
+      ],
+      "expected": [
+        {
+          "operation": "replace",
+          "a_lines": [
+            103,
+            103
+          ],
+          "b_lines": [
+            103,
+            103
+          ]
+        },
+        {
+          "operation": "replace",
+          "a_lines": [
+            105,
+            105
+          ],
+          "b_lines": [
+            105,
+            107
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "check": "A002 B002 full rubric vectors equal",
+      "actual": [
+        [
+          "C1",
+          "C",
+          "4",
+          "1",
+          "4"
+        ],
+        [
+          "C1",
+          "E",
+          "4",
+          "1",
+          "4"
+        ],
+        [
+          "C1",
+          "I",
+          "4",
+          "1",
+          "4"
+        ],
+        [
+          "C1",
+          "O",
+          "3",
+          "1",
+          "3"
+        ],
+        [
+          "C1",
+          "P",
+          "4",
+          "1",
+          "4"
+        ],
+        [
+          "C1",
+          "Q",
+          "4",
+          "1",
+          "4"
+        ],
+        [
+          "integrity",
+          "Audience curiosity",
+          "100",
+          "10",
+          "10.00"
+        ],
+        [
+          "integrity",
+          "Narrative causality",
+          "100",
+          "20",
+          "20.00"
+        ],
+        [
+          "integrity",
+          "Realism and consistency",
+          "100",
+          "15",
+          "15.00"
+        ],
+        [
+          "integrity",
+          "Research depth",
+          "NE",
+          "20",
+          "NE"
+        ],
+        [
+          "integrity",
+          "Setup and payoff",
+          "100",
+          "10",
+          "10.00"
+        ],
+        [
+          "integrity",
+          "Story structure and pacing",
+          "75",
+          "10",
+          "7.50"
+        ],
+        [
+          "integrity",
+          "Thematic depth",
+          "100",
+          "5",
+          "5.00"
+        ],
+        [
+          "integrity",
+          "Writing quality",
+          "75",
+          "10",
+          "7.50"
+        ],
+        [
+          "narrative",
+          "N01",
+          "75",
+          "10",
+          "7.50"
+        ],
+        [
+          "narrative",
+          "N02",
+          "100",
+          "10",
+          "10.00"
+        ],
+        [
+          "narrative",
+          "N03",
+          "75",
+          "15",
+          "11.25"
+        ],
+        [
+          "narrative",
+          "N04",
+          "100",
+          "10",
+          "10.00"
+        ],
+        [
+          "narrative",
+          "N05",
+          "100",
+          "15",
+          "15.00"
+        ],
+        [
+          "narrative",
+          "N06",
+          "75",
+          "10",
+          "7.50"
+        ],
+        [
+          "narrative",
+          "N07",
+          "75",
+          "10",
+          "7.50"
+        ],
+        [
+          "narrative",
+          "N08",
+          "75",
+          "10",
+          "7.50"
+        ],
+        [
+          "narrative",
+          "N09",
+          "100",
+          "5",
+          "5.00"
+        ],
+        [
+          "narrative",
+          "N10",
+          "100",
+          "5",
+          "5.00"
+        ],
+        [
+          "youtube",
+          "Cảm xúc và thảo luận",
+          "100",
+          "5",
+          "5.00"
+        ],
+        [
+          "youtube",
+          "Hook và phút đầu",
+          "100",
+          "15",
+          "15.00"
+        ],
+        [
+          "youtube",
+          "Khác biệt cạnh tranh",
+          "NE",
+          "5",
+          "NE"
+        ],
+        [
+          "youtube",
+          "Khả năng chuyển thể",
+          "75",
+          "5",
+          "3.75"
+        ],
+        [
+          "youtube",
+          "Kiến thức và khám phá",
+          "100",
+          "10",
+          "10.00"
+        ],
+        [
+          "youtube",
+          "Nhu cầu và liên quan",
+          "NE",
+          "15",
+          "NE"
+        ],
+        [
+          "youtube",
+          "Sức hút đề tài",
+          "100",
+          "15",
+          "15.00"
+        ],
+        [
+          "youtube",
+          "Tiềm năng title/thumbnail",
+          "100",
+          "15",
+          "15.00"
+        ],
+        [
+          "youtube",
+          "Động lượng",
+          "75",
+          "15",
+          "11.25"
+        ]
+      ],
+      "expected": [
+        [
+          "C1",
+          "C",
+          "4",
+          "1",
+          "4"
+        ],
+        [
+          "C1",
+          "E",
+          "4",
+          "1",
+          "4"
+        ],
+        [
+          "C1",
+          "I",
+          "4",
+          "1",
+          "4"
+        ],
+        [
+          "C1",
+          "O",
+          "3",
+          "1",
+          "3"
+        ],
+        [
+          "C1",
+          "P",
+          "4",
+          "1",
+          "4"
+        ],
+        [
+          "C1",
+          "Q",
+          "4",
+          "1",
+          "4"
+        ],
+        [
+          "integrity",
+          "Audience curiosity",
+          "100",
+          "10",
+          "10.00"
+        ],
+        [
+          "integrity",
+          "Narrative causality",
+          "100",
+          "20",
+          "20.00"
+        ],
+        [
+          "integrity",
+          "Realism and consistency",
+          "100",
+          "15",
+          "15.00"
+        ],
+        [
+          "integrity",
+          "Research depth",
+          "NE",
+          "20",
+          "NE"
+        ],
+        [
+          "integrity",
+          "Setup and payoff",
+          "100",
+          "10",
+          "10.00"
+        ],
+        [
+          "integrity",
+          "Story structure and pacing",
+          "75",
+          "10",
+          "7.50"
+        ],
+        [
+          "integrity",
+          "Thematic depth",
+          "100",
+          "5",
+          "5.00"
+        ],
+        [
+          "integrity",
+          "Writing quality",
+          "75",
+          "10",
+          "7.50"
+        ],
+        [
+          "narrative",
+          "N01",
+          "75",
+          "10",
+          "7.50"
+        ],
+        [
+          "narrative",
+          "N02",
+          "100",
+          "10",
+          "10.00"
+        ],
+        [
+          "narrative",
+          "N03",
+          "75",
+          "15",
+          "11.25"
+        ],
+        [
+          "narrative",
+          "N04",
+          "100",
+          "10",
+          "10.00"
+        ],
+        [
+          "narrative",
+          "N05",
+          "100",
+          "15",
+          "15.00"
+        ],
+        [
+          "narrative",
+          "N06",
+          "75",
+          "10",
+          "7.50"
+        ],
+        [
+          "narrative",
+          "N07",
+          "75",
+          "10",
+          "7.50"
+        ],
+        [
+          "narrative",
+          "N08",
+          "75",
+          "10",
+          "7.50"
+        ],
+        [
+          "narrative",
+          "N09",
+          "100",
+          "5",
+          "5.00"
+        ],
+        [
+          "narrative",
+          "N10",
+          "100",
+          "5",
+          "5.00"
+        ],
+        [
+          "youtube",
+          "Cảm xúc và thảo luận",
+          "100",
+          "5",
+          "5.00"
+        ],
+        [
+          "youtube",
+          "Hook và phút đầu",
+          "100",
+          "15",
+          "15.00"
+        ],
+        [
+          "youtube",
+          "Khác biệt cạnh tranh",
+          "NE",
+          "5",
+          "NE"
+        ],
+        [
+          "youtube",
+          "Khả năng chuyển thể",
+          "75",
+          "5",
+          "3.75"
+        ],
+        [
+          "youtube",
+          "Kiến thức và khám phá",
+          "100",
+          "10",
+          "10.00"
+        ],
+        [
+          "youtube",
+          "Nhu cầu và liên quan",
+          "NE",
+          "15",
+          "NE"
+        ],
+        [
+          "youtube",
+          "Sức hút đề tài",
+          "100",
+          "15",
+          "15.00"
+        ],
+        [
+          "youtube",
+          "Tiềm năng title/thumbnail",
+          "100",
+          "15",
+          "15.00"
+        ],
+        [
+          "youtube",
+          "Động lượng",
+          "75",
+          "15",
+          "11.25"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "check": "002 simulation Friday cash",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "check": "002 simulation project surplus",
+      "actual": 112,
+      "expected": 112,
+      "pass": true
+    },
+    {
+      "check": "002 simulation closing balance",
+      "actual": 232,
+      "expected": 232,
+      "pass": true
+    }
+  ],
+  "pass": true,
+  "checks_count": 192,
+  "baseline_input_hash_checks": 39,
+  "market_input_hash_checks": 7,
+  "same_text_scripts": 3,
+  "anchor_rows": 30,
+  "script_002_diff": [
+    {
+      "operation": "replace",
+      "a_lines": [
+        103,
+        103
+      ],
+      "b_lines": [
+        103,
+        103
+      ]
+    },
+    {
+      "operation": "replace",
+      "a_lines": [
+        105,
+        105
+      ],
+      "b_lines": [
+        105,
+        107
+      ]
+    }
+  ],
+  "first_executed_check": "Preserved in evidence-checks-attempt-01.json. It identified a real navigation-only rubric byte difference and an overly coarse expected diff grouping. Raw inputs were not changed; final checks explicitly represent both observations.",
+  "prior_extraction_attempts": "Two transient heredocs failed to parse because a literal newline escape was retained after a with statement. No extraction writes occurred. This corrected invocation uses a real newline."
+}

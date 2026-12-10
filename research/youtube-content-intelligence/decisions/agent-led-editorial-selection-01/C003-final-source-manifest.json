@@ -1,0 +1,12 @@
+{
+  "captured_at_utc": "2026-12-10T15:25:58.478947+00:00",
+  "source": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/editorial-revisions/C003-v2/script.md",
+  "selected_snapshot": "C003-v2-for-approval.md",
+  "sha256": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742",
+  "prior_snapshot": "drafts/C003-v2-observed-01.md",
+  "prior_sha256": "9e2f034b3a0b82835973e97e3f59f2c928fb09085fee0c870af3abf80c9a0595",
+  "only_changed_line_since_previous": 39,
+  "read_and_decision": "Read full changed L39; adopt explicit shared My Tho origin from baseline and brief",
+  "body_units": 3560,
+  "source_revision_note_snapshot_scope": "C003-source-revision-note.md and C003-source-manifest.json remain bound to earlier 9e2f snapshot; not rewritten"
+}

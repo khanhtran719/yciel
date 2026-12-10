@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "checked_at_utc": "2026-12-10T03:22:43.691099+00:00",
+  "checked_head": "f76233c76b12f4252a66a730b0f03b5d33f3a126",
+  "actor": "coordinator self-verification; not a second reviewer",
+  "checks": [
+    {
+      "check": "Reviewer schema and requested coverage",
+      "status": "PASS",
+      "evidence": {
+        "validator": "Recursive validation of every keyword used: type, required, additionalProperties, enum, properties, items; extra coverage checks",
+        "errors": [],
+        "priority_order": [
+          "B002",
+          "C003",
+          "B001"
+        ],
+        "script_records": 3
+      }
+    },
+    {
+      "check": "Reviewer exit and input/output binding",
+      "status": "PASS",
+      "evidence": {
+        "exit_code": 0,
+        "reviewer_count": 1,
+        "input_files": 7,
+        "drift": [],
+        "actual_model": "UNKNOWN",
+        "raw_final_sha256": "0af70025c9d8ba756100316b7a2694addd54f2f1653e97f3d8056e946492cd03"
+      }
+    },
+    {
+      "check": "Observed reviewer reads stay in packet",
+      "status": "PASS",
+      "evidence": {
+        "completed_commands": [
+          {
+            "command": "/bin/zsh -lc 'nl -ba research/youtube-content-optimization/rewrites/script-01/B-targeted.md'",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc 'nl -ba research/youtube-content-optimization/supplement-02/market-report.md'",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc 'nl -ba research/youtube-content-optimization/supplement-02/topic-evidence.md'",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc 'nl -ba research/youtube-content-optimization/phase-13-validation/market-listener-review/market-context.md'",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc 'nl -ba research/youtube-content-optimization/audience-research/04-audience-segmentation.md'",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc 'nl -ba research/youtube-content-optimization/rewrites/script-03/C-structural.md'",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc 'nl -ba research/youtube-content-optimization/rewrites/script-02/B-targeted.md'",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc \"nl -ba research/youtube-content-optimization/rewrites/script-02/B-targeted.md | sed -n '116,240p'\"",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc \"nl -ba research/youtube-content-optimization/audience-research/04-audience-segmentation.md | sed -n '1,40p'\"",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc \"nl -ba research/youtube-content-optimization/rewrites/script-03/C-structural.md | sed -n '116,240p'\"",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc \"nl -ba research/youtube-content-optimization/rewrites/script-03/C-structural.md | sed -n '1,115p'\"",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc \"nl -ba research/youtube-content-optimization/rewrites/script-02/B-targeted.md | sed -n '1,115p'\"",
+            "exit_code": 0
+          },
+          {
+            "command": "/bin/zsh -lc \"nl -ba research/youtube-content-optimization/rewrites/script-03/C-structural.md | sed -n '1,37p'\"",
+            "exit_code": 0
+          }
+        ],
+        "unexpected_commands": [],
+        "covered_input_files": 7,
+        "scope": "Observed emitted read commands; not a blinded study"
+      }
+    },
+    {
+      "check": "Script locator bounds and material spot checks",
+      "status": "PASS",
+      "evidence": {
+        "locators_checked": 24,
+        "invalid": [],
+        "locator_forms": "single lines and line ranges",
+        "manual_spot_checks": [
+          "B001 L61-69 and L71-73",
+          "B002 L17-27 and L103-107",
+          "C003 L37-39 and L49-53/L67-75/L81-83; chronology locators at single lines 5, 11, 39"
+        ],
+        "scope": "Bounds for all structured findings and coordinator spot-check of six edit recommendations; no audience efficacy verification"
+      }
+    },
+    {
+      "check": "Frozen design and research baseline preserved",
+      "status": "PASS",
+      "evidence": {
+        "design_artifacts": 38,
+        "scripts": 9,
+        "references": 33,
+        "design_drift": [],
+        "baseline_drift": []
+      }
+    },
+    {
+      "check": "Change scope preserves previous reviews and receipts",
+      "status": "PASS",
+      "evidence": {
+        "changed_paths": [
+          "research/youtube-content-optimization/phase-13-validation/README.md",
+          "research/youtube-content-optimization/phase-13-validation/acceptance-report.md",
+          "research/youtube-content-optimization/phase-13-validation/final-recommendation.md",
+          "research/youtube-content-optimization/phase-13-validation/market-listener-review/execution-receipt.json",
+          "research/youtube-content-optimization/phase-13-validation/market-listener-review/input-freeze.json",
+          "research/youtube-content-optimization/phase-13-validation/market-listener-review/invocation.json",
+          "research/youtube-content-optimization/phase-13-validation/market-listener-review/market-context.md",
+          "research/youtube-content-optimization/phase-13-validation/market-listener-review/prompt.md",
+          "research/youtube-content-optimization/phase-13-validation/market-listener-review/raw-final.json",
+          "research/youtube-content-optimization/phase-13-validation/market-listener-review/report.md",
+          "research/youtube-content-optimization/phase-13-validation/market-listener-review/schema.json",
+          "research/youtube-content-optimization/phase-13-validation/market-listener-review/verification-attempt-01.json",
+          "research/youtube-content-optimization/phase-13-validation/market-listener-review/verification.json",
+          "research/youtube-content-optimization/phase-13-validation/owner-review.md",
+          "research/youtube-content-optimization/phase-13-validation/phase-manifest.md"
+        ],
+        "unexpected": [],
+        "missing": [],
+        "preserves": "No script, rubric, historical receipt, protocol, response template, external payload or global config edited"
+      }
+    },
+    {
+      "check": "Local links and review JSON documents",
+      "status": "PASS",
+      "evidence": {
+        "links_checked": 195,
+        "broken": [],
+        "json_errors": [],
+        "scope": "Local file existence; source/reviewer history prompts and external URLs excluded"
+      }
+    }
+  ],
+  "passed": 7,
+  "failed": 0,
+  "not_run": [
+    "human or audio validation",
+    "Studio analysis",
+    "script revision",
+    "owner acceptance",
+    "independent re-review"
+  ],
+  "limitations": "Static consistency, provenance and selected locator checks. The market-listener assessment is one AI judgment, not measured audience behavior or causal performance evidence.",
+  "previous_attempt": {
+    "path": "verification-attempt-01.json",
+    "sha256": "a73c88b7f312a2f47b831cd8cd206643422f54d7d63109b0750dee1278327528",
+    "reason": "Locator validator originally rejected legitimate single-line references. All seven checks rerun with single-line support; reviewer output unchanged."
+  }
+}

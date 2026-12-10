@@ -1,0 +1,371 @@
+{
+  "pilot_id": "YCIEL-A-R01",
+  "planned_runs": 15,
+  "actual_attempts": 8,
+  "scripts": {
+    "YT-EXP-001": {
+      "planned": 5,
+      "attempts": 4,
+      "valid": 4,
+      "totals": [
+        83.75,
+        86.25,
+        86.25,
+        88.75
+      ],
+      "median_total": 86.25,
+      "range_total": [
+        83.75,
+        88.75
+      ],
+      "editorial_decisions": {
+        "REVISE_AND_REVIEW": 4
+      },
+      "dimensions": {
+        "N01": {
+          "counts": {
+            "75": 4
+          },
+          "median_observed_anchor": 75.0,
+          "range_observed_anchor": [
+            75,
+            75
+          ]
+        },
+        "N02": {
+          "counts": {
+            "100": 4
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N03": {
+          "counts": {
+            "75": 4
+          },
+          "median_observed_anchor": 75.0,
+          "range_observed_anchor": [
+            75,
+            75
+          ]
+        },
+        "N04": {
+          "counts": {
+            "100": 4
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N05": {
+          "counts": {
+            "100": 4
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N06": {
+          "counts": {
+            "75": 4
+          },
+          "median_observed_anchor": 75.0,
+          "range_observed_anchor": [
+            75,
+            75
+          ]
+        },
+        "N07": {
+          "counts": {
+            "50": 1,
+            "75": 3
+          },
+          "median_observed_anchor": 75.0,
+          "range_observed_anchor": [
+            50,
+            75
+          ]
+        },
+        "N08": {
+          "counts": {
+            "75": 3,
+            "100": 1
+          },
+          "median_observed_anchor": 75.0,
+          "range_observed_anchor": [
+            75,
+            100
+          ]
+        },
+        "N09": {
+          "counts": {
+            "100": 4
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N10": {
+          "counts": {
+            "100": 4
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        }
+      }
+    },
+    "YT-EXP-002": {
+      "planned": 5,
+      "attempts": 2,
+      "valid": 1,
+      "totals": [
+        91.25
+      ],
+      "median_total": 91.25,
+      "range_total": [
+        91.25,
+        91.25
+      ],
+      "editorial_decisions": {
+        "REVISE_AND_REVIEW": 1
+      },
+      "dimensions": {
+        "N01": {
+          "counts": {
+            "100": 1
+          },
+          "median_observed_anchor": 100,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N02": {
+          "counts": {
+            "100": 1
+          },
+          "median_observed_anchor": 100,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N03": {
+          "counts": {
+            "75": 1
+          },
+          "median_observed_anchor": 75,
+          "range_observed_anchor": [
+            75,
+            75
+          ]
+        },
+        "N04": {
+          "counts": {
+            "100": 1
+          },
+          "median_observed_anchor": 100,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N05": {
+          "counts": {
+            "100": 1
+          },
+          "median_observed_anchor": 100,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N06": {
+          "counts": {
+            "100": 1
+          },
+          "median_observed_anchor": 100,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N07": {
+          "counts": {
+            "75": 1
+          },
+          "median_observed_anchor": 75,
+          "range_observed_anchor": [
+            75,
+            75
+          ]
+        },
+        "N08": {
+          "counts": {
+            "75": 1
+          },
+          "median_observed_anchor": 75,
+          "range_observed_anchor": [
+            75,
+            75
+          ]
+        },
+        "N09": {
+          "counts": {
+            "100": 1
+          },
+          "median_observed_anchor": 100,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N10": {
+          "counts": {
+            "100": 1
+          },
+          "median_observed_anchor": 100,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        }
+      }
+    },
+    "YT-EXP-003": {
+      "planned": 5,
+      "attempts": 2,
+      "valid": 2,
+      "totals": [
+        97.5,
+        97.5
+      ],
+      "median_total": 97.5,
+      "range_total": [
+        97.5,
+        97.5
+      ],
+      "editorial_decisions": {
+        "REVISE_AND_REVIEW": 2
+      },
+      "dimensions": {
+        "N01": {
+          "counts": {
+            "100": 2
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N02": {
+          "counts": {
+            "100": 2
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N03": {
+          "counts": {
+            "100": 2
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N04": {
+          "counts": {
+            "100": 2
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N05": {
+          "counts": {
+            "100": 2
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N06": {
+          "counts": {
+            "100": 2
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N07": {
+          "counts": {
+            "100": 2
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N08": {
+          "counts": {
+            "75": 2
+          },
+          "median_observed_anchor": 75.0,
+          "range_observed_anchor": [
+            75,
+            75
+          ]
+        },
+        "N09": {
+          "counts": {
+            "100": 2
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        },
+        "N10": {
+          "counts": {
+            "100": 2
+          },
+          "median_observed_anchor": 100.0,
+          "range_observed_anchor": [
+            100,
+            100
+          ]
+        }
+      }
+    }
+  },
+  "complete": false,
+  "human_review": "NOT_RUN",
+  "semantic_issue_agreement": "NOT_RUN",
+  "predictive_validity": "NOT_RUN"
+}

@@ -1,0 +1,14 @@
+{
+  "detected_at": "2026-12-10T03:13:30.920491+00:00",
+  "trigger": "YT-EXP-002-r2",
+  "reason": "Output quote/locator contract failure: strengths[1]:quote mismatch",
+  "action": "STOP_NEW_LAUNCHES; retain raw invalid output; no replacement run or protocol amendment",
+  "in_flight_when_observed": [
+    "YT-EXP-003-r2",
+    "YT-EXP-001-r4"
+  ],
+  "in_flight_disposition": "Already launched before failure was observed; collect bounded outcomes under original limits. No new runs.",
+  "planned_runs": 15,
+  "launched_runs": 8,
+  "remaining_not_started": 7
+}

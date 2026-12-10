@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "scope": "one AI reviewer; selected scripts and bounded market evidence; not human validation",
+  "base_commit": "f76233c76b12f4252a66a730b0f03b5d33f3a126",
+  "created_at_utc": "2026-12-10T03:16:04.435827+00:00",
+  "path_base": "repository root",
+  "files": [
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-01/B-targeted.md",
+      "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9"
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-02/B-targeted.md",
+      "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f"
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-03/C-structural.md",
+      "sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9"
+    },
+    {
+      "path": "research/youtube-content-optimization/audience-research/04-audience-segmentation.md",
+      "sha256": "fb44895de63bed85fb40596310495597d9a910725eb0c38636def3fd25b22cc6"
+    },
+    {
+      "path": "research/youtube-content-optimization/supplement-02/market-report.md",
+      "sha256": "4d0b58719a113eb64da535ae5302e7fb4ad653aa7a83ffeda07651f92b57bef8"
+    },
+    {
+      "path": "research/youtube-content-optimization/supplement-02/topic-evidence.md",
+      "sha256": "119669973e8ebd0da11372aa58e5fc05b7f872a3e5176bce747fda5a3e66d4be"
+    },
+    {
+      "path": "research/youtube-content-optimization/phase-13-validation/market-listener-review/market-context.md",
+      "sha256": "d3571316e98e8450b17c166c9e8661f6d9cd079777f304d43018af7dbe8677c1"
+    }
+  ],
+  "role": "product_manager",
+  "role_instructions_sha256": "4bc0d429ef7e91f46746625199e641db2904861c61e276d9dfa9fb42b3fb0f81",
+  "prompt_sha256": "1bdc77ddbba2ae4aaec706a8df345eb624072a03e0cec24f3953b051485fd4cc",
+  "schema_sha256": "c19ca88cff14c2a6616b87cf4f98c0df5a13df619eb5c69737f364cbb9e000b4",
+  "prior_review_scores_in_packet": false,
+  "blindness": "Fresh reviewer without previous review conclusions; version IDs visible; not a blinded study"
+}

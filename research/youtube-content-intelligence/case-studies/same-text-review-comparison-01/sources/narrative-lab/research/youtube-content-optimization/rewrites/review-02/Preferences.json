@@ -1,0 +1,13 @@
+{
+  "preferred": [
+    "V7335"
+  ],
+  "decision": "prefer",
+  "reason": "V7335 trả lời sớm vì sao Tâm dám hẹn thứ Sáu (L7–13), rồi dành ba nhịp riêng cho chênh cuối kỳ, vốn cũ và số dư ngày trả công (L103–107). Tôi ưu tiên cách định hướng đó cho người theo ca kinh tế bằng lời kể.",
+  "tradeoffs": [
+    "V4108 có cùng nền và cùng vector C1, khép sổ gọn hơn nhưng chuyển từ vốn sang ảnh cũ ngay trong L105.",
+    "V9641 có quan hệ giữa Tâm và Lợi giàu sắc thái nhất ở L33–43,75–77; căn cứ của lời hẹn và các loại tiền cần theo lâu hơn.",
+    "V7335 L107 có thể rút một câu giải thích sau khi đã đặt ảnh cạnh trang sổ."
+  ],
+  "material_blockers": []
+}

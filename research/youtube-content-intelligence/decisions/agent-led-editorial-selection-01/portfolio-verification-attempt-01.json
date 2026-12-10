@@ -1,0 +1,439 @@
+{
+  "status": "PASS_WITHIN_SCOPE",
+  "checked_at_utc": "2026-12-10T15:19:18.308872+00:00",
+  "workflow": "AGENT_LED_SELECTION_AND_REVISION / OWNER_FINAL_APPROVAL_PENDING",
+  "selected": {
+    "B001-v2-YCIEL": {
+      "file": "B001-v2-YCIEL-for-approval.md",
+      "sha256": "9382a933cd1ecb62d3a3c041bbfb1379e013cb890784edd63cacf1db38809c05",
+      "body_units": 1855,
+      "author": "YCIEL coordinator"
+    },
+    "B002-v2": {
+      "file": "B002-v2-for-approval.md",
+      "sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71",
+      "body_units": 2662,
+      "author": "Narrative Lab"
+    },
+    "C003-v2": {
+      "file": "C003-v2-for-approval.md",
+      "sha256": "9e2f034b3a0b82835973e97e3f59f2c928fb09085fee0c870af3abf80c9a0595",
+      "body_units": 3554,
+      "author": "Narrative Lab"
+    }
+  },
+  "manual_semantic_review": {
+    "actor": "YCIEL coordinator",
+    "independent": false,
+    "C003": {
+      "report": "C003-revision-review.md",
+      "read_scope": "baseline L1-99; complete changed lines L33,39,49,53; unchanged lines confirmed byte-identical",
+      "status": "PASS within internal chronology, knowledge, simulation and causal dependencies"
+    },
+    "B001": {
+      "report": "B001-revision-review.md",
+      "read_scope": "baseline L1-101; draft-01 L1-97; only final polish L63 and L71 re-read",
+      "status": "PASS within modified C5 and read dependencies"
+    },
+    "B002": {
+      "report": "revision-review.md",
+      "scope": "prior final review retained; current exact selected hash rechecked, not newly rescored"
+    }
+  },
+  "mechanical_checks": [
+    {
+      "name": "B001-v2-YCIEL exact selected bytes",
+      "status": "PASS",
+      "detail": "9382a933cd1ecb62d3a3c041bbfb1379e013cb890784edd63cacf1db38809c05"
+    },
+    {
+      "name": "B001-v2-YCIEL body count",
+      "status": "PASS",
+      "detail": 1855
+    },
+    {
+      "name": "B002-v2 exact selected bytes",
+      "status": "PASS",
+      "detail": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71"
+    },
+    {
+      "name": "B002-v2 body count",
+      "status": "PASS",
+      "detail": 2662
+    },
+    {
+      "name": "C003-v2 exact selected bytes",
+      "status": "PASS",
+      "detail": "9e2f034b3a0b82835973e97e3f59f2c928fb09085fee0c870af3abf80c9a0595"
+    },
+    {
+      "name": "C003-v2 body count",
+      "status": "PASS",
+      "detail": 3554
+    },
+    {
+      "name": "B001 frozen and live baseline match",
+      "status": "PASS",
+      "detail": {
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/script-01/B-targeted.md",
+        "live": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/script-01/B-targeted.md",
+        "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9"
+      }
+    },
+    {
+      "name": "C003 frozen and live baseline match",
+      "status": "PASS",
+      "detail": {
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/script-03/C-structural.md",
+        "live": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/script-03/C-structural.md",
+        "sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9"
+      }
+    },
+    {
+      "name": "B001 scope limited to C5",
+      "status": "PASS",
+      "detail": [
+        "## C5 · Giá cao hơn"
+      ]
+    },
+    {
+      "name": "B001 C5 body count",
+      "status": "PASS",
+      "detail": {
+        "before": 509,
+        "after": 388
+      }
+    },
+    {
+      "name": "B001 final polish only re-read lines",
+      "status": "PASS",
+      "detail": [
+        63,
+        71
+      ]
+    },
+    {
+      "name": "C003 only four re-read lines changed",
+      "status": "PASS",
+      "detail": [
+        33,
+        39,
+        49,
+        53
+      ]
+    },
+    {
+      "name": "B002-v2 source matches selected snapshot",
+      "status": "PASS",
+      "detail": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/editorial-revisions/B002-v2/script.md"
+    },
+    {
+      "name": "C003-v2 source matches selected snapshot",
+      "status": "PASS",
+      "detail": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/editorial-revisions/C003-v2/script.md"
+    },
+    {
+      "name": "set-01 brief.md oracle binding",
+      "status": "PASS",
+      "detail": {
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/brief.md",
+        "sha256": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132"
+      }
+    },
+    {
+      "name": "set-01 simulation-oracle.md oracle binding",
+      "status": "PASS",
+      "detail": {
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/simulation-oracle.md",
+        "sha256": "7dc1127bf9ab6a58fa5f79f41d9d869a7996bff9fa0bf14a9238b440525e59a3"
+      }
+    },
+    {
+      "name": "set-01 source-context.md oracle binding",
+      "status": "PASS",
+      "detail": {
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/source-context.md",
+        "sha256": "d346b4639479700bd910ce980820ac99d3572a0ee3bb60af68886fd125202d04"
+      }
+    },
+    {
+      "name": "set-03 brief.md oracle binding",
+      "status": "PASS",
+      "detail": {
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/brief.md",
+        "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16"
+      }
+    },
+    {
+      "name": "set-03 simulation-oracle.md oracle binding",
+      "status": "PASS",
+      "detail": {
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/simulation-oracle.md",
+        "sha256": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a"
+      }
+    },
+    {
+      "name": "set-03 source-context.md oracle binding",
+      "status": "PASS",
+      "detail": {
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/source-context.md",
+        "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588"
+      }
+    },
+    {
+      "name": "B001 incremental receipts",
+      "status": "PASS",
+      "detail": {
+        "formula": "220 - 120",
+        "value": "100",
+        "expected": "100",
+        "unit": "thousand VND; simulated expected sale and incremental costs"
+      }
+    },
+    {
+      "name": "B001 difference",
+      "status": "PASS",
+      "detail": {
+        "formula": "130 - 100",
+        "value": "30",
+        "expected": "30",
+        "unit": "thousand VND; offer vs conditional net receipts, not total profit"
+      }
+    },
+    {
+      "name": "C003 Van city residual",
+      "status": "PASS",
+      "detail": {
+        "formula": "7.2 - 1.5",
+        "value": "5.7",
+        "expected": "5.7",
+        "unit": "million VND/month, before unlisted expenses"
+      }
+    },
+    {
+      "name": "C003 Van trial residual",
+      "status": "PASS",
+      "detail": {
+        "formula": "6 - 0.6",
+        "value": "5.4",
+        "expected": "5.4",
+        "unit": "million VND/month, different included expense basket"
+      }
+    },
+    {
+      "name": "C003 partial residual difference",
+      "status": "PASS",
+      "detail": {
+        "formula": "5.7 - 5.4",
+        "value": "0.3",
+        "expected": "0.3",
+        "unit": "not a savings advantage"
+      }
+    },
+    {
+      "name": "C003 Mai partial residual",
+      "status": "PASS",
+      "detail": {
+        "formula": "6.5 - 2 - 1",
+        "value": "3.5",
+        "expected": "3.5",
+        "unit": "approximately; rent approximately 2, excludes other expenses"
+      }
+    },
+    {
+      "name": "B001 final locator L61 chờ cơ sở kỹ thuật kiểm",
+      "status": "PASS",
+      "detail": {
+        "line": 61,
+        "quote": "chờ cơ sở kỹ thuật kiểm"
+      }
+    },
+    {
+      "name": "B001 final locator L63 chịu trả một trăm ba mươi nghìn",
+      "status": "PASS",
+      "detail": {
+        "line": 63,
+        "quote": "chịu trả một trăm ba mươi nghìn"
+      }
+    },
+    {
+      "name": "B001 final locator L65 Nếu bán được giá dự kiến",
+      "status": "PASS",
+      "detail": {
+        "line": 65,
+        "quote": "Nếu bán được giá dự kiến"
+      }
+    },
+    {
+      "name": "B001 final locator L67 đã chi dù chọn cách nào",
+      "status": "PASS",
+      "detail": {
+        "line": 67,
+        "quote": "đã chi dù chọn cách nào"
+      }
+    },
+    {
+      "name": "B001 final locator L69 chưa có nghĩa là đã tái chế",
+      "status": "PASS",
+      "detail": {
+        "line": 69,
+        "quote": "chưa có nghĩa là đã tái chế"
+      }
+    },
+    {
+      "name": "B001 final locator L71 hai ngày",
+      "status": "PASS",
+      "detail": {
+        "line": 71,
+        "quote": "hai ngày"
+      }
+    },
+    {
+      "name": "B001 final locator L71 Nếu chưa ai nhận đúng đôi giày có vệt với giá và cước đã báo",
+      "status": "PASS",
+      "detail": {
+        "line": 71,
+        "quote": "Nếu chưa ai nhận đúng đôi giày có vệt với giá và cước đã báo"
+      }
+    },
+    {
+      "name": "C003 final locator L33",
+      "status": "PASS",
+      "detail": {
+        "line": 33,
+        "quote": "Trước tối Vân chỉ gửi Mai tấm ảnh món ăn"
+      }
+    },
+    {
+      "name": "C003 final locator L39",
+      "status": "PASS",
+      "detail": {
+        "line": 39,
+        "quote": "Cuối năm 2015, trước lần chia phòng năm 2017"
+      }
+    },
+    {
+      "name": "C003 final locator L49",
+      "status": "PASS",
+      "detail": {
+        "line": 49,
+        "quote": "Họ đã duyệt bản nào?"
+      }
+    },
+    {
+      "name": "C003 final locator L53",
+      "status": "PASS",
+      "detail": {
+        "line": 53,
+        "quote": "bản lưu muộn hơn vẫn đang chờ khách duyệt"
+      }
+    },
+    {
+      "name": "Pre-existing protected artifacts unchanged",
+      "status": "PASS",
+      "detail": {
+        "preexisting_files": 279,
+        "unchanged": 274,
+        "allowed_navigation_changes": [
+          "research/youtube-content-intelligence/README.md",
+          "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/owner-handoff.md",
+          "research/youtube-content-intelligence/decisions/agent-led-editorial-selection-01/README.md",
+          "research/youtube-content-intelligence/decisions/decision-log.md",
+          "research/youtube-content-intelligence/research-progress.md"
+        ],
+        "unexpected": []
+      }
+    },
+    {
+      "name": "Authored local links resolve",
+      "status": "PASS",
+      "detail": {
+        "count": 164,
+        "broken": [],
+        "scope": "file targets only; URL retrieval and fragment validation excluded; byte-preserved source note links remain source-relative"
+      }
+    },
+    {
+      "name": "Decision directory JSON parses",
+      "status": "PASS",
+      "detail": {
+        "count": 9,
+        "scope": "syntax only; not JSON Schema conformance"
+      }
+    }
+  ],
+  "check_summary": {
+    "pass": 40,
+    "fail": 0
+  },
+  "simulation_arithmetic": [
+    {
+      "claim": "B001 incremental receipts",
+      "formula": "220 - 120",
+      "actual": "100",
+      "expected": "100",
+      "scope": "thousand VND; simulated expected sale and incremental costs"
+    },
+    {
+      "claim": "B001 difference",
+      "formula": "130 - 100",
+      "actual": "30",
+      "expected": "30",
+      "scope": "thousand VND; offer vs conditional net receipts, not total profit"
+    },
+    {
+      "claim": "C003 Van city residual",
+      "formula": "7.2 - 1.5",
+      "actual": "5.7",
+      "expected": "5.7",
+      "scope": "million VND/month, before unlisted expenses"
+    },
+    {
+      "claim": "C003 Van trial residual",
+      "formula": "6 - 0.6",
+      "actual": "5.4",
+      "expected": "5.4",
+      "scope": "million VND/month, different included expense basket"
+    },
+    {
+      "claim": "C003 partial residual difference",
+      "formula": "5.7 - 5.4",
+      "actual": "0.3",
+      "expected": "0.3",
+      "scope": "not a savings advantage"
+    },
+    {
+      "claim": "C003 Mai partial residual",
+      "formula": "6.5 - 2 - 1",
+      "actual": "3.5",
+      "expected": "3.5",
+      "scope": "approximately; rent approximately 2, excludes other expenses"
+    }
+  ],
+  "source_coordination": {
+    "thread": "01a259d8-819e-7923-91c7-5d170ef3f36f",
+    "observed_sequence": [
+      "active editing C003",
+      "systemError gateway; C003 script/note present, B001 revision absent",
+      "active again editing B001 at final status read"
+    ],
+    "source_writes_by_yciel": 0,
+    "source_chat_control_actions": 0,
+    "C003_source_verification_present": false,
+    "B001_source_revision_present_at_this_check": true,
+    "note": "B001-v2-YCIEL is a local authored candidate, not a copied source B001-v2. Source revisions created later do not automatically replace it."
+  },
+  "owner_acceptance": "PENDING",
+  "numeric_rescoring": "NOT_RUN",
+  "new_independent_review": "NOT_RUN",
+  "listening_audience_tests": "NOT_RUN",
+  "predictive_validation": "NOT_RUN",
+  "production_admission": "NOT_GRANTED",
+  "limits": [
+    "AI editorial judgment, not measured audience improvement",
+    "Arithmetic validates supplied simulations only",
+    "External source verification and legal review not newly run",
+    "No resumed cohort, no change to original experiment registry",
+    "No JSON Schema standards conformance claim"
+  ]
+}

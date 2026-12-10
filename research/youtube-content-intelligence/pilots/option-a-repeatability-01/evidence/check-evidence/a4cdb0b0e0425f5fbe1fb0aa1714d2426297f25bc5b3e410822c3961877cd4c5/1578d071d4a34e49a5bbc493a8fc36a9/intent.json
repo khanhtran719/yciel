@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "record_id": "a4cdb0b0e0425f5fbe1fb0aa1714d2426297f25bc5b3e410822c3961877cd4c5",
+  "check_id": "contract",
+  "attempt_id": "1578d071d4a34e49a5bbc493a8fc36a9",
+  "command": [
+    "/usr/bin/python3",
+    "-m",
+    "unittest",
+    "-v",
+    "test_pilot.ContractTests"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/research/youtube-content-intelligence/pilots/option-a-repeatability-01",
+  "started": "2026-12-10T03:05:06.738108+00:00",
+  "finished": null,
+  "exit_code": null,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/research/youtube-content-intelligence/pilots/option-a-repeatability-01/pilot.py": "a28d3705775e966a2329dc777ce0ac74e8ca0eca01a00f7e4c293d29fbdde1bd",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/research/youtube-content-intelligence/pilots/option-a-repeatability-01/test_pilot.py": "8a49175962a64931d36bd3160295c41dd7d3cac5b1710bbb24c7e5bd4420f2e7",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/research/youtube-content-intelligence/pilots/option-a-repeatability-01/output.schema.json": "08938b2890ea29985d83ddae31078911e7a5aaca1cd7eaf54291463bb5ea08b5"
+  },
+  "outcome": "UNKNOWN",
+  "stdout": "",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted"
+}

@@ -1,0 +1,385 @@
+{
+  "pilot_id": "YCIEL-A-R01",
+  "script_id": "YT-EXP-002",
+  "repeat": 2,
+  "status": "INVALID",
+  "errors": [
+    "strengths[1]:quote mismatch"
+  ],
+  "usage": {
+    "input_tokens": 36360,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6393,
+    "reasoning_output_tokens": 2451
+  },
+  "continue_ok": false,
+  "within_usage_threshold": true,
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "wall_seconds": 137.007,
+  "event_check": {
+    "usage": {
+      "input_tokens": 36360,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 6393,
+      "reasoning_output_tokens": 2451
+    },
+    "errors": [],
+    "tool_events": [],
+    "thread_ids": [
+      "01a25dee-8926-7192-ab6d-d03b3f0ab9b3"
+    ]
+  },
+  "output": {
+    "script_id": "YT-EXP-002",
+    "full_read": true,
+    "dimensions": [
+      {
+        "id": "N01",
+        "anchor": 100,
+        "rationale": "Đạt 100: mục tiêu giữ đội, kinh nghiệm nghề và giới hạn thỏa thuận giải thích các lựa chọn của Tâm. Nhận thức mới được thể hiện bằng việc kiểm lịch tiền và hỏi người trước khi chốt công trình tiếp theo.",
+        "counterevidence": "Nhân vật phụ có ít không gian riêng, nhưng quan hệ và lợi ích của họ đủ cụ thể để tác động đến quyết định chính trong phạm vi brief.",
+        "confidence": "high",
+        "evidence": [
+          {
+            "start": 19,
+            "end": 19,
+            "quote": "Anh muốn sau căn nhà này, đội của anh vẫn có mặt cùng nhau ở công trình kế tiếp."
+          },
+          {
+            "start": 35,
+            "end": 35,
+            "quote": "Hôm ấy đội đang có máy thuê đến, anh muốn tiện làm một lượt."
+          },
+          {
+            "start": 114,
+            "end": 114,
+            "quote": "Tâm xóa một dòng công. Anh gạch lại ngày khởi công, chưa gửi giá."
+          }
+        ]
+      },
+      {
+        "id": "N02",
+        "anchor": 100,
+        "rationale": "Đạt 100: lịch nhập hàng, tín dụng vật liệu, nghiệm thu và lịch sản xuất tủ tạo thành hệ thống ràng buộc phản ứng với lựa chọn. Dấu đặt tủ vừa thiết lập công việc sắp tới, vừa biểu hiện cái giá của việc chuyển tiền sang trả Tâm.",
+        "counterevidence": "Nguồn tiền của Duyên chỉ được mô tả tới mức cần cho cuộc thương lượng; văn bản giữ giới hạn này thay vì giải thích toàn bộ tài chính gia đình.",
+        "confidence": "high",
+        "evidence": [
+          {
+            "start": 47,
+            "end": 47,
+            "quote": "Chị cho anh gối phần còn lại tới thứ Sáu vì anh đã mua nhiều đợt và giữ lịch."
+          },
+          {
+            "start": 49,
+            "end": 49,
+            "quote": "Chị nhập lại lô gạch sáng thứ Bảy. Họ tới là chị trả để xe xuống hàng."
+          },
+          {
+            "start": 95,
+            "end": 95,
+            "quote": "Trên tường bếp, những dấu đặt tủ vẫn còn. Duyên vừa nhận lịch dự kiến mới, muộn hơn lượt đã hẹn."
+          }
+        ]
+      },
+      {
+        "id": "N03",
+        "anchor": 100,
+        "rationale": "Đạt 100: thông tin chủ yếu xuất hiện khi Tâm kiểm phiếu, đối chiếu phạm vi và thương lượng; người đọc theo được nhiệm vụ cùng điều anh chưa biết. Chi tiết quan hệ làm rõ lựa chọn mà không chỉ dẫn phải cảm thấy thế nào.",
+        "counterevidence": "Một số câu chuyển sang giải thích khái quát, nhất là phần phân loại khoản thu và quyết toán, nhưng vẫn gắn với giấy tờ và thao tác đang diễn ra.",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "start": 27,
+            "end": 27,
+            "quote": "Tâm lật lại phiếu đã trả, tìm xem có khoản nào chưa cần chi. Máy đã thuê xong. Hàng đã nhận, phần lớn đã dùng."
+          },
+          {
+            "start": 65,
+            "end": 65,
+            "quote": "Anh khép cổng lại, kéo ghế vào trong."
+          },
+          {
+            "start": 79,
+            "end": 79,
+            "quote": "Anh ngẩng lên định nhắn đội về giờ trả công, rồi để điện thoại xuống. Khoản của Duyên vẫn chưa nổi trên màn hình."
+          }
+        ]
+      },
+      {
+        "id": "N04",
+        "anchor": 100,
+        "rationale": "Đạt 100: chờ chủ nhà, xin lùi tiền thợ và xin giãn nợ vật liệu đều có lý do cùng chi phí. Giải pháp trả trước chuyển chi phí sang lịch tủ của Duyên, còn Tâm vẫn chịu khoản sửa lỗi và bộ đệm tiền rất mỏng.",
+        "counterevidence": "Mức thiệt hại do lùi lịch tủ không được quy thành tiền; tuy vậy, người chịu hệ quả và thay đổi thực tế đều hiện diện.",
+        "confidence": "high",
+        "evidence": [
+          {
+            "start": 57,
+            "end": 57,
+            "quote": "Anh có thể hỏi thợ chờ. Anh cũng hiểu tại sao Lợi cần một giờ cụ thể để biết hôm sau nên nhận việc ở đâu."
+          },
+          {
+            "start": 75,
+            "end": 75,
+            "quote": "Họ không giữ lượt. Tôi chuyển chậm thì xếp qua đợt sau, phải hỏi lại ngày lắp."
+          },
+          {
+            "start": 79,
+            "end": 79,
+            "quote": "Trả xong, anh chỉ còn hai triệu trước khoản thu tiếp theo."
+          }
+        ]
+      },
+      {
+        "id": "N05",
+        "anchor": 100,
+        "rationale": "Đạt 100: câu hỏi trung tâm là Tâm lấy đâu tiền trả đúng thứ Sáu; các câu hỏi cục bộ về khoản mái, khả năng Hương chờ và tiền đặt tủ đều cập nhật đường giải. Lời hẹn tám mươi triệu vẫn phải chờ thành tiền thực, rồi được trả rõ ở C6.",
+        "counterevidence": "Sau thỏa thuận, bất định thu hẹp vào thời điểm chuyển tiền; đoạn chờ không bổ sung thêm nguyên nhân trì hoãn, nhưng cũng không giấu một dữ kiện Tâm đã biết.",
+        "confidence": "high",
+        "evidence": [
+          {
+            "start": 11,
+            "end": 11,
+            "quote": "Tờ giấy vẫn đủ chữ ký. Tài khoản vẫn còn hai mươi tám triệu."
+          },
+          {
+            "start": 69,
+            "end": 69,
+            "quote": "Nếu dùng trả Tâm trước, chị phải xin lại lịch."
+          },
+          {
+            "start": 79,
+            "end": 79,
+            "quote": "Khoản của Duyên vẫn chưa nổi trên màn hình."
+          },
+          {
+            "start": 91,
+            "end": 91,
+            "quote": "Tám mươi triệu đã vào đủ."
+          }
+        ]
+      },
+      {
+        "id": "N06",
+        "anchor": 100,
+        "rationale": "Đạt 100: mỗi phần lớn thay đổi tiền có thể dùng, phạm vi được xác nhận hoặc quan hệ huy động người. Bỏ bước tách khoản mái sẽ mất nền cho thương lượng; bỏ quyết toán và lịch việc mới sẽ mất chuyển biến từ giải hạn trả sang đổi cách nhận việc.",
+        "counterevidence": "Cảnh bàn cờ chủ yếu phát triển trạng thái cá nhân, còn hậu truyện được kể nén; chúng vẫn có chức năng riêng và không tạo leo thang giả.",
+        "confidence": "high",
+        "evidence": [
+          {
+            "start": 39,
+            "end": 39,
+            "quote": "Giờ nhìn hai tờ giấy trên ghế nhựa, anh lấy tờ mái che ra khỏi bìa cứng."
+          },
+          {
+            "start": 77,
+            "end": 77,
+            "quote": "Chị nhờ Tâm xác nhận khoản chuyển trước được trừ đúng vào đợt đã ký, không dính mái che và không coi là nhận phần chưa bàn giao."
+          },
+          {
+            "start": 101,
+            "end": 101,
+            "quote": "Trong sổ, Tâm thôi ghi tên đội cũ vào những ngày chưa có ai nhận."
+          }
+        ]
+      },
+      {
+        "id": "N07",
+        "anchor": 75,
+        "rationale": "Đạt 75: việc giữ đội, tôn trọng lịch riêng và chờ xác nhận của người đã nghỉ tạo sắc thái cho trách nhiệm trả công. Mong muốn đội luôn đi cùng nhau được đặt lại trước quyền chọn việc của từng người.",
+        "counterevidence": "Chưa lên 100 vì ý nghĩa của thay đổi này còn được diễn giải trực tiếp ở C7; hành động đã tạo khoảng trống nhưng lời tổng kết thu hẹp phần tự diễn giải.",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "start": 19,
+            "end": 19,
+            "quote": "Anh muốn sau căn nhà này, đội của anh vẫn có mặt cùng nhau ở công trình kế tiếp."
+          },
+          {
+            "start": 91,
+            "end": 91,
+            "quote": "Anh đặc biệt chờ người đã nghỉ từ tuần trước báo lại."
+          },
+          {
+            "start": 101,
+            "end": 101,
+            "quote": "Anh vẫn cần cái đội mình từng hình dung. Để có đủ người lại, mỗi người phải có một lý do để dành ngày về cho anh."
+          }
+        ]
+      },
+      {
+        "id": "N08",
+        "anchor": 75,
+        "rationale": "Đạt 75: động từ cụ thể, thoại có mục đích và nhịp câu thay đổi theo kiểm tra, thương lượng, chờ tiền. Thuật ngữ được đưa qua tình huống, nhưng phép cân tiền tại bước ngoặt còn cần nối lại các số xuất hiện cách xa nhau.",
+        "counterevidence": "Chưa lên 100 vì đoạn đề nghị tám mươi triệu không gom lại hai hạn trả và số sẵn có; trên chữ vẫn hiểu kết quả, nhưng việc theo phép tính bằng lời chưa được tổ chức trọn tại chỗ.",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "start": 47,
+            "end": 47,
+            "quote": "Bốn mươi hai triệu còn lại."
+          },
+          {
+            "start": 55,
+            "end": 55,
+            "quote": "Cộng lại đúng sáu mươi tư."
+          },
+          {
+            "start": 77,
+            "end": 77,
+            "quote": "nói số đang có rồi đề nghị tám mươi triệu: đủ hai hạn trả và để lại một khoản nhỏ."
+          }
+        ]
+      },
+      {
+        "id": "N09",
+        "anchor": 100,
+        "rationale": "Đạt 100: lịch tủ được thiết lập như công việc độc lập trước khi trở thành nguồn tiền và chi phí thương lượng. Payoff phát sinh từ quyết định chuyển tiền, khiến dấu bút trên tường mang thêm nghĩa về phần bị lùi lại.",
+        "counterevidence": "Không phải mọi vật dụng đều trở lại, nhưng các lời hứa chính về trả công, vật liệu, mái che và sửa lỗi đều được xử lý; không cần ép thêm callback.",
+        "confidence": "high",
+        "evidence": [
+          {
+            "start": 23,
+            "end": 23,
+            "quote": "Bên tủ hẹn thứ Sáu nhận tiền để xếp lịch sản xuất, rồi mới chốt ngày lắp."
+          },
+          {
+            "start": 77,
+            "end": 77,
+            "quote": "Chị kiểm lại, đồng ý chuyển khoản ấy từ tiền đặt tủ."
+          },
+          {
+            "start": 95,
+            "end": 95,
+            "quote": "Trên tường bếp, những dấu đặt tủ vẫn còn. Duyên vừa nhận lịch dự kiến mới, muộn hơn lượt đã hẹn."
+          }
+        ]
+      },
+      {
+        "id": "N10",
+        "anchor": 100,
+        "rationale": "Đạt 100: câu hỏi về công trình có lời được trả bằng sự khác biệt giữa chênh lệch cuối dự án và tiền có thể chuyển đúng hạn. Kết biến hiểu biết đó thành kiểm lịch thu, lịch trả và người nhận việc trước khi gửi giá, đồng thời giữ bất định bằng ô ngày chưa điền.",
+        "counterevidence": "Chưa có kết quả của công trình mới; đây là giới hạn được giữ rõ, không phải lời hứa rằng phương pháp mới sẽ bảo đảm hết thiếu tiền.",
+        "confidence": "high",
+        "evidence": [
+          {
+            "start": 105,
+            "end": 105,
+            "quote": "Khoản chênh cuối công trình chỉ hiện ra sau những lần thu và trả còn lại; chiều thứ Sáu, anh chưa thể chuyển nó cho ai."
+          },
+          {
+            "start": 112,
+            "end": 112,
+            "quote": "Đến ô tiền của chủ nhà, anh hỏi họ thực sự có khoản đầu tiên từ ngày nào."
+          },
+          {
+            "start": 116,
+            "end": 116,
+            "quote": "Tâm để ô đó trống để hai bên cùng điền. Trên mặt bàn của anh, bút chưa đậy nắp."
+          }
+        ]
+      }
+    ],
+    "strengths": [
+      {
+        "text": "Cơ chế thiếu tiền được dựng bằng các hạn thanh toán tác động lẫn nhau; giải pháp có người chịu chi phí cụ thể.",
+        "evidence": [
+          {
+            "start": 49,
+            "end": 49,
+            "quote": "Chị nhập lại lô gạch sáng thứ Bảy. Họ tới là chị trả để xe xuống hàng."
+          },
+          {
+            "start": 75,
+            "end": 75,
+            "quote": "Họ không giữ lượt. Tôi chuyển chậm thì xếp qua đợt sau, phải hỏi lại ngày lắp."
+          }
+        ]
+      },
+      {
+        "text": "Kết chuyển bài học dòng tiền thành cách làm mới có thể quan sát, đồng thời giữ giới hạn về nhân lực và thời điểm thu tiền.",
+        "evidence": [
+          {
+            "start": 112,
+            "end": 112,
+            "quote": "anh kẻ các cột từ thứ Hai tới thứ Bảy, điền ngày trả thợ trước."
+          },
+          {
+            "start": 114,
+            "end": 114,
+            "quote": "Tâm xóa một dòng công. Anh gạch lại ngày khởi công, chưa gửi giá."
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "dimension": "N08",
+        "severity": "minor",
+        "text": "Tại bước đề nghị tám mươi triệu, căn cứ tính tiền nằm rải ở các đoạn trước; cụm “số đang có” không nhắc lại mốc để nối phép tính ngay trong lời kể.",
+        "evidence": [
+          {
+            "start": 7,
+            "end": 7,
+            "quote": "Hai mươi tám triệu."
+          },
+          {
+            "start": 47,
+            "end": 47,
+            "quote": "Bốn mươi hai triệu còn lại."
+          },
+          {
+            "start": 55,
+            "end": 55,
+            "quote": "Cộng lại đúng sáu mươi tư."
+          },
+          {
+            "start": 77,
+            "end": 77,
+            "quote": "nói số đang có rồi đề nghị tám mươi triệu: đủ hai hạn trả và để lại một khoản nhỏ."
+          }
+        ],
+        "change": "Thay cụm quy chiếu bằng một nhịp gom số: hai hạn tổng cộng một trăm lẻ sáu triệu, anh có hai mươi tám triệu, nên xin chuyển trước tám mươi triệu.",
+        "validation": "Đọc riêng đoạn thương lượng sau sửa và kiểm tra có thể dựng lại phép cân tiền cùng khoản dư hai triệu mà không tra các chương trước."
+      },
+      {
+        "dimension": "N07",
+        "severity": "minor",
+        "text": "C7 diễn giải ý nghĩa quan hệ ngay sau hành động thôi ghi sẵn tên đội; phần giải thích làm giảm khoảng trống mà hành vi vừa tạo.",
+        "evidence": [
+          {
+            "start": 101,
+            "end": 101,
+            "quote": "Anh vẫn cần cái đội mình từng hình dung. Để có đủ người lại, mỗi người phải có một lý do để dành ngày về cho anh."
+          }
+        ],
+        "change": "Thử bỏ câu cuối của đoạn, giữ mong muốn có đội cùng hành động tôn trọng lịch riêng; để lần gọi Lợi ở C8 tiếp tục thể hiện mâu thuẫn.",
+        "validation": "Đối chiếu sau sửa với mục tiêu giữ đội ở L0019 và lần hỏi lịch ở L0114; kiểm tra cả mong muốn gắn bó lẫn quyền chọn việc của thợ vẫn rõ."
+      }
+    ],
+    "brief_compliance": "Phù hợp Business Case Narrative và câu hỏi trung tâm: một công trình mô phỏng tại Bình Dương, trọng tâm là hạn trả thứ Sáu; hậu truyện làm rõ lợi nhuận, vốn và thay đổi cách nhận việc. Chưa xác lập thời lượng đọc thực tế.",
+    "limitations": [
+      "Các nhận định về nhịp nghe, cảm xúc và tò mò là đánh giá cơ hội do văn bản tạo ra, chưa có phản hồi khán giả.",
+      "Rubric đóng băng chưa được chứng minh reliability/validity; các ranh giới 75–100 vẫn phụ thuộc phán đoán biên tập.",
+      "Không xác minh số học toàn bộ dự án, tính đúng chuyên môn hoặc vật liệu ngoài đầu vào inline."
+    ],
+    "editorial_decision": "REVISE_AND_REVIEW",
+    "integrity": "NOT_ASSESSED",
+    "production": "NOT_ASSESSED",
+    "market": "NE",
+    "ctr": "NE",
+    "retention": "NE"
+  },
+  "raw_hashes": {
+    "intent.json": "13b4b39c02bf4a7ff8660edc982b3ccc1ab1484764bcd4b1c276f6386546a025",
+    "output.json": "8b6af3f60fe9da354546af662f3cda147388420d34c454f7784f83dea5eebe7c",
+    "stderr.txt": "de184245294d9467dac8a23e464cad105b477efe8a8927b85e7bdd5316f7d57e",
+    "process-receipt.json": "8bec52691b35fccfeb01f591a7d43d0265ff7c3e8dd9c4e84b494bbe9d15e4e5",
+    "stdout.jsonl": "351de971c6a6e4612ab8b6bbd54f7aa6ea5a6535e05cad91a9cd6bce4346af7f"
+  },
+  "protocol_lock_sha256": "af0498c2001a533b455b246f6b28acd8be559687dd8010e5a8e015bd4dd2cd01"
+}

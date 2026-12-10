@@ -1,0 +1,49 @@
+{
+  "record_id": "YCIEL-NARRATIVE-LAB-G5-COMPLETION-01",
+  "checked_at_utc": "2026-12-10T17:14:24.932235+00:00",
+  "status": "G5_ACCEPTED_AND_COMMITTED",
+  "supersedes_current_status_of": "outcome.json",
+  "historical_rule": "outcome.json retains the actual earlier waitingOnApproval observation; the permission wait has now ended.",
+  "receiver_thread_id": "01a259d8-819e-7923-91c7-5d170ef3f36f",
+  "receiver_turn_id": "01a260dc-ea8b-7081-8765-69ae2b0f9a2e",
+  "receiver_turn_status": "completed",
+  "receiver_thread_status": "idle",
+  "receiver_final_message_id": "msg_05e43808decd7094016b1addc3b33087d09fd7c5730e56bdf0",
+  "commit": "f3ff8ff3110506526055d429ef1ce1f101c4e039",
+  "worktree_clean": true,
+  "push": "NOT_PERFORMED per receiver final; local branch reported ahead 1.",
+  "three_committed_scripts_verified": [
+    {
+      "version": "B001-v2-YCIEL",
+      "sha256": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc",
+      "committed_path": "research/youtube-content-optimization/phase-13-validation/editorial-revisions/B001-v2-YCIEL/script.md"
+    },
+    {
+      "version": "B002-v2",
+      "sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71",
+      "committed_path": "research/youtube-content-optimization/phase-13-validation/editorial-revisions/B002-v2/script.md"
+    },
+    {
+      "version": "C003-v2",
+      "sha256": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742",
+      "committed_path": "research/youtube-content-optimization/phase-13-validation/editorial-revisions/C003-v2/script.md"
+    }
+  ],
+  "receiver_receipt_unchanged_from_local_snapshot": true,
+  "receiver_receipt_sha256": "ecd0da822cd2c614b76ea9e8740f8821df8379f8e0e462698c8d694c2e812468",
+  "receiver_check_summary": {
+    "PASS": 14,
+    "FAIL": 0
+  },
+  "G4": "PASS_IN_SCOPE / SELF_REVIEW",
+  "G5": "ACCEPTED for exact three scripts in content workflow",
+  "foundation": {
+    "state_import": "NOT_PERFORMED",
+    "validator": "NOT_RUN",
+    "G1_G2_G3_reissued": false,
+    "state_machine_acceptance_claimed": false
+  },
+  "phase_13": "ACCEPTED_WITH_LIMITATIONS / KEEP_CURRENT_SYSTEM per separate owner decision",
+  "source_writes_and_git_actions_by_yciel": 0,
+  "parallel_chat_or_writer_created": false
+}

@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-10",
+  "scope": "Research artifacts only",
+  "results": [
+    {
+      "check": "Required named deliverables",
+      "status": "PASS",
+      "detail": {
+        "required": 51,
+        "missing": []
+      }
+    },
+    {
+      "check": "CSV column consistency",
+      "status": "PASS",
+      "detail": {
+        "files": 11,
+        "invalid": []
+      }
+    },
+    {
+      "check": "JSON syntax",
+      "status": "PASS",
+      "detail": {
+        "files": 4,
+        "invalid": []
+      }
+    },
+    {
+      "check": "Local Markdown links",
+      "status": "PASS",
+      "detail": {
+        "checked": 206,
+        "broken": [],
+        "anchors": "not checked"
+      }
+    },
+    {
+      "check": "Scholarly coverage",
+      "status": "PASS",
+      "detail": {
+        "candidates": 31,
+        "full_sections": 13
+      }
+    },
+    {
+      "check": "Scholarly retrieval mappings",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "check": "Retrieval cache hashes",
+      "status": "PASS",
+      "detail": {
+        "records": 114,
+        "mismatch": [],
+        "missing": [],
+        "note": "Temporary cache only; hash not truth validation"
+      }
+    },
+    {
+      "check": "Design coverage",
+      "status": "PASS",
+      "detail": {
+        "competitor-research/feature-comparison-matrix.csv": 12,
+        "evaluation-framework/rubric-dimension-matrix.csv": 58,
+        "skill-architecture/skill-catalog.csv": 31,
+        "experiments/experiment-registry.csv": 14
+      }
+    },
+    {
+      "check": "No invented experiment execution",
+      "status": "PASS",
+      "detail": {
+        "experiments": 14,
+        "actual_runs": 0
+      }
+    },
+    {
+      "check": "27 core questions",
+      "status": "PASS",
+      "detail": "Counted explicit answer rows"
+    },
+    {
+      "check": "Schema local definitions",
+      "status": "PASS",
+      "detail": {
+        "definitions": 11,
+        "local_refs": 13
+      }
+    },
+    {
+      "check": "Example against used schema keywords",
+      "status": "PASS",
+      "detail": "Limited validator: types, refs, object keys, required, enum, const, arrays, ranges, patterns, allOf/if/then/else; not complete Draft2020-12"
+    },
+    {
+      "check": "Schema negative examples",
+      "status": "PASS",
+      "detail": {
+        "rejected": 5,
+        "total": 5,
+        "scope": "Static schema examples; not EXP execution"
+      }
+    },
+    {
+      "check": "Example evidence and permission refs",
+      "status": "PASS",
+      "detail": "References resolve; legal authority not established by schema"
+    },
+    {
+      "check": "Three script hashes",
+      "status": "PASS",
+      "detail": {
+        "scripts": 3,
+        "mismatch": []
+      }
+    },
+    {
+      "check": "Narrative Lab working tree",
+      "status": "FAIL",
+      "detail": {
+        "current_head": "95eee209739c3c261d89ec8974e06278e3a6773f",
+        "current_status": "## main...origin/main [ahead 8]\n?? research/youtube-content-optimization/phase-13-validation/reviews/",
+        "snapshot_head": "63c794dca947a4e4fdee14dd8851480a21c705cf",
+        "head_unchanged_since_snapshot": false,
+        "note": "External commits occurred during task; assistant wrote only research workspace, no claim of whole-session immutable repo"
+      }
+    },
+    {
+      "check": "Planning arithmetic",
+      "status": "PASS",
+      "detail": "Cost scenario and fictional ledger checks only"
+    },
+    {
+      "check": "Complete Draft2020-12 standards validator",
+      "status": "NOT_RUN",
+      "detail": "jsonschema/Ajv unavailable in inspected installed runtimes; no dependency installed. Limited used-keyword validation reported separately."
+    },
+    {
+      "check": "Human/model/performance experiments and independent review",
+      "status": "NOT_RUN",
+      "detail": "No participant, repeated model, independent reviewer, API owner outcome or predictive validation"
+    }
+  ],
+  "failures": 1,
+  "not_run": 2
+}

@@ -1,0 +1,11 @@
+{
+  "preferred": ["V2510"],
+  "decision": "prefer",
+  "reason": "V2510 cho người đến từ gói hai hộp thấy ngay hai trạng thái tiền. Khi quay lại đôi giày, có thể nói rõ vì sao chị chủ chịu chờ khách và khi nào chị sẽ giao lô, trước khi biết việc chờ có kết quả.",
+  "tradeoffs": [
+    "V6138 có câu mở và kết nối với nhau hay nhất: lấy đôi sạch hơn vẫn có thể lấy sai. Người nghe phải đi xa hơn mới gặp hai luồng mà gói chung hứa.",
+    "V8702 chuyển gọn từ phép tính máy xay sang quyết định của shop. Phần thu nhỉnh hơn và điều kiện chuyển sang bán lô ít rõ hơn.",
+    "Ở V2510, đoạn về gom hàng gián cách hai phép so, còn câu chốt hạn của shop chứa nhiều điều kiện trong một hơi."
+  ],
+  "material_blockers": []
+}

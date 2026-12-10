@@ -1,0 +1,35 @@
+{
+  "task": "full-review-2-preloaded",
+  "session_id": 59134,
+  "exit_code_collected": 0,
+  "thread_id": "01a25bb3-69d9-7342-8ee3-61cc5bd120b9",
+  "requested_model": "gpt-6.2-astra",
+  "requested_effort": "high",
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "event_log_file": "ytco-full-review-2-preloaded-events.jsonl",
+  "event_log_sha256": "489b140302308dadd66805e76e4bef9a83f2624875738239a0d701eeeb7e0db6",
+  "prompt_sha256": "8cd463f327518b3811de7c29bd3bfe14b9c6845def0b42e0138b040225705046",
+  "terminal_usage_reported": {
+    "input_tokens": 711428,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 17122,
+    "reasoning_output_tokens": 0
+  },
+  "input_delivery": "preloaded_full_text_with_line_numbers",
+  "review_output_locked_before_coordinator_condition_analysis": true,
+  "selected_candidate": "B / V7335",
+  "coordinator_disposition": "Accept B for owner review under frozen protocol; A and B tie on every reported rubric/vector, preference rests on localized separation of periods in L103-107. Minor S02-03/S02-04 accepted for current version, no mandatory revision or baseline replacement. Full-script O remains3 for A and B, so do not transfer excerpt O3-to4 result into a whole-script score claim. C has higher Narrative but different trade-offs. No material CF/HOLD reported.",
+  "manual_oracle_checks": [
+    "Friday28+80-64-42=2 million",
+    "Monday300-80=220 million",
+    "1222-1110=112 before tax/owner work;120+112=232 cash",
+    "Receipt ranges_read alias reconciled by coordinator checker; raw receipt unchanged."
+  ],
+  "limitations": [
+    "Single text critic, not agreement or human outcome.",
+    "C1 descriptive raw sums not used for selection.",
+    "Duration estimates differ by assumed pace; no measured audio duration."
+  ]
+}

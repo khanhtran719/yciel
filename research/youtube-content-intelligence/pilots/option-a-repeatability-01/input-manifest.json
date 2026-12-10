@@ -1,0 +1,86 @@
+{
+  "pilot_id": "YCIEL-A-R01",
+  "frozen_at": "2026-12-10T03:01:32.510490+00:00",
+  "source_head": "76613702b9fde707cd0cd71aeafcb4804eecf10f",
+  "files": [
+    {
+      "path": "inputs/YT-EXP-001/script.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-001/script.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "bytes": 12123,
+      "lines": 101
+    },
+    {
+      "path": "inputs/YT-EXP-001/brief.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-001/brief.md",
+      "sha256": "5a3e861987c67c4b16dd556ffcb431237eb35dd0bb76e30416f9be388a822f0a",
+      "bytes": 1522,
+      "lines": 17
+    },
+    {
+      "path": "inputs/YT-EXP-001/packaging.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-001/packaging.md",
+      "sha256": "a0512c6412379e08f9ca3d03de21ec8b11b73d98f73c62b46cc033576f156195",
+      "bytes": 3142,
+      "lines": 17
+    },
+    {
+      "path": "inputs/YT-EXP-002/script.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/script.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "bytes": 17817,
+      "lines": 116
+    },
+    {
+      "path": "inputs/YT-EXP-002/brief.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/brief.md",
+      "sha256": "e36d3ba8d9ec7e6b4869fd5ab071966cad51ec2a6d6a817763e4fdfed5f0f7b5",
+      "bytes": 1725,
+      "lines": 19
+    },
+    {
+      "path": "inputs/YT-EXP-002/packaging.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/packaging.md",
+      "sha256": "d32466f7e721023c5f93964adb30b68b95359cb07a0b29b613b2e2ae9648421b",
+      "bytes": 3278,
+      "lines": 17
+    },
+    {
+      "path": "inputs/YT-EXP-003/script.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-003/script.md",
+      "sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "bytes": 24156,
+      "lines": 145
+    },
+    {
+      "path": "inputs/YT-EXP-003/brief.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-003/brief.md",
+      "sha256": "55d639a42a18e7c58b2a344b0477712e8c830a75aadcbdeba7599f2cda7a7539",
+      "bytes": 1748,
+      "lines": 19
+    },
+    {
+      "path": "inputs/YT-EXP-003/packaging.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-003/packaging.md",
+      "sha256": "8fb5722b78609130ae649acbb67099ac3b023ebf0f5ef3836a80c96237595950",
+      "bytes": 3699,
+      "lines": 17
+    },
+    {
+      "path": "inputs/rubrics/narrative-quality-rubric.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/rubrics/narrative-quality-rubric.md",
+      "sha256": "aaaf3fef561a56f8c2cfe14bad5c1c027ae1c0143872fd51df48c8ac768f788d",
+      "bytes": 28425,
+      "lines": 185
+    },
+    {
+      "path": "ai_engineer.toml",
+      "source": "/Users/trankhanh/.codex/agents/ai_engineer.toml",
+      "sha256": "d7931ab1de69321b383396c4812fed4fa18f9c65f8a6344536f960aa83f4d9b9"
+    }
+  ],
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "planned_runs": 15,
+  "human_runs": 0
+}

@@ -1,0 +1,56 @@
+{
+  "created_at": "2026-12-10T03:06:33.371948+00:00",
+  "purpose": "Packet navigation for human review only; NOT included in evaluator prompts or AI input lock",
+  "files": [
+    {
+      "path": "inputs/YT-EXP-001/excerpt.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-001/excerpt.md",
+      "sha256": "3c700aeb7fe82c59fbd2accb66e4172eecbc2378f75ecc3bdcc496682e5ea2fb"
+    },
+    {
+      "path": "inputs/YT-EXP-001/scorecard.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-001/scorecard.md",
+      "sha256": "3e670a77ed942e7f8cc2b4b537ec2ddee7d6fb631b9805b1d2806983d38296a1"
+    },
+    {
+      "path": "inputs/YT-EXP-002/excerpt.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/excerpt.md",
+      "sha256": "72448fd16bc2fe3ea871438a2f79197547ca7c67c2ba80b5d91ae0e1efb80515"
+    },
+    {
+      "path": "inputs/YT-EXP-002/financial-simulation.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/financial-simulation.md",
+      "sha256": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25"
+    },
+    {
+      "path": "inputs/YT-EXP-002/scorecard.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/scorecard.md",
+      "sha256": "cde78202a763ac946db97885d716b10c5d475853f940792c95bc2b8ea001c906"
+    },
+    {
+      "path": "inputs/YT-EXP-003/excerpt.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-003/excerpt.md",
+      "sha256": "e91dc5c39d1021dc2c55b632f7f94a0b743e81d5ca993f16e955b225d81848f6"
+    },
+    {
+      "path": "inputs/YT-EXP-003/financial-simulation.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-003/financial-simulation.md",
+      "sha256": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a"
+    },
+    {
+      "path": "inputs/YT-EXP-003/scorecard.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-003/scorecard.md",
+      "sha256": "e9d035fb367a6e1af295733023c90cc6db7119ff83cc2755bb80b19aef6e686b"
+    },
+    {
+      "path": "inputs/rubrics/script-quality-rubric.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/rubrics/script-quality-rubric.md",
+      "sha256": "4e3f81f657206b76e5b599b740bede2b0d23942817f52d7d0d13bbbe8ec928e5"
+    },
+    {
+      "path": "inputs/rubrics/youtube-content-rubric.md",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/rubrics/youtube-content-rubric.md",
+      "sha256": "2f829fdcdf20a1d29f70a3965fc91faf01431f071a58729a0819b84a3749ff82"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+variant_id,rubric,dimension,anchor,weight,weighted_score,coverage,evidence,counterevidence
+V5286,narrative,N01,75,10,7.50,1,L33–35 và L111–117 cho hai người theo đúng việc họ từng muốn học.,L111 và L139 còn nhắc lại điều mỗi người thích sau khi lựa chọn đã rõ.
+V5286,narrative,N02,100,10,10.00,1,L95–105 cho thấy một bản chưa duyệt làm lỡ cả cuộc hẹn ở lớp lẫn chuyến xe.,L105 chỉ xác nhận một lần giao tự chủ sau lần còn phải gọi.
+V5286,narrative,N03,100,15,15.00,1,L73–79 để Mai đọc được ảnh món ăn mà vẫn không biết lời nhờ Vân vừa bỏ.,L87 lùi khỏi cuộc gọi một nhịp để giải nghĩa cái hẹn lần sau.
+V5286,narrative,N04,100,10,10.00,1,L93–105 và L115–117 nối quyền giữ khách với cái giá của việc phải có người thay.,"L115 giải được một buổi nhờ chồng đổi ca, giới hạn còn nằm ở buổi kia."
+V5286,narrative,N05,75,15,11.25,1,"L9–13 đặt câu hỏi vì sao bạn thân cần chờ xác nhận, L73–79 cho thấy cái giá của một giờ hẹn mơ hồ.",L121–123 lặp khá sát yêu cầu ban đầu trước khi đưa điều kiện duyệt bìa mới.
+V5286,narrative,N06,100,10,10.00,1,Bỏ L95–105 thì quyền phân người trả lời ở L115 mất phép thử đã khiến chủ tiệm tin Vân.,"L53–59 chuyển hai nơi bằng cùng năm giảm việc, liên hệ ở đây chủ yếu là đối chiếu."
+V5286,narrative,N07,100,10,10.00,1,Khúc cá chia ở L19–21 thành câu đùa về một chỗ ngồi trống ở L141–145.,L89 nói khá rõ Mai nghĩ gì về việc người mới được khách gọi tên.
+V5286,narrative,N08,75,10,7.50,1,L61–65 dùng hai câu thoại ngắn và nhịp chờ để người mẹ tự gọi được.,"L113 dồn thử việc, quyền dừng lô và một lần dừng thật vào một đoạn."
+V5286,narrative,N09,100,5,5.00,1,"L15–17 cần sửa bìa để giao sổ, L125–135 mới lộ mỗi người biết một nửa của lần sửa ấy.",L127 nhắc lại khá kỹ việc mất chữ vốn đã rõ ở L15.
+V5286,narrative,N10,100,5,5.00,1,"L121–137 trả lời lời nhờ bằng một giao dịch đúng hẹn, L141–145 giữ cả tình thân lẫn khoảng cách.",L139 đã gọi tên tham vọng của Vân trước khi ảnh hộp cá tự khép truyện.
+V3094,narrative,N01,75,10,7.50,1,L33–35 và L111–117 cho hai người theo đúng việc họ từng muốn học.,L111 và L139 còn nhắc lại điều mỗi người thích sau khi lựa chọn đã rõ.
+V3094,narrative,N02,100,10,10.00,1,L95–105 cho thấy một bản chưa duyệt làm lỡ cả cuộc hẹn ở lớp lẫn chuyến xe.,L105 chỉ xác nhận một lần giao tự chủ sau lần còn phải gọi.
+V3094,narrative,N03,100,15,15.00,1,L73–79 để Mai đọc được ảnh món ăn mà vẫn không biết lời nhờ Vân vừa bỏ.,L87 lùi khỏi cuộc gọi một nhịp để giải nghĩa cái hẹn lần sau.
+V3094,narrative,N04,100,10,10.00,1,L93–105 và L115–117 nối quyền giữ khách với cái giá của việc phải có người thay.,"L115 giải được một buổi nhờ chồng đổi ca, giới hạn còn nằm ở buổi kia."
+V3094,narrative,N05,75,15,11.25,1,"L9–13 đặt câu hỏi vì sao bạn thân cần chờ xác nhận, L73–79 cho thấy cái giá của một giờ hẹn mơ hồ.",L121–123 lặp khá sát yêu cầu ban đầu trước khi đưa điều kiện duyệt bìa mới.
+V3094,narrative,N06,100,10,10.00,1,Bỏ L95–105 thì quyền phân người trả lời ở L115 mất phép thử đã khiến chủ tiệm tin Vân.,"L53–59 chuyển hai nơi bằng cùng năm giảm việc, liên hệ ở đây chủ yếu là đối chiếu."
+V3094,narrative,N07,100,10,10.00,1,Khúc cá chia ở L19–21 thành câu đùa về một chỗ ngồi trống ở L141–145.,L89 nói khá rõ Mai nghĩ gì về việc người mới được khách gọi tên.
+V3094,narrative,N08,75,10,7.50,1,L61–65 dùng hai câu thoại ngắn và nhịp chờ để người mẹ tự gọi được.,"L113 dồn thử việc, quyền dừng lô và một lần dừng thật vào một đoạn."
+V3094,narrative,N09,100,5,5.00,1,"L15–17 cần sửa bìa để giao sổ, L125–135 mới lộ mỗi người biết một nửa của lần sửa ấy.",L127 nhắc lại khá kỹ việc mất chữ vốn đã rõ ở L15.
+V3094,narrative,N10,100,5,5.00,1,"L121–137 trả lời lời nhờ bằng một giao dịch đúng hẹn, L141–145 giữ cả tình thân lẫn khoảng cách.",L139 đã gọi tên tham vọng của Vân trước khi ảnh hộp cá tự khép truyện.
+V6817,narrative,N01,100,10,10.00,1,L45–49 và L81–83 cho thấy Mai đủ sức điều phối nhưng chọn quyền dừng lô mà cô đã học cách dùng.,L85 vẫn cần một câu nói thẳng Vân muốn tìm cả khách mới.
+V6817,narrative,N02,100,10,10.00,1,"L65–75 nối cách lưu bản với chuyến xe thứ hai, giờ ở lớp và quyền được giao thêm khách.",L75 chỉ cho thấy cách bàn giao hoạt động qua các đợt của một khách.
+V6817,narrative,N03,100,15,15.00,1,L33–35 và L55 cho biết riêng từng người đã hiểu chữ “thôi” thế nào ngay lúc cầm máy.,L7 hỏi hộ người kể về điều Mai chưa biết.
+V6817,narrative,N04,100,10,10.00,1,L69–75 và L85–87 cho Vân giữ được đơn nhưng vẫn phải chia lại giờ đón và chịu ít giờ bên con.,L85 giải quyết lịch hai buổi khá gọn nhờ một buổi gửi trễ khả thi.
+V6817,narrative,N05,100,15,15.00,1,"L5–7 hỏi vì sao gửi ảnh mà bỏ lời nhờ, L33–35, L55 và L89 lần lượt đổi cách hiểu động tác ấy.",L35 đã giải được phía Vân khá sớm trước khi đến lượt Mai ở L55.
+V6817,narrative,N06,100,10,10.00,1,Bỏ L55 thì lời kể ở L77 mất cách hiểu riêng của Mai về “sau bảy giờ”.,L39 quay lại 2015 sau L35 nên phải dựng lại thứ tự khi đổi người.
+V6817,narrative,N07,100,10,10.00,1,"L43 từng cho phép hai bạn chờ câu trả lời qua mấy miếng cá, L55 và L97–99 giữ cả thân mật lẫn hụt hẫng.",L77 nói thành lời cả hai vẫn nhớ chữ “thôi” sau khoảng im đã đủ gợi.
+V6817,narrative,N08,75,10,7.50,1,L59–61 phân hai nơi bằng ngón tay chỉ trang giấy và tiếng mẹ vuốt giấy trong điện thoại.,L67 đổi nhanh giữa Vân và người ở tiệm qua nhiều câu dùng đại từ.
+V6817,narrative,N09,100,5,5.00,1,"L5–7 dùng ảnh để khỏi thúc bạn, L89 rồi L97–99 trả lại cả lời nhờ có hạn và tấm ảnh có thể mở muộn.",L91 giải thích khá trọn hai việc mỗi người đã bỏ lỡ ở quầy.
+V6817,narrative,N10,100,5,5.00,1,L89–99 biến cái tên từng bị bỏ qua thành người nhận được cả đơn có hẹn lẫn câu đùa lúc tối.,"L95 khép việc giao sổ, còn buổi Mai về đọc chữ trên giấy ở L61 vẫn bỏ ngỏ."
+V5286,integrity,Research depth,NE,20,NE,0,"source-context L3, L7–16 chỉ cho phép đọc cách người lập hồ sơ dùng nguồn.",source-context L20–23 vẫn chỉ được nguồn nào gợi lựa chọn nhà ở tại L25–35.
+V5286,integrity,Narrative causality,100,20,20.00,1,L95–105 cho thấy nếu cứ để hai bản không kèm xác nhận thì người thay ca chưa thể tự giao hàng.,"L103 còn cần chủ tiệm giao quyền gửi, riêng việc in thư chưa đủ."
+V5286,integrity,Realism and consistency,100,15,15.00,1,"L29–33 giữ trống khoản dành dụm khi so hai tháng, phù hợp hai phần dư khác cơ sở chi ở oracle L7–8, L13.",L53 chỉ cho tính gần đúng một tháng sau giảm trọ theo oracle L9–10.
+V5286,integrity,Story structure and pacing,75,10,7.50,1,"L73–79, L97–107 và L121–125 đổi quan hệ từ lỡ hẹn đến đặt một hạn có thể xác nhận.",L111–115 dành ít chỗ ngắt cho hai quyết định nghề lớn kế nhau.
+V5286,integrity,Audience curiosity,75,10,7.50,1,L93–101 chuyển câu hỏi ai được khách gọi sang ai còn giao được khi Vân đi vắng.,L9 và L121 gần trùng lời nhờ nên phần chờ của khung mở khá dài.
+V5286,integrity,Setup and payoff,100,10,10.00,1,"L19–21 cho hai bạn chia cá vì quán sắp dọn, L141–145 dùng chính phần ăn để nhắc người vắng mặt.",L127–133 làm rõ bằng thoại phần việc sau quầy khá kỹ.
+V5286,integrity,Writing quality,75,10,7.50,1,L73–79 dùng hai tin nhắn một chữ để cho thấy hai người không còn chung một căn phòng.,L87 giải nghĩa cái hẹn sau khi chữ ngoài mép giấy đã nói được nhiều.
+V5286,integrity,Thematic depth,100,5,5.00,1,"L89 và L113 cho tên của người khác xuất hiện nhờ Mai, L125–137 lại để chính người dùng quyết chỗ viết tên.",L111 nói rõ sở thích nghề của Mai sớm hơn lần cô dừng lô.
+V3094,integrity,Research depth,NE,20,NE,0,"source-context L3, L7–16 chỉ cho phép đọc cách người lập hồ sơ dùng nguồn.",source-context L20–23 vẫn chỉ được nguồn nào gợi lựa chọn nhà ở tại L25–35.
+V3094,integrity,Narrative causality,100,20,20.00,1,L95–105 cho thấy nếu cứ để hai bản không kèm xác nhận thì người thay ca chưa thể tự giao hàng.,"L103 còn cần chủ tiệm giao quyền gửi, riêng việc in thư chưa đủ."
+V3094,integrity,Realism and consistency,100,15,15.00,1,"L29–33 giữ trống khoản dành dụm khi so hai tháng, phù hợp hai phần dư khác cơ sở chi ở oracle L7–8, L13.",L53 chỉ cho tính gần đúng một tháng sau giảm trọ theo oracle L9–10.
+V3094,integrity,Story structure and pacing,75,10,7.50,1,"L73–79, L97–107 và L121–125 đổi quan hệ từ lỡ hẹn đến đặt một hạn có thể xác nhận.",L111–115 dành ít chỗ ngắt cho hai quyết định nghề lớn kế nhau.
+V3094,integrity,Audience curiosity,75,10,7.50,1,L93–101 chuyển câu hỏi ai được khách gọi sang ai còn giao được khi Vân đi vắng.,L9 và L121 gần trùng lời nhờ nên phần chờ của khung mở khá dài.
+V3094,integrity,Setup and payoff,100,10,10.00,1,"L19–21 cho hai bạn chia cá vì quán sắp dọn, L141–145 dùng chính phần ăn để nhắc người vắng mặt.",L127–133 làm rõ bằng thoại phần việc sau quầy khá kỹ.
+V3094,integrity,Writing quality,75,10,7.50,1,L73–79 dùng hai tin nhắn một chữ để cho thấy hai người không còn chung một căn phòng.,L87 giải nghĩa cái hẹn sau khi chữ ngoài mép giấy đã nói được nhiều.
+V3094,integrity,Thematic depth,100,5,5.00,1,"L89 và L113 cho tên của người khác xuất hiện nhờ Mai, L125–137 lại để chính người dùng quyết chỗ viết tên.",L111 nói rõ sở thích nghề của Mai sớm hơn lần cô dừng lô.
+V6817,integrity,Research depth,NE,20,NE,0,"source-context L3, L7–16 không cung cấp lượt đọc độc lập các trang nguồn.",source-context L20–23 cho phép lần từ giới hạn khảo sát về dòng dành dụm để trắng ở L15.
+V6817,integrity,Narrative causality,100,20,20.00,1,L65–75 đặt một lần giao phải hỏi giữa lần lỡ xe và lần được nhận khách mới.,"L73 yêu cầu của chủ tiệm mới đặt điều kiện, chưa tự chứng minh Vân đã đạt."
+V6817,integrity,Realism and consistency,100,15,15.00,1,"L15 giữ riêng tiền xe một lần và chi chưa biết, L85 nêu ai đổi ca và ai chịu phí theo oracle L7–8, L11–13.",L51 không cho cùng bộ chi của tháng chín triệu để so tiết kiệm.
+V6817,integrity,Story structure and pacing,75,10,7.50,1,"L5–7, L35, L55 và L89 lần lượt đặt việc, trả một phía, rồi thay đổi điều hai bạn có thể nhờ nhau.",L11–35 theo Vân qua sáu năm trước khi L39 mới dựng lại xuất phát điểm của Mai.
+V6817,integrity,Audience curiosity,100,10,10.00,1,"L5–7 đặt một việc Mai không thể biết, L55 và L77 giải thích vì sao một lời hẹn sau đó phải rõ giờ.",L35 khiến lý do phía Vân đã sáng trước lúc trở lại chữ “thôi” ở L55.
+V6817,integrity,Setup and payoff,100,10,10.00,1,"L39–43 cần khung rộng để giữ nguyên tên, L91–95 cho người dùng tự thử đến nét cuối.",L91 kể lại cả hai nửa ký ức dù cảnh ở L41 đã cho biết một phần.
+V6817,integrity,Writing quality,75,10,7.50,1,L25–29 dùng hai bàn tay mẹ giữ máy rồi bàn tay Vân chịu để yên làm nhịp cho lời thoại.,L85 gom điều kiện nhận khách và cả cuộc thương lượng trong một đoạn dài.
+V6817,integrity,Thematic depth,100,5,5.00,1,"L59 cho Mai giúp người khác được gọi tên, L89–99 cho hai người giữ cả điều kiện giao hàng lẫn tiếng cười.",L87 vẫn để một buổi nhận mẫu ngoài lịch gây thêm khó cho gia đình.
+V5286,youtube,Nhu cầu và liên quan,NE,15,NE,0,packaging-common L7 ghi thiếu dữ liệu nhu cầu.,brief L5 chỉ nêu người nghe giả thuyết.
+V5286,youtube,Sức hút đề tài,100,15,15.00,1,L29–35 và L83–89 cho câu hỏi về quê hay ở lại hai cái giá dễ gọi tên là chỗ ngủ và một lần vắng mặt.,L53–59 chỉ mô tả tác động ở hai chỗ làm hư cấu.
+V5286,youtube,Tiềm năng title/thumbnail,75,15,11.25,1,"packaging-common L3–5 khớp cảnh hai người sửa chỗ viết tên ở L15–17, L125–135.",packaging-common L3 dễ gắn chín năm với lần chia tay ở L7.
+V5286,youtube,Hook và phút đầu,75,15,11.25,1,L7–13 đặt ngay hai nơi làm và một việc bạn thân phải hỏi qua xưởng.,L9 tính năm từ lúc dọn phòng rồi L13–15 lại đổi mốc sang lúc còn chung tiệm.
+V5286,youtube,Động lượng,75,15,11.25,1,L93–105 giữ câu hỏi ai có quyền giao qua ba lần thử khác nhau.,L121 lặp lại phần đã biết ở L9 trước khi L123 đưa hạn duyệt.
+V5286,youtube,Kiến thức và khám phá,100,10,10.00,1,"L41–47 và L95–103 phân biệt nhìn thấy lỗi, biết khách đã duyệt gì và có quyền giao.",L45 chỉ thử mã với máy của xưởng.
+V5286,youtube,Cảm xúc và thảo luận,100,5,5.00,1,"L71 và L115 cho bà ngoại tự đòi buổi tập, để ngỏ ai thường được mặc định là rảnh.",L115 chỉ cho thấy cách thu xếp của một nhà.
+V5286,youtube,Khác biệt cạnh tranh,NE,5,NE,0,packaging-common L7 không có đối chứng cạnh tranh.,brief L9 đặt giả thuyết khác phóng sự một tuyến nhưng chưa cung cấp mẫu so.
+V5286,youtube,Khả năng chuyển thể,75,5,3.75,1,"L37, L61–65 và L143–145 có tiếng động và lượt thoại có thể theo trên lời kể.",L113–115 cần ngắt khi đổi từ quyền dừng máy sang giờ đón trẻ.
+V3094,youtube,Nhu cầu và liên quan,NE,15,NE,0,packaging-common L7 ghi thiếu dữ liệu nhu cầu.,brief L5 chỉ nêu người nghe giả thuyết.
+V3094,youtube,Sức hút đề tài,100,15,15.00,1,L29–35 và L83–89 cho câu hỏi về quê hay ở lại hai cái giá dễ gọi tên là chỗ ngủ và một lần vắng mặt.,L53–59 chỉ mô tả tác động ở hai chỗ làm hư cấu.
+V3094,youtube,Tiềm năng title/thumbnail,75,15,11.25,1,"packaging-common L3–5 khớp cảnh hai người sửa chỗ viết tên ở L15–17, L125–135.",packaging-common L3 dễ gắn chín năm với lần chia tay ở L7.
+V3094,youtube,Hook và phút đầu,75,15,11.25,1,L7–13 đặt ngay hai nơi làm và một việc bạn thân phải hỏi qua xưởng.,L9 gọi rõ năm 2024 nhưng L13–15 vẫn đổi mốc lần nữa ngay sau đó.
+V3094,youtube,Động lượng,75,15,11.25,1,L93–105 giữ câu hỏi ai có quyền giao qua ba lần thử khác nhau.,L121 lặp lại phần đã biết ở L9 trước khi L123 đưa hạn duyệt.
+V3094,youtube,Kiến thức và khám phá,100,10,10.00,1,"L41–47 và L95–103 phân biệt nhìn thấy lỗi, biết khách đã duyệt gì và có quyền giao.",L45 chỉ thử mã với máy của xưởng.
+V3094,youtube,Cảm xúc và thảo luận,100,5,5.00,1,"L71 và L115 cho bà ngoại tự đòi buổi tập, để ngỏ ai thường được mặc định là rảnh.",L115 chỉ cho thấy cách thu xếp của một nhà.
+V3094,youtube,Khác biệt cạnh tranh,NE,5,NE,0,packaging-common L7 không có đối chứng cạnh tranh.,brief L9 đặt giả thuyết khác phóng sự một tuyến nhưng chưa cung cấp mẫu so.
+V3094,youtube,Khả năng chuyển thể,75,5,3.75,1,"L37, L61–65 và L143–145 có tiếng động và lượt thoại có thể theo trên lời kể.",L113–115 cần ngắt khi đổi từ quyền dừng máy sang giờ đón trẻ.
+V6817,youtube,Nhu cầu và liên quan,NE,15,NE,0,packaging-common L7 ghi thiếu dữ liệu nhu cầu.,brief L5 có tả một nhóm người nghe nhưng chưa khảo sát.
+V6817,youtube,Sức hút đề tài,100,15,15.00,1,"L5–7 cho lựa chọn ở xa một hình hài cụ thể là lời nhờ chưa gửi, L89 cho thấy nó đổi được.",L11–35 ưu tiên chuyện của Vân trước khi mở hết đề tài hai người.
+V6817,youtube,Tiềm năng title/thumbnail,75,15,11.25,1,packaging-common L3–5 có chỗ tên còn trống được trả sát chữ ở L91–95.,packaging-common L3 dễ lấy năm chia tay L45–47 làm đầu quãng chín năm.
+V6817,youtube,Hook và phút đầu,100,15,15.00,1,"L5–7 có hành động, vật gửi thay và điều Mai chưa thể biết ngay trong cảnh đầu.","L5–7 mới mở lời hứa về tình bạn, lựa chọn nghề của Mai đến ở L45."
+V6817,youtube,Động lượng,75,15,11.25,1,L65–77 biến lỗi giao việc thành lý do Vân hỏi lại mình từng chờ gì ở Mai.,L35–41 đòi đổi cả người lẫn năm sau khi một vế câu hỏi mở vừa được trả.
+V6817,youtube,Kiến thức và khám phá,100,10,10.00,1,L67–75 tách đọc rõ chữ trên màn hình khỏi biết khách đã chịu nhận và quyền gửi.,L75 xác nhận cơ chế ở tiệm này qua vài lượt giao.
+V6817,youtube,Cảm xúc và thảo luận,100,5,5.00,1,L57–61 cho một buổi làm việc tốt và một chữ của mẹ còn chưa thể đọc cùng tồn tại.,L61 để ngỏ ngày về nên chưa biết phần thiếu được bù thế nào.
+V6817,youtube,Khác biệt cạnh tranh,NE,5,NE,0,packaging-common L7 ghi thiếu oracle về khác biệt cạnh tranh.,brief L9 nêu điểm đối chiếu dự kiến chứ chưa đưa văn bản khác.
+V6817,youtube,Khả năng chuyển thể,75,5,3.75,1,"L19–29 và L97–99 có lời nói, cử động tay và tiếng trẻ giúp chuyển cảnh qua lời kể.","L77 chứa hai buổi tối trong cùng cuộc trò chuyện, cần giữ rõ người nói."
+V5286,C1,Q,4,1,4,1,L7–21 đặt việc gọi đúng người cạnh hai ước muốn khác nhau của đôi bạn chung nghề.,L9–13 chỉ hé nguyên do một lời nhờ phải qua xưởng.
+V5286,C1,C,4,1,4,1,L95–105 cho sai sót ban đầu gây thiệt cho cả hai nơi rồi buộc Vân thay cách giao bản.,L105 vẫn còn một lần phải gọi sau khi có thư xác nhận.
+V5286,C1,O,3,1,3,1,"L15, L25, L49 và L53 neo năm vào từng lần đổi chỗ làm hoặc đổi ca.",L7–15 đặt ba thời điểm gần nhau trước khi trở lại 2017 ở L25.
+V5286,C1,E,4,1,4,1,L29–33 cho chỗ ở sẵn mở được tháng thử dù phần còn lại sau chi đã biết nhỏ hơn.,L31 để ngỏ ăn ở thực chi nên chưa thể so số tiền tiết kiệm.
+V5286,C1,P,4,1,4,1,L9–13 và L121–135 cho thấy vì sao chờ báo giá và duyệt bìa đúng giờ lại là một cách giữ bạn.,"L87 giữ lại cuộc hẹn đọc giấy, đến L145 vẫn chưa biết ngày Mai về."
+V5286,C1,I,4,1,4,1,"L89 và L115 giữ hai sở thích nghề khác nhau, đồng thời mẹ Vân tự giữ được giờ tập.",L111–115 đặt hai lời mời nghề sát nhau nên hình thức hai tuyến hơi cân xứng.
+V3094,C1,Q,4,1,4,1,L7–21 đặt việc gọi đúng người cạnh hai ước muốn khác nhau của đôi bạn chung nghề.,L9–13 chỉ hé nguyên do một lời nhờ phải qua xưởng.
+V3094,C1,C,4,1,4,1,L95–105 cho sai sót ban đầu gây thiệt cho cả hai nơi rồi buộc Vân thay cách giao bản.,L105 vẫn còn một lần phải gọi sau khi có thư xác nhận.
+V3094,C1,O,3,1,3,1,"L15, L25, L49 và L53 neo năm vào từng lần đổi chỗ làm hoặc đổi ca.",L7–15 đặt ba thời điểm gần nhau trước khi trở lại 2017 ở L25.
+V3094,C1,E,4,1,4,1,L29–33 cho chỗ ở sẵn mở được tháng thử dù phần còn lại sau chi đã biết nhỏ hơn.,L31 để ngỏ ăn ở thực chi nên chưa thể so số tiền tiết kiệm.
+V3094,C1,P,4,1,4,1,L9–13 và L121–135 cho thấy vì sao chờ báo giá và duyệt bìa đúng giờ lại là một cách giữ bạn.,"L87 giữ lại cuộc hẹn đọc giấy, đến L145 vẫn chưa biết ngày Mai về."
+V3094,C1,I,4,1,4,1,"L89 và L115 giữ hai sở thích nghề khác nhau, đồng thời mẹ Vân tự giữ được giờ tập.",L111–115 đặt hai lời mời nghề sát nhau nên hình thức hai tuyến hơi cân xứng.
+V6817,C1,Q,3,1,3,1,L5–7 đặt một câu hỏi chính xác về tấm ảnh món ăn và lời nhờ bị giữ lại.,L39–45 mới cho thấy rõ Mai cũng có một quyết định nghề riêng.
+V6817,C1,C,4,1,4,1,L65–75 buộc chính người ở tiệm tự tìm bản thay vì chờ Vân sửa từ xa.,L75 còn một đợt phải đối chiếu ngày qua điện thoại.
+V6817,C1,O,3,1,3,1,"L11, L39, L55 và L65 nêu người hoặc năm ngay ở các lần đổi trục.",L35–39 lùi tám năm khi đang theo một việc gấp của Vân.
+V6817,C1,E,4,1,4,1,L15 và L85 biến chỗ ở có sẵn và một buổi gửi trễ thành điều kiện thử rồi nhận việc.,L87 kể thêm một lần nhận ngoài lịch nhưng chưa có số phí hoặc thu tăng.
+V6817,C1,P,4,1,4,1,L5–7 và L89–99 giữ nguyên tên trong điện thoại nhưng đổi điều Vân có thể gửi cho Mai.,L61 để riêng chữ chưa đọc của mẹ tới một dịp về chưa hẹn được.
+V6817,C1,I,4,1,4,1,"L59–61 đặt quyền phát biểu của người mới cạnh sự vắng mặt của Mai, tránh phân thắng thua giữa hai nơi.",L5–35 khiến tuyến Vân có ưu thế ở đầu dù L39–61 bù lại góc nhìn Mai.

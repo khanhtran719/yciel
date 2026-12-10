@@ -1,0 +1,106 @@
+{
+  "scope": "Descriptive same-text historical comparison; not matched-workflow experiment, causal effect or rater superiority",
+  "scripts": [
+    {
+      "script_id": "YT-EXP-001",
+      "historical_variant_id": "V8702",
+      "historical_narrative_total": 80.0,
+      "yciel_valid_runs": 4,
+      "yciel_totals": [
+        83.75,
+        86.25,
+        86.25,
+        88.75
+      ],
+      "yciel_median_total": 86.25,
+      "dimensions_not_identical": [
+        {
+          "dimension": "N04",
+          "historical": 75,
+          "yciel_distribution": {
+            "100": 4
+          }
+        },
+        {
+          "dimension": "N05",
+          "historical": 75,
+          "yciel_distribution": {
+            "100": 4
+          }
+        },
+        {
+          "dimension": "N07",
+          "historical": 75,
+          "yciel_distribution": {
+            "50": 1,
+            "75": 3
+          }
+        },
+        {
+          "dimension": "N08",
+          "historical": 75,
+          "yciel_distribution": {
+            "75": 3,
+            "100": 1
+          }
+        }
+      ]
+    },
+    {
+      "script_id": "YT-EXP-002",
+      "historical_variant_id": "V4108",
+      "historical_narrative_total": 86.25,
+      "yciel_valid_runs": 1,
+      "yciel_totals": [
+        91.25
+      ],
+      "yciel_median_total": 91.25,
+      "dimensions_not_identical": [
+        {
+          "dimension": "N01",
+          "historical": 75,
+          "yciel_distribution": {
+            "100": 1
+          }
+        },
+        {
+          "dimension": "N06",
+          "historical": 75,
+          "yciel_distribution": {
+            "100": 1
+          }
+        }
+      ]
+    },
+    {
+      "script_id": "YT-EXP-003",
+      "historical_variant_id": "V5286",
+      "historical_narrative_total": 91.25,
+      "yciel_valid_runs": 2,
+      "yciel_totals": [
+        97.5,
+        97.5
+      ],
+      "yciel_median_total": 97.5,
+      "dimensions_not_identical": [
+        {
+          "dimension": "N01",
+          "historical": 75,
+          "yciel_distribution": {
+            "100": 2
+          }
+        },
+        {
+          "dimension": "N05",
+          "historical": 75,
+          "yciel_distribution": {
+            "100": 2
+          }
+        }
+      ]
+    }
+  ],
+  "owner_status": "PENDING_OWNER_REVIEW",
+  "cohort_status": "STOPPED_INCOMPLETE",
+  "new_model_invocations": 0
+}

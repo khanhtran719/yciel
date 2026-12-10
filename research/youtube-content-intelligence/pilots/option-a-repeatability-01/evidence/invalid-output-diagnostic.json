@@ -1,0 +1,16 @@
+{
+  "attempt": "YT-EXP-002-r2",
+  "posthoc_diagnostic_only": true,
+  "original_status_retained": "INVALID",
+  "findings": [
+    {
+      "field": "strengths[1].evidence[0]",
+      "start": 112,
+      "end": 112,
+      "quote": "anh kẻ các cột từ thứ Hai tới thứ Bảy, điền ngày trả thợ trước.",
+      "casefold_match": true,
+      "classification": "CASE_ONLY_EXACT_QUOTE_FAILURE"
+    }
+  ],
+  "interpretation": "Quote begins lowercase anh while original sentence begins Anh. Correct line and same words modulo capitalization; not evidence of an invented scene or wrong paragraph. Frozen exact-byte quote contract still fails. No repair, reclassification or replacement run."
+}

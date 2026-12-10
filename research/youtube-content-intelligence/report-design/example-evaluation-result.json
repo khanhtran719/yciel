@@ -1,0 +1,417 @@
+{
+  "schema_version": "0.1-research",
+  "evaluation_id": "YCIEL-PILOT-002",
+  "request": {
+    "request_id": "RESEARCH-CASE-002",
+    "artifact_id": "YT-EXP-002-v2",
+    "artifact_path": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/script.md",
+    "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+    "title": "Hẹn trả vào thứ Sáu",
+    "category": "Business Case Narrative",
+    "target_audience": "Giả thuyết: người nghe phổ thông quan tâm nhà và kinh tế doanh nghiệp nhỏ",
+    "mode": "QUICK",
+    "operating_mode": "STANDARD",
+    "feature_cutoff": "2026-12-10; chưa có publication event",
+    "rubric_version": "YCIEL-0.1-research",
+    "purpose": "Private user-authorized editorial research"
+  },
+  "review_identity": {
+    "actor": "Assistant điều phối phiên nghiên cứu YCIEL",
+    "independent": false,
+    "read_ranges": [
+      "1–116"
+    ],
+    "runtime_model": null,
+    "historical_context_exposure": "Biết bối cảnh; freeze observations trước đọc scorecards trong lượt tiếp tục; không blind"
+  },
+  "evidence_status": "SCRIPT_READ; EXTERNAL_VALIDATION_NOT_RUN",
+  "strengths": [
+    "Deadline cụ thể",
+    "Nguồn80triệu có setup và chi phí chủ nhà",
+    "Kết đổi hành vi nhận việc"
+  ],
+  "weaknesses": [
+    "Tải thông tin là giả thuyết cần thử",
+    "Chưa có actual packaging/audience data"
+  ],
+  "market_evidence": {
+    "research_window": null,
+    "methodology": "Không thu dataset video vì gate quyền chưa đạt",
+    "findings": [],
+    "counterevidence": [],
+    "limitations": [
+      "Không có demand/cohort/competitor outcomes hợp lệ cho bản này"
+    ],
+    "evidence_refs": []
+  },
+  "permissions": [
+    {
+      "permission_id": "PR-SCRIPT-002",
+      "source_scope": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/script.md",
+      "purpose": "Private user-authorized editorial research",
+      "operations": [
+        "read",
+        "inference"
+      ],
+      "status": "USER_PROVIDED_REVIEW_ONLY",
+      "basis": "User explicitly requested bounded case study using accessible repo scripts",
+      "expires_at": null,
+      "ai_usage": "REVIEW_ONLY"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E002-H",
+      "source_type": "USER_ARTIFACT",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/script.md",
+      "locator": "L7–13",
+      "claim": "Hạn trả64, số dư28 và khoản300 bị lùi",
+      "claim_type": "SOURCE",
+      "retrieved_at": "2026-12-10",
+      "content_sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "permission_id": "PR-SCRIPT-002",
+      "freshness_status": "CURRENT_FOR_SCOPE",
+      "limits": "Hư cấu; không dữ liệu thị trường/người nghe"
+    },
+    {
+      "evidence_id": "E002-P",
+      "source_type": "USER_ARTIFACT",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/script.md",
+      "locator": "L23,69–79,95",
+      "claim": "Tiền tủ và mất lượt tủ đã được thiết lập và trả hệ quả",
+      "claim_type": "SOURCE",
+      "retrieved_at": "2026-12-10",
+      "content_sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "permission_id": "PR-SCRIPT-002",
+      "freshness_status": "CURRENT_FOR_SCOPE",
+      "limits": "Hư cấu; không dữ liệu thị trường/người nghe"
+    },
+    {
+      "evidence_id": "E002-C",
+      "source_type": "USER_ARTIFACT",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/script.md",
+      "locator": "L77–79 và ledger",
+      "claim": "28+80−64−42=2 trong đơn vị triệu đồng mô phỏng",
+      "claim_type": "VERIFIED",
+      "retrieved_at": "2026-12-10",
+      "content_sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "permission_id": "PR-SCRIPT-002",
+      "freshness_status": "CURRENT_FOR_SCOPE",
+      "limits": "Hư cấu; không dữ liệu thị trường/người nghe"
+    },
+    {
+      "evidence_id": "E002-R",
+      "source_type": "USER_ARTIFACT",
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/script.md",
+      "locator": "L17–39,99–105",
+      "claim": "Tải theo dõi nhiều khoản có thể cần kiểm bằng thử nghe",
+      "claim_type": "HYPOTHESIS",
+      "retrieved_at": "2026-12-10",
+      "content_sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "permission_id": "PR-SCRIPT-002",
+      "freshness_status": "CURRENT_FOR_SCOPE",
+      "limits": "Hư cấu; không dữ liệu thị trường/người nghe"
+    }
+  ],
+  "assessments": [
+    {
+      "dimension_id": "S03",
+      "status": "ASSESSED",
+      "scale": "qualitative",
+      "score": null,
+      "interpretation": "Hook có câu hỏi và hạn cụ thể",
+      "confidence": {
+        "level": "MODERATE",
+        "evidence_coverage": "Đọc toàn script1–116, brief và packaging; chưa nghe thử",
+        "source_reliability": "User-provided fictional artifact; external practice not verified",
+        "sample_adequacy": "Một script; không validation population",
+        "judge_agreement": "NOT_MEASURED",
+        "validation_status": "NOT_VALIDATED",
+        "freshness": "Hash đúng bản đọc10/12/2026",
+        "permission_status": "USER_PROVIDED_REVIEW_ONLY"
+      },
+      "evidence_refs": [
+        "E002-H"
+      ],
+      "rationale": "Hai hạn trả làm tăng ràng buộc ngay cảnh đầu",
+      "counterarguments": [
+        "Cấu trúc tốt trên chữ chưa chứng minh người xem ở lại"
+      ],
+      "improvement_priority": "OPTIONAL",
+      "missing_evidence": []
+    },
+    {
+      "dimension_id": "S11",
+      "status": "ASSESSED",
+      "scale": "qualitative",
+      "score": null,
+      "interpretation": "Payoff được chuẩn bị",
+      "confidence": {
+        "level": "MODERATE",
+        "evidence_coverage": "Đọc toàn script1–116, brief và packaging; chưa nghe thử",
+        "source_reliability": "User-provided fictional artifact; external practice not verified",
+        "sample_adequacy": "Một script; không validation population",
+        "judge_agreement": "NOT_MEASURED",
+        "validation_status": "NOT_VALIDATED",
+        "freshness": "Hash đúng bản đọc10/12/2026",
+        "permission_status": "USER_PROVIDED_REVIEW_ONLY"
+      },
+      "evidence_refs": [
+        "E002-P"
+      ],
+      "rationale": "Tiền tủ xuất hiện trước thương lượng và hệ quả còn ởL95",
+      "counterarguments": [
+        "Mức xúc động chưa được thử"
+      ],
+      "improvement_priority": "OPTIONAL",
+      "missing_evidence": []
+    },
+    {
+      "dimension_id": "V02",
+      "status": "ASSESSED",
+      "scale": "qualitative",
+      "score": null,
+      "interpretation": "Cần kiểm tải nhận thức",
+      "confidence": {
+        "level": "MODERATE",
+        "evidence_coverage": "Đọc toàn script1–116, brief và packaging; chưa nghe thử",
+        "source_reliability": "User-provided fictional artifact; external practice not verified",
+        "sample_adequacy": "Một script; không validation population",
+        "judge_agreement": "NOT_MEASURED",
+        "validation_status": "NOT_VALIDATED",
+        "freshness": "Hash đúng bản đọc10/12/2026",
+        "permission_status": "USER_PROVIDED_REVIEW_ONLY"
+      },
+      "evidence_refs": [
+        "E002-R"
+      ],
+      "rationale": "Các khoản khác loại đòi giữ phạm vi",
+      "counterarguments": [
+        "Chi tiết đã gắn với giấy và ngày; có thể dễ nghe"
+      ],
+      "improvement_priority": "OPTIONAL",
+      "missing_evidence": [
+        "Listening comprehension"
+      ]
+    },
+    {
+      "dimension_id": "M01",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "scale": "qualitative",
+      "score": null,
+      "interpretation": "UNKNOWN",
+      "confidence": {
+        "level": "UNKNOWN",
+        "evidence_coverage": "Không có input phụ thuộc",
+        "source_reliability": "User-provided fictional artifact; external practice not verified",
+        "sample_adequacy": "Một script; không validation population",
+        "judge_agreement": "NOT_MEASURED",
+        "validation_status": "NOT_VALIDATED",
+        "freshness": "Hash đúng bản đọc10/12/2026",
+        "permission_status": "USER_PROVIDED_REVIEW_ONLY"
+      },
+      "evidence_refs": [],
+      "rationale": "Chưa có market grant/data",
+      "counterarguments": [
+        "Brief audience là giả thuyết"
+      ],
+      "improvement_priority": "UNKNOWN",
+      "missing_evidence": [
+        "Permission",
+        "market evidence"
+      ]
+    },
+    {
+      "dimension_id": "P03",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "scale": "qualitative",
+      "score": null,
+      "interpretation": "UNKNOWN",
+      "confidence": {
+        "level": "UNKNOWN",
+        "evidence_coverage": "Không có input phụ thuộc",
+        "source_reliability": "User-provided fictional artifact; external practice not verified",
+        "sample_adequacy": "Một script; không validation population",
+        "judge_agreement": "NOT_MEASURED",
+        "validation_status": "NOT_VALIDATED",
+        "freshness": "Hash đúng bản đọc10/12/2026",
+        "permission_status": "USER_PROVIDED_REVIEW_ONLY"
+      },
+      "evidence_refs": [],
+      "rationale": "Thumbnail mới là concept bằng chữ",
+      "counterarguments": [
+        "Concept vẫn có thể review lời hứa"
+      ],
+      "improvement_priority": "UNKNOWN",
+      "missing_evidence": [
+        "Actual thumbnail",
+        "mobile test"
+      ]
+    }
+  ],
+  "section_reviews": [
+    {
+      "section": "Hook",
+      "locator": {
+        "artifact_id": "YT-EXP-002-v2",
+        "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+        "line_start": 7,
+        "line_end": 13
+      },
+      "narrative_function": "Thiết lập hạn trả và tiền thiếu",
+      "viewer_hypothesis": "Có thể giúp theo câu hỏi tiền không đến cùng ngày; chưa kiểm audience",
+      "risk": "Chưa đo nghe",
+      "recommended_action": "Giữ chức năng; thử nghe trước khi quyết cắt hoặc đổi"
+    },
+    {
+      "section": "Setup",
+      "locator": {
+        "artifact_id": "YT-EXP-002-v2",
+        "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+        "line_start": 17,
+        "line_end": 27
+      },
+      "narrative_function": "Năng lực và lịch thu chi",
+      "viewer_hypothesis": "Có thể giúp theo câu hỏi tiền không đến cùng ngày; chưa kiểm audience",
+      "risk": "Nhiều khoản",
+      "recommended_action": "Giữ chức năng; thử nghe trước khi quyết cắt hoặc đổi"
+    },
+    {
+      "section": "Conflict",
+      "locator": {
+        "artifact_id": "YT-EXP-002-v2",
+        "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+        "line_start": 31,
+        "line_end": 57
+      },
+      "narrative_function": "Tách khoản và hai hạn không cùng lùi",
+      "viewer_hypothesis": "Có thể giúp theo câu hỏi tiền không đến cùng ngày; chưa kiểm audience",
+      "risk": "Nhớ phạm vi hợp đồng",
+      "recommended_action": "Giữ chức năng; thử nghe trước khi quyết cắt hoặc đổi"
+    },
+    {
+      "section": "Development",
+      "locator": {
+        "artifact_id": "YT-EXP-002-v2",
+        "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+        "line_start": 61,
+        "line_end": 75
+      },
+      "narrative_function": "Thương lượng với nhu cầu chủ nhà",
+      "viewer_hypothesis": "Có thể giúp theo câu hỏi tiền không đến cùng ngày; chưa kiểm audience",
+      "risk": "Không quy chủ nhà thành phản diện",
+      "recommended_action": "Giữ chức năng; thử nghe trước khi quyết cắt hoặc đổi"
+    },
+    {
+      "section": "Turning point",
+      "locator": {
+        "artifact_id": "YT-EXP-002-v2",
+        "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+        "line_start": 77,
+        "line_end": 87
+      },
+      "narrative_function": "Chốt80 nhưng vẫn đợi tiền thật",
+      "viewer_hypothesis": "Có thể giúp theo câu hỏi tiền không đến cùng ngày; chưa kiểm audience",
+      "risk": "Nhịp bàn cờ cần thử nghe",
+      "recommended_action": "Giữ chức năng; thử nghe trước khi quyết cắt hoặc đổi"
+    },
+    {
+      "section": "Climax",
+      "locator": {
+        "artifact_id": "YT-EXP-002-v2",
+        "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+        "line_start": 91,
+        "line_end": 95
+      },
+      "narrative_function": "Tiền về và các bên chịu hệ quả",
+      "viewer_hypothesis": "Có thể giúp theo câu hỏi tiền không đến cùng ngày; chưa kiểm audience",
+      "risk": "Không là climax bắt buộc của mọi genre",
+      "recommended_action": "Giữ chức năng; thử nghe trước khi quyết cắt hoặc đổi"
+    },
+    {
+      "section": "Payoff",
+      "locator": {
+        "artifact_id": "YT-EXP-002-v2",
+        "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+        "line_start": 99,
+        "line_end": 105
+      },
+      "narrative_function": "Tách tiền mặt vốn và chênh cuối kỳ",
+      "viewer_hypothesis": "Có thể giúp theo câu hỏi tiền không đến cùng ngày; chưa kiểm audience",
+      "risk": "Mốc kỳ cần rõ",
+      "recommended_action": "Giữ chức năng; thử nghe trước khi quyết cắt hoặc đổi"
+    },
+    {
+      "section": "Ending",
+      "locator": {
+        "artifact_id": "YT-EXP-002-v2",
+        "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+        "line_start": 110,
+        "line_end": 116
+      },
+      "narrative_function": "Thay cách nhận việc bằng lịch trống",
+      "viewer_hypothesis": "Có thể giúp theo câu hỏi tiền không đến cùng ngày; chưa kiểm audience",
+      "risk": "Chưa đo sức nhớ",
+      "recommended_action": "Giữ chức năng; thử nghe trước khi quyết cắt hoặc đổi"
+    }
+  ],
+  "retention_risk_map": [
+    {
+      "locator": {
+        "artifact_id": "YT-EXP-002-v2",
+        "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+        "line_start": 17,
+        "line_end": 39
+      },
+      "kind": "QUALITATIVE",
+      "risk": "Có thể khó giữ các khoản và phạm vi",
+      "counterevidence": "Thông tin gắn với vật/người/ngày; chưa có người nghe xác nhận lỗi",
+      "validation_needed": "Comprehension task; future retention alignment chỉ khi đủ quyền"
+    }
+  ],
+  "competitive_differentiation": "INSUFFICIENT_EVIDENCE; không đọc đối thủ trong pilot",
+  "issues": [
+    {
+      "issue_id": "P002-LOAD",
+      "severity": "OPTIONAL",
+      "confirmed": false,
+      "material_hold": false,
+      "locator": {
+        "artifact_id": "YT-EXP-002-v2",
+        "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+        "line_start": 99,
+        "line_end": 105
+      },
+      "problem": "Có thể nhầm chênh cuối kỳ với số dư tại thứSáu",
+      "recommended_change": "Kiểm bằng câu hỏi comprehension trước khi cân nhắc sửa",
+      "expected_mechanism": "Xác định có cần thêm hoặc bớt tín hiệu phân kỳ",
+      "validation_method": "Người nghe thật trả lời tự do tiền/vốn/lợi nhuận; consent và protocol trước run",
+      "counterevidence": "Script đã phân biệt vốn và chênh, phép tính khớp",
+      "evidence_refs": [
+        "E002-C",
+        "E002-R"
+      ]
+    }
+  ],
+  "decision": {
+    "recommendation": "RESEARCH_MORE",
+    "rationale": "Phù hợp thử nghe có mục tiêu; chưa đủ evidence cho production decision",
+    "blocking_items": [
+      "Independent review",
+      "Human acceptance v2",
+      "Actual packaging and production rights"
+    ],
+    "human_status": "PENDING",
+    "human_evidence_ref": null
+  },
+  "validation_results": [
+    {
+      "experiment_id": "EXP-003",
+      "status": "BLOCKED",
+      "run_ids": [],
+      "result_summary": "Không có human ratings",
+      "limitations": "Không tính case study là human validation"
+    }
+  ],
+  "predictive_claims_enabled": false
+}

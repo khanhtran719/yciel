@@ -1,0 +1,34 @@
+{
+  "task": "full-review-3-preloaded",
+  "session_id": 46962,
+  "exit_code_collected": 0,
+  "thread_id": "01a25bb8-8be8-7fb2-9491-1a4fe1db8c38",
+  "requested_model": "gpt-6.2-astra",
+  "requested_effort": "high",
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "event_log_file": "ytco-full-review-3-preloaded-events.jsonl",
+  "event_log_sha256": "12e95d055cef7e7ddf251c6841f5eb6e32fdddfeaf68a7bf029e8ed7e3696768",
+  "prompt_sha256": "72c13fb16d372ef81025890941ac37a035d59956145a85e529c847895669d193",
+  "terminal_usage_reported": {
+    "input_tokens": 1046029,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 22277,
+    "reasoning_output_tokens": 0
+  },
+  "input_delivery": "preloaded_full_text_with_line_numbers",
+  "review_output_locked_before_coordinator_condition_analysis": true,
+  "selected_candidate": "C / V6817",
+  "coordinator_disposition": "Accept C for owner review under frozen protocol; reciprocal perspective and request/payoff support choice, despite lower Q and descriptive C1 sum. Minor S03-04/-05 accepted as current-version trade-offs. Shared packaging S03-01 resolved in recommendation by selecting existing concept Chừa chỗ cho một cái tên; frozen packet unchanged. A/B remain available alternatives, B has clearer opening year.",
+  "manual_oracle_checks": [
+    "2015 to2024=9years;2017 separation to2024=7years",
+    "7.2-1.5=5.7 and6.0-0.6=5.4 are incomplete expense baskets, not comparative savings",
+    "Receipt string ranges parsed by coordinator; raw receipt unchanged."
+  ],
+  "limitations": [
+    "Composite structural treatment, no causal attribution to one method.",
+    "Single critic and no listener outcome.",
+    "No source authentication, legal approval or production admission."
+  ]
+}

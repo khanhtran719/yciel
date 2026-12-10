@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-10T03:18:49.934824+00:00",
+  "links_checked": 62,
+  "broken_links": [],
+  "json_files_checked": 47,
+  "json_errors": [],
+  "frozen_file_changes": [],
+  "registry_rows": 8,
+  "valid_rows": 7,
+  "invalid_rows": 1,
+  "original_protocol_registry_rows": 14,
+  "original_actual_runs_sum": 0,
+  "no_new_launch_after_stop": "Operator stopped further launches; 001r4 and003r2 were already in flight; see timestamped intents",
+  "semantic_scope": "Artifact checks, not model validity"
+}

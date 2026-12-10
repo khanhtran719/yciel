@@ -1,0 +1,105 @@
+{
+  "record_id": "YCIEL-NARRATIVE-LAB-G5-OUTCOME-01",
+  "observed_at_utc": "2026-12-10T17:13:46.016892+00:00",
+  "observed_at_local": "2026-12-11T00:13:46.016892+07:00",
+  "status": "G5_ACCEPTED_CONTENT_WORKFLOW_COMMIT_WAITING_APPROVAL",
+  "dispatch_record": "dispatch.json",
+  "receiver_thread_id": "01a259d8-819e-7923-91c7-5d170ef3f36f",
+  "receiving_turn_id": "01a260dc-ea8b-7081-8765-69ae2b0f9a2e",
+  "receiver_status_observed": {
+    "type": "active",
+    "activeFlags": [
+      "waitingOnApproval"
+    ]
+  },
+  "commit": {
+    "status": "PENDING_EXECUTION_APPROVAL_IN_RECEIVING_THREAD",
+    "HEAD_observed": "f3ff8ff3110506526055d429ef1ce1f101c4e039",
+    "commit_created_by_yciel": false,
+    "approval_detail": "Application reports waitingOnApproval during the receiving coordinator commit step; the pending command/approval reason was not exposed by read_thread. No automatic rejection observed."
+  },
+  "variants": [
+    {
+      "version": "B001-v2-YCIEL",
+      "path_in_narrative_lab": "research/youtube-content-optimization/phase-13-validation/editorial-revisions/B001-v2-YCIEL/script.md",
+      "sha256": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc",
+      "G4": "PASS_IN_SCOPE",
+      "G5": "ACCEPTED"
+    },
+    {
+      "version": "B002-v2",
+      "path_in_narrative_lab": "research/youtube-content-optimization/phase-13-validation/editorial-revisions/B002-v2/script.md",
+      "sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71",
+      "G4": "PASS_IN_SCOPE",
+      "G5": "ACCEPTED"
+    },
+    {
+      "version": "C003-v2",
+      "path_in_narrative_lab": "research/youtube-content-optimization/phase-13-validation/editorial-revisions/C003-v2/script.md",
+      "sha256": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742",
+      "G4": "PASS_IN_SCOPE",
+      "G5": "ACCEPTED"
+    }
+  ],
+  "receiver_evidence": [
+    {
+      "path_in_narrative_lab": "research/youtube-content-optimization/phase-13-validation/evidence/yciel-g5-acceptance/verification.json",
+      "sha256": "ecd0da822cd2c614b76ea9e8740f8821df8379f8e0e462698c8d694c2e812468"
+    },
+    {
+      "path_in_narrative_lab": "research/youtube-content-optimization/phase-13-validation/g5-acceptance.md",
+      "sha256": "360e30ce3408ca78ad4eb8c519d931756eb154725db1133150ef875975edb973"
+    },
+    {
+      "path_in_narrative_lab": "research/youtube-content-optimization/phase-13-validation/g4-yciel-reconciliation.md",
+      "sha256": "3b39436e806a7d0f611aae649aa08f5629c6e16f04b654674701f33aba6d5b17"
+    },
+    {
+      "path_in_narrative_lab": "research/youtube-content-optimization/phase-13-validation/owner-acceptance.md",
+      "sha256": "09f6eadb1294980f1db4e935126f79e82a772a2766a8d9603406eb88b0d38e07"
+    }
+  ],
+  "receiver_receipt_snapshot": {
+    "path": "receiver-verification-observed.json",
+    "sha256": "ecd0da822cd2c614b76ea9e8740f8821df8379f8e0e462698c8d694c2e812468"
+  },
+  "receiver_checks": {
+    "PASS": 14,
+    "FAIL": 0
+  },
+  "yciel_read_only_confirmation": {
+    "three_received_scripts_match_owner_approved_hashes": true,
+    "three_local_approved_scripts_unchanged": true,
+    "receiver_output_snapshot_hashes_verified": 13,
+    "receiver_output_snapshot_mismatches": [],
+    "old_source_001_preserved": true,
+    "not_a_new_semantic_review": true
+  },
+  "foundation": {
+    "state_import": "NOT_PERFORMED",
+    "validator": "NOT_RUN",
+    "G1_G2_G3_reissued": false,
+    "state_machine_acceptance_claimed": false
+  },
+  "phase_13": {
+    "status": "ACCEPTED_WITH_LIMITATIONS",
+    "decision_commit": "86efb2caeb874a61c2b8048352a942cc3189f6f5",
+    "decision_record": {
+      "path": "owner-acceptance.md",
+      "sha256": "09f6eadb1294980f1db4e935126f79e82a772a2766a8d9603406eb88b0d38e07"
+    },
+    "system_decision": "KEEP_CURRENT_SYSTEM"
+  },
+  "coordination": {
+    "messages_dispatched_by_yciel": 1,
+    "parallel_writer_or_chat_created": false,
+    "source_writes_or_git_actions_by_yciel": 0,
+    "write_owner": "Existing Narrative Lab thread"
+  },
+  "not_inferred": [
+    "Audience or predictive validation",
+    "Publishing or production admission",
+    "Foundation state acceptance"
+  ],
+  "scope": "Content/workflow G5 is complete on disk. Local Git commit remains pending execution approval in the receiving thread."
+}

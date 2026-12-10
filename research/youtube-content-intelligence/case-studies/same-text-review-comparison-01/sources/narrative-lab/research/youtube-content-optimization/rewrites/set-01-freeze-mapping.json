@@ -1,0 +1,43 @@
+{
+  "date_utc": "2026-12-09T10:27:11.216656+00:00",
+  "before_review": true,
+  "script_set": 1,
+  "mapping": [
+    {
+      "condition": "B",
+      "variant_id": "V2510",
+      "source": "rewrites/script-01/B-targeted.md",
+      "source_sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+      "packet": "rewrites/review-packets/set-01/V2510.md",
+      "packet_sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+      "masked_header_lines": []
+    },
+    {
+      "condition": "C",
+      "variant_id": "V6138",
+      "source": "rewrites/script-01/C-structural.md",
+      "source_sha256": "ef4d505b4306781507f0dd2edb84f05509e21e37bb94a40097828602eb079119",
+      "packet": "rewrites/review-packets/set-01/V6138.md",
+      "packet_sha256": "ef4d505b4306781507f0dd2edb84f05509e21e37bb94a40097828602eb079119",
+      "masked_header_lines": []
+    },
+    {
+      "condition": "A",
+      "variant_id": "V8702",
+      "source": "rewrites/script-01/A-original.md",
+      "source_sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "packet": "rewrites/review-packets/set-01/V8702.md",
+      "packet_sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "masked_header_lines": []
+    }
+  ],
+  "files": {
+    "source-context.md": "d346b4639479700bd910ce980820ac99d3572a0ee3bb60af68886fd125202d04",
+    "packaging-common.md": "8aa94c2b74f019dd181be583b720e2d4870e1b93c237dff0f1c455e832b26910",
+    "simulation-oracle.md": "7dc1127bf9ab6a58fa5f79f41d9d869a7996bff9fa0bf14a9238b440525e59a3",
+    "V8702.md": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+    "V6138.md": "ef4d505b4306781507f0dd2edb84f05509e21e37bb94a40097828602eb079119",
+    "V2510.md": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+    "brief.md": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132"
+  }
+}

@@ -1,0 +1,13 @@
+phase,date,evidence,decision,status
+04,2026-12-10,L01;L11–L22; Narrative Lab rubrics; rubric-dimension-matrix.csv,Rubric đa trục; gates tách score; không universal viral score,DESIGN_COMPLETE_WITH_LIMITATIONS
+05,2026-12-10,L11–L22; scoring-model-alternatives.md; no fitted model,Chọn hybrid editorial có gates; giữ confidence định tính và abstention,DESIGN_COMPLETE_WITH_LIMITATIONS
+06,2026-12-10,skill-catalog.csv; Narrative Lab studio/S3; no production SKILL edits,31 ứng viên hợp nhất 6 nhóm; MVP tái dùng S3/S4 và coordinator,DESIGN_COMPLETE_WITH_LIMITATIONS
+07,2026-12-10,experiment-registry.csv; L11–L22; bounded case distinct from experiments,Đủ14protocol;0runs; reliability/predictive validity chưa thiết lập,DESIGN_COMPLETE_VALIDATION_BLOCKED
+08,2026-12-10,Narrative Lab studio; policy docs; arch official docs; cost assumptions,"Giữ foundation; files+workflow trước, Python/SQLite khi nhu cầu thật; no new runtime",DESIGN_COMPLETE_WITH_LIMITATIONS
+09,2026-12-10,evaluation-result.schema.json; example-evaluation-result.json; script002 hash,Report/schema7entity và example đọc thật; disable predictive fields,DESIGN_COMPLETE_PENDING_ARTIFACT_CHECK
+CASE,2026-12-10,narrative-lab-snapshot.json; pilot-observations-frozen.md; historical scorecards,Đọc3script v2 đủ; so reviewer v1 theo revision; repo không sửa,BOUNDED_PILOT_COMPLETED_WITH_LIMITATIONS
+10,2026-12-10,Phases00–09; case; self-red-team; no predictive validation,Overall CONDITIONAL GO pilot A; B grant+ablation; C research-only; D NO-GO hiện tại,RESEARCH_SYNTHESIS_COMPLETE_WITH_LIMITATIONS
+00,2026-12-10,31 scholarly;13 FULL_SECTIONS;20 claims,Final reconciliation of existing artifacts: Scoping review limited,ACCEPTED_WITH_LIMITATIONS
+01,2026-12-10,Official API docs;capability matrix,Final reconciliation of existing artifacts: Documentation only; no authenticated call,ACCEPTED_WITH_LIMITATIONS
+02,2026-12-10,Developer policies;derived amendment,Final reconciliation of existing artifacts: Collection/calibration blocked,ACCEPTED_WITH_LIMITATIONS
+03,2026-12-10,12vendor official pages;30channel/300video design,Final reconciliation of existing artifacts: Benchmark complete; no market collection,ACCEPTED_WITH_LIMITATIONS

@@ -1,0 +1,19 @@
+{
+  "captured_at_utc": "2026-12-10T14:57:33.072554+00:00",
+  "source_chat": "01a259d8-819e-7923-91c7-5d170ef3f36f",
+  "source_chat_status": "active; C003 revision note reports content complete; source verification pending",
+  "source_head_observed": "c49866044f0478658b6d90f483cf1d29d444d8d6",
+  "baseline_sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+  "files": [
+    {
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/editorial-revisions/C003-v2/script.md",
+      "snapshot": "research/youtube-content-intelligence/decisions/agent-led-editorial-selection-01/C003-v2-for-approval.md",
+      "sha256": "9e2f034b3a0b82835973e97e3f59f2c928fb09085fee0c870af3abf80c9a0595"
+    },
+    {
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/editorial-revisions/C003-v2/revision-note.md",
+      "snapshot": "research/youtube-content-intelligence/decisions/agent-led-editorial-selection-01/C003-source-revision-note.md",
+      "sha256": "5046213482ba1faef62344f0427e13288db4bec48b9e1273015e51439fffe12b"
+    }
+  ]
+}

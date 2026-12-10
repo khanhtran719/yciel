@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "task": "ytco13_market_listener_review",
+  "exit_code": 0,
+  "started_at_utc": "2026-12-10T03:16:29.417282+00:00",
+  "finished_at_utc": "2026-12-10T03:18:10.389969+00:00",
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "actual_configuration_note": "Requested flags recorded; event stream not used to infer an unreported serving model.",
+  "usage_reported_by_cli": {
+    "input_tokens": 194469,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5446,
+    "reasoning_output_tokens": 0
+  },
+  "event_count": 31,
+  "completed_command_items": 13,
+  "raw_final_exists": true,
+  "raw_final_sha256": "0af70025c9d8ba756100316b7a2694addd54f2f1653e97f3d8056e946492cd03",
+  "prompt_sha256": "1bdc77ddbba2ae4aaec706a8df345eb624072a03e0cec24f3953b051485fd4cc",
+  "input_freeze_sha256": "0e64ef642511b914156366d2ea91b71282c219da510ac5086e89c978ec13f8cf",
+  "reviewer_count": 1,
+  "limitations": "One AI review based on text and bounded market context; no real listener, audio, Studio or owner acceptance. No independent re-review of this assessment."
+}

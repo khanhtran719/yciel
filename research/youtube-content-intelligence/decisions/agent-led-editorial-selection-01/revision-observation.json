@@ -1,0 +1,9 @@
+{
+  "observed_at_utc": "2026-12-10T14:21:47.578239+00:00",
+  "source": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/editorial-revisions/B002-v2/script.md",
+  "snapshot": "B002-v2-observed.md",
+  "sha256": "07ee75e89542018b6c3b97e9b7bad9060449bc437edf696b1b57b8f7a8e4eebc",
+  "source_chat_status_at_read": "active after previously reported gateway failure",
+  "status": "PROVISIONAL_SNAPSHOT_NOT_SOURCE_HANDOFF",
+  "line_count": 112
+}

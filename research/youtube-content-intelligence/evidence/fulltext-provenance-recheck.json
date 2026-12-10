@@ -1,0 +1,50 @@
+[
+  {
+    "source_id": "L11",
+    "original_cache_hash": "358acd1c14f10a279ebe9f1d8bae5948fd0a43807b39f2a956dfa78eb4a3c391",
+    "refetch_hash": "358acd1c14f10a279ebe9f1d8bae5948fd0a43807b39f2a956dfa78eb4a3c391",
+    "identical": true
+  },
+  {
+    "source_id": "L12",
+    "original_cache_hash": "7150bfdc19edcfc5bf390c187a82116a6a9e69f3302863ad18f9ae094b0ae9f6",
+    "refetch_hash": "7150bfdc19edcfc5bf390c187a82116a6a9e69f3302863ad18f9ae094b0ae9f6",
+    "identical": true
+  },
+  {
+    "source_id": "L14",
+    "original_cache_hash": "86aaa444d2fbcb6af283336a269084e626a60a151558dc75034b32ac15e63d48",
+    "refetch_hash": "86aaa444d2fbcb6af283336a269084e626a60a151558dc75034b32ac15e63d48",
+    "identical": true
+  },
+  {
+    "source_id": "L15",
+    "original_cache_hash": "64b60e7f70639d27e90c90123b2bf49da98e022a51062699d2351ca104c6eee5",
+    "refetch_hash": "64b60e7f70639d27e90c90123b2bf49da98e022a51062699d2351ca104c6eee5",
+    "identical": true
+  },
+  {
+    "source_id": "L16",
+    "original_cache_hash": "a09a6b96a1b98bbf8b5547656c64bf01371dd996cdddd5e883bd28bb6ec52774",
+    "refetch_hash": "a09a6b96a1b98bbf8b5547656c64bf01371dd996cdddd5e883bd28bb6ec52774",
+    "identical": true
+  },
+  {
+    "source_id": "L17",
+    "original_cache_hash": "dcde330abe3ab4c228d0075afc29c3f046236f5b42e746b545c149eb5426ae2d",
+    "refetch_hash": "dcde330abe3ab4c228d0075afc29c3f046236f5b42e746b545c149eb5426ae2d",
+    "identical": true
+  },
+  {
+    "source_id": "L20",
+    "original_cache_hash": "4d9d25f7ed74d7b15675edbda1b3fca3fcdcec4063c5dc853520fadb38908d6c",
+    "refetch_hash": "4d9d25f7ed74d7b15675edbda1b3fca3fcdcec4063c5dc853520fadb38908d6c",
+    "identical": true
+  },
+  {
+    "source_id": "L21",
+    "original_cache_hash": "e7b96081c402f20ac8d44468602dffa5a0be8ab100cc0078ce8ac597b392c062",
+    "refetch_hash": "e7b96081c402f20ac8d44468602dffa5a0be8ab100cc0078ce8ac597b392c062",
+    "identical": true
+  }
+]

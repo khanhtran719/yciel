@@ -1,0 +1,517 @@
+{
+  "status": "PASS_WITHIN_SCOPE",
+  "checked_at_utc": "2026-12-10T15:27:11.477480+00:00",
+  "workflow": "AGENT_LED_SELECTION_AND_REVISION / OWNER_FINAL_APPROVAL_PENDING",
+  "selected": {
+    "B001-v2-YCIEL": {
+      "file": "B001-v2-YCIEL-for-approval.md",
+      "sha256": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc",
+      "body_units": 1844,
+      "author": "YCIEL coordinator; L61 adopted from observed Narrative Lab v2"
+    },
+    "B002-v2": {
+      "file": "B002-v2-for-approval.md",
+      "sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71",
+      "body_units": 2662,
+      "author": "Narrative Lab"
+    },
+    "C003-v2": {
+      "file": "C003-v2-for-approval.md",
+      "sha256": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742",
+      "body_units": 3560,
+      "author": "Narrative Lab"
+    }
+  },
+  "manual_semantic_review": {
+    "actor": "YCIEL coordinator",
+    "independent": false,
+    "C003": {
+      "report": "C003-revision-review.md",
+      "read_scope": "baseline L1-99; complete four-line initial diff L33,39,49,53; final L39 explicitly re-read after concurrent source refinement; all other bytes from previously read selected snapshot unchanged",
+      "status": "PASS within internal chronology, knowledge, simulation and causal dependencies",
+      "late_refinement": "Restores shared My Tho origin specified in original L39 and own brief; no new chronology, financial or legal claim"
+    },
+    "B001": {
+      "report": "B001-revision-review.md",
+      "read_scope": "baseline L1-101; draft-01 L1-97; draft-02 changes L63/L71 read; final change L61 read; source candidate full baseline-to-v2 diff and revision note read",
+      "status": "PASS within modified C5 and read dependencies",
+      "selection": "Combined candidate after comparing available source/local revisions; no new numeric score"
+    },
+    "B002": {
+      "report": "revision-review.md",
+      "scope": "prior final review retained; current exact selected hash rechecked, not newly rescored"
+    }
+  },
+  "mechanical_checks": [
+    {
+      "name": "B001-v2-YCIEL exact selected bytes",
+      "status": "PASS",
+      "detail": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc",
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "B001-v2-YCIEL body count",
+      "status": "PASS",
+      "detail": 1844,
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "B002-v2 exact selected bytes",
+      "status": "PASS",
+      "detail": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71",
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "B002-v2 body count",
+      "status": "PASS",
+      "detail": 2662,
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "C003-v2 exact selected bytes",
+      "status": "PASS",
+      "detail": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742",
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "C003-v2 body count",
+      "status": "PASS",
+      "detail": 3560,
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "Frozen/live baseline B-targeted.mdresearch/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/script-01",
+      "status": "PASS",
+      "detail": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "Frozen/live baseline C-structural.mdresearch/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/script-03",
+      "status": "PASS",
+      "detail": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "B001 only C5 changed",
+      "status": "PASS",
+      "detail": [
+        "## C5 · Giá cao hơn"
+      ],
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "B001 C5 count and reduction",
+      "status": "PASS",
+      "detail": {
+        "C5_before": 509,
+        "C5_after": 377,
+        "whole_reduction": 132
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "Final refinement only re-read L61",
+      "status": "PASS",
+      "detail": [
+        61
+      ],
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "Prior polish remains limited to re-read L63/L71",
+      "status": "PASS",
+      "detail": [
+        63,
+        71
+      ],
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "Observed source B001 candidate byte binding",
+      "status": "PASS",
+      "detail": "08c73f63428f46fef1bafcf178b4da8c7c1f3451146a7ffbf49ab94f8c303f53",
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "Final L61 adopts exact source clarification",
+      "status": "PASS",
+      "detail": "Ở cùng kho, một chiếc máy xay của shop gia dụng khác được trả về với cối nứt. Vinh để riêng, chờ cơ sở kỹ thuật kiểm; anh không thể nhìn vết nứt rồi kết luận máy còn an toàn.",
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "C003 four-line scope remains bound",
+      "status": "PASS",
+      "detail": [
+        33,
+        39,
+        49,
+        53
+      ],
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "B002-v2 source matches selected",
+      "status": "PASS",
+      "detail": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/editorial-revisions/B002-v2/script.md",
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "C003-v2 final source capture binding",
+      "status": "PASS",
+      "detail": {
+        "source_capture_manifest": "C003-final-source-manifest.json",
+        "captured_at_utc": "2026-12-10T15:25:58.478947+00:00",
+        "sha256": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742",
+        "note": "Pinned copy of actual source read at capture; source may continue independently. Earlier failed live-source equality is retained in attempt-02."
+      },
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "set-01 brief.md binding",
+      "status": "PASS",
+      "detail": {
+        "sha256": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132",
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/brief.md"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "set-01 simulation-oracle.md binding",
+      "status": "PASS",
+      "detail": {
+        "sha256": "7dc1127bf9ab6a58fa5f79f41d9d869a7996bff9fa0bf14a9238b440525e59a3",
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/simulation-oracle.md"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "set-01 source-context.md binding",
+      "status": "PASS",
+      "detail": {
+        "sha256": "d346b4639479700bd910ce980820ac99d3572a0ee3bb60af68886fd125202d04",
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/source-context.md"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "set-03 brief.md binding",
+      "status": "PASS",
+      "detail": {
+        "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16",
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/brief.md"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "set-03 simulation-oracle.md binding",
+      "status": "PASS",
+      "detail": {
+        "sha256": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a",
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/simulation-oracle.md"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "set-03 source-context.md binding",
+      "status": "PASS",
+      "detail": {
+        "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588",
+        "snapshot": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/source-context.md"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "Simulation arithmetic 220 - 120",
+      "status": "PASS",
+      "detail": {
+        "actual": "100",
+        "expected": "100"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "Simulation arithmetic 130 - 100",
+      "status": "PASS",
+      "detail": {
+        "actual": "30",
+        "expected": "30"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "Simulation arithmetic 7.2 - 1.5",
+      "status": "PASS",
+      "detail": {
+        "actual": "5.7",
+        "expected": "5.7"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "Simulation arithmetic 6 - 0.6",
+      "status": "PASS",
+      "detail": {
+        "actual": "5.4",
+        "expected": "5.4"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "Simulation arithmetic 5.7 - 5.4",
+      "status": "PASS",
+      "detail": {
+        "actual": "0.3",
+        "expected": "0.3"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "Simulation arithmetic 6.5 - 2 - 1",
+      "status": "PASS",
+      "detail": {
+        "actual": "3.5",
+        "expected": "3.5"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "B001 locator 61 shop gia dụng khác",
+      "status": "PASS",
+      "detail": {
+        "line": 61,
+        "quote": "shop gia dụng khác"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "B001 locator 61 chờ cơ sở kỹ thuật kiểm",
+      "status": "PASS",
+      "detail": {
+        "line": 61,
+        "quote": "chờ cơ sở kỹ thuật kiểm"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "B001 locator 63 chịu trả một trăm ba mươi nghìn",
+      "status": "PASS",
+      "detail": {
+        "line": 63,
+        "quote": "chịu trả một trăm ba mươi nghìn"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "B001 locator 65 Nếu bán được giá dự kiến",
+      "status": "PASS",
+      "detail": {
+        "line": 65,
+        "quote": "Nếu bán được giá dự kiến"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "B001 locator 67 đã chi dù chọn cách nào",
+      "status": "PASS",
+      "detail": {
+        "line": 67,
+        "quote": "đã chi dù chọn cách nào"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "B001 locator 69 chưa có nghĩa là đã tái chế",
+      "status": "PASS",
+      "detail": {
+        "line": 69,
+        "quote": "chưa có nghĩa là đã tái chế"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "B001 locator 71 hai ngày",
+      "status": "PASS",
+      "detail": {
+        "line": 71,
+        "quote": "hai ngày"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "B001 locator 71 Nếu chưa ai nhận đúng đôi giày có vệt với giá và cước đã báo",
+      "status": "PASS",
+      "detail": {
+        "line": 71,
+        "quote": "Nếu chưa ai nhận đúng đôi giày có vệt với giá và cước đã báo"
+      },
+      "execution": "Inherited from attempt-02 on unchanged bound input; see rechecked rows"
+    },
+    {
+      "name": "C003 locator 33",
+      "status": "PASS",
+      "detail": {
+        "line": 33,
+        "quote": "Trước tối Vân chỉ gửi Mai tấm ảnh món ăn"
+      },
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "C003 locator 39",
+      "status": "PASS",
+      "detail": {
+        "line": 39,
+        "quote": "Cuối năm 2015, trước lần chia phòng năm 2017"
+      },
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "C003 locator 49",
+      "status": "PASS",
+      "detail": {
+        "line": 49,
+        "quote": "Họ đã duyệt bản nào?"
+      },
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "C003 locator 53",
+      "status": "PASS",
+      "detail": {
+        "line": 53,
+        "quote": "bản lưu muộn hơn vẫn đang chờ khách duyệt"
+      },
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "Protected pre-existing files unchanged",
+      "status": "PASS",
+      "detail": {
+        "preexisting_count": 279,
+        "unchanged": 274,
+        "navigation_updates": [
+          "research/youtube-content-intelligence/README.md",
+          "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/owner-handoff.md",
+          "research/youtube-content-intelligence/decisions/agent-led-editorial-selection-01/README.md",
+          "research/youtube-content-intelligence/decisions/decision-log.md",
+          "research/youtube-content-intelligence/research-progress.md"
+        ],
+        "unexpected": []
+      },
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "Authored local file links",
+      "status": "PASS",
+      "detail": {
+        "count": 173,
+        "broken": [],
+        "excluded": "URL fetches, fragment validation, source-relative links in byte-preserved source note"
+      },
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "Existing decision JSON syntax",
+      "status": "PASS",
+      "detail": {
+        "files": 13,
+        "not_schema_conformance": true
+      },
+      "execution": "Rechecked after final C003 refinement"
+    },
+    {
+      "name": "C003 late refinement only L39 with shared origin",
+      "status": "PASS",
+      "detail": {
+        "changed_lines": [
+          39
+        ],
+        "final_L39": "Cuối năm 2015, trước lần chia phòng năm 2017, Mai với Vân còn làm chung ca ở tiệm in dưới chân cầu thang một chung cư cũ tại TP.HCM. Hai đứa cùng quê Mỹ Tho, hết giờ đứa xong trước đứng đó đợi. Có bữa Mai đứng mãi. Chuyện một cái tên trên bìa sổ đã sửa xong lâu rồi mà Vân với bà giáo còn ngồi chụm đầu ngoài quầy."
+      },
+      "execution": "Rechecked after final C003 refinement"
+    }
+  ],
+  "check_summary": {
+    "pass": 45,
+    "fail": 0
+  },
+  "simulation_arithmetic": [
+    {
+      "claim": "B001 incremental receipts",
+      "formula": "220 - 120",
+      "actual": "100",
+      "expected": "100",
+      "scope": "thousand VND; simulated expected sale and incremental costs"
+    },
+    {
+      "claim": "B001 difference",
+      "formula": "130 - 100",
+      "actual": "30",
+      "expected": "30",
+      "scope": "thousand VND; offer vs conditional net receipts, not total profit"
+    },
+    {
+      "claim": "C003 Van city residual",
+      "formula": "7.2 - 1.5",
+      "actual": "5.7",
+      "expected": "5.7",
+      "scope": "million VND/month, before unlisted expenses"
+    },
+    {
+      "claim": "C003 Van trial residual",
+      "formula": "6 - 0.6",
+      "actual": "5.4",
+      "expected": "5.4",
+      "scope": "million VND/month, different included expense basket"
+    },
+    {
+      "claim": "C003 partial residual difference",
+      "formula": "5.7 - 5.4",
+      "actual": "0.3",
+      "expected": "0.3",
+      "scope": "not a savings advantage"
+    },
+    {
+      "claim": "C003 Mai partial residual",
+      "formula": "6.5 - 2 - 1",
+      "actual": "3.5",
+      "expected": "3.5",
+      "scope": "approximately; rent approximately 2, excludes other expenses"
+    }
+  ],
+  "revision_note": "Attempt-01 bound B001 draft-02. Attempt-02 bound final B001 but detected source C003 drift. Current receipt rechecks new C003 capture and all selected hashes/counts/links/protection; unaffected passing checks explicitly inherited under unchanged versions.",
+  "source_coordination": {
+    "thread": "01a259d8-819e-7923-91c7-5d170ef3f36f",
+    "observed_sequence": [
+      "active editing C003",
+      "systemError gateway; C003 script/note present, B001 revision absent",
+      "active again editing B001 at final status read"
+    ],
+    "source_writes_by_yciel": 0,
+    "source_chat_control_actions": 0,
+    "C003_source_verification_present": false,
+    "B001_source_revision_present_at_this_check": true,
+    "note": "No writes or control of source chat. Source work resumed; B001 source compared and L61 adopted; C003 later L39 refinement adopted. Final owner package is pinned to captured hashes.",
+    "B001_source_candidate_compared": "08c73f63428f46fef1bafcf178b4da8c7c1f3451146a7ffbf49ab94f8c303f53",
+    "comparison_manifest": "B001-source-comparison.json",
+    "C003_source_receipt_used": false,
+    "C003_scope_basis": "Own full baseline read, all four changed paragraphs, then final L39 re-read; source snapshot frozen at captured hash",
+    "C003_final_source_manifest": "C003-final-source-manifest.json"
+  },
+  "owner_acceptance": "PENDING",
+  "numeric_rescoring": "NOT_RUN",
+  "new_independent_review": "NOT_RUN",
+  "listening_audience_tests": "NOT_RUN",
+  "predictive_validation": "NOT_RUN",
+  "production_admission": "NOT_GRANTED",
+  "limits": [
+    "AI editorial judgment, not measured audience improvement",
+    "Arithmetic validates supplied simulations only",
+    "External source verification and legal review not newly run",
+    "No resumed cohort, no change to original experiment registry",
+    "No JSON Schema standards conformance claim"
+  ],
+  "prior_receipts": [
+    "portfolio-verification-attempt-01.json",
+    "portfolio-verification-attempt-02.json"
+  ]
+}

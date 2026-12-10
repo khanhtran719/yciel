@@ -1,0 +1,136 @@
+{
+  "checked_at_utc": "2026-12-10T14:30:01.005507+00:00",
+  "actor": "YCIEL coordinator; follow-up self-review, contaminated by prior reviews; not independent G3",
+  "before_sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+  "after_sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71",
+  "full_read_ranges": {
+    "before": [
+      [
+        1,
+        60
+      ],
+      [
+        61,
+        118
+      ]
+    ],
+    "after_observed": [
+      [
+        1,
+        112
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "chapter": "C1",
+      "unchanged": true,
+      "before_units": 217,
+      "after_units": 217
+    },
+    {
+      "chapter": "C2",
+      "unchanged": false,
+      "before_units": 501,
+      "after_units": 290
+    },
+    {
+      "chapter": "C3",
+      "unchanged": true,
+      "before_units": 347,
+      "after_units": 347
+    },
+    {
+      "chapter": "C4",
+      "unchanged": true,
+      "before_units": 371,
+      "after_units": 371
+    },
+    {
+      "chapter": "C5",
+      "unchanged": true,
+      "before_units": 635,
+      "after_units": 635
+    },
+    {
+      "chapter": "C6",
+      "unchanged": true,
+      "before_units": 243,
+      "after_units": 243
+    },
+    {
+      "chapter": "C7",
+      "unchanged": false,
+      "before_units": 360,
+      "after_units": 313
+    },
+    {
+      "chapter": "C8",
+      "unchanged": true,
+      "before_units": 246,
+      "after_units": 246
+    }
+  ],
+  "body_units_before_after": [
+    2920,
+    2662
+  ],
+  "units_definition": "Whitespace-delimited units in body; excludes title, chapter headings, fiction label and blanks; not lexical Vietnamese words or audio duration",
+  "changed_chapters": [
+    "C2",
+    "C7"
+  ],
+  "preserved_chapters": 6,
+  "simulation_arithmetic": [
+    {
+      "claim": "Thursday available",
+      "formula": "120 + 600 - 692",
+      "actual": 28,
+      "expected": 28
+    },
+    {
+      "claim": "Friday after both payments",
+      "formula": "28 + 80 - 64 - 42",
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "claim": "Remaining signed installment",
+      "formula": "300 - 80",
+      "actual": 220,
+      "expected": 220
+    },
+    {
+      "claim": "Project surplus before tax/owner labor",
+      "formula": "1200 + 22 - (692 + 64 + 42 + 210 + 102)",
+      "actual": 112,
+      "expected": 112
+    },
+    {
+      "claim": "Closing cash includes initial capital",
+      "formula": "120 + 112",
+      "actual": 232,
+      "expected": 232
+    }
+  ],
+  "protected_yciel_files": 76,
+  "protected_drift": [],
+  "snapshot_matches_live_revision_at_check": true,
+  "new_numeric_scores": "NOT_RUN; previous scores are historical, not applied to revision",
+  "audience_validation": "NOT_RUN",
+  "owner_approval": "PENDING",
+  "script_writes_to_narrative_lab": 0,
+  "status": "PASS_WITHIN_DECLARED_MECHANICAL_SCOPE",
+  "read_scope_note": "Full observed revision L1-112 read; exact diff to final contains only L19 and L21; final C2 L17-23 reread. Other bytes identical. No fresh independent review.",
+  "final_recheck_ranges": [
+    [
+      17,
+      23
+    ]
+  ],
+  "observed_draft_sha256": "07ee75e89542018b6c3b97e9b7bad9060449bc437edf696b1b57b8f7a8e4eebc",
+  "observed_to_final_changed_lines": [
+    19,
+    21
+  ]
+}

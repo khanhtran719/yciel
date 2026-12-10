@@ -1,0 +1,191 @@
+{
+  "status": "PASS_WITHIN_SCOPE",
+  "checked_on": "2026-12-10",
+  "date_basis": "Client date context Asia/Ho_Chi_Minh; no exact owner-message timestamp inferred.",
+  "kind": "Document handoff integrity checks, not software behavior tests or foundation validation.",
+  "check_summary": {
+    "pass": 11,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "name": "Preexisting file preservation",
+      "status": "PASS",
+      "detail": {
+        "preexisting": 301,
+        "unchanged": 295,
+        "allowed_updated": 6,
+        "missing": [],
+        "unexpected_updates": [],
+        "expected_but_not_updated": []
+      }
+    },
+    {
+      "name": "B001-v2-YCIEL exact approved version",
+      "status": "PASS",
+      "detail": {
+        "path": "decisions/agent-led-editorial-selection-01/B001-v2-YCIEL-for-approval.md",
+        "sha256": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc"
+      }
+    },
+    {
+      "name": "B002-v2 exact approved version",
+      "status": "PASS",
+      "detail": {
+        "path": "decisions/agent-led-editorial-selection-01/B002-v2-for-approval.md",
+        "sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71"
+      }
+    },
+    {
+      "name": "C003-v2 exact approved version",
+      "status": "PASS",
+      "detail": {
+        "path": "decisions/agent-led-editorial-selection-01/C003-v2-for-approval.md",
+        "sha256": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742"
+      }
+    },
+    {
+      "name": "Three exact versions; direct approval quote",
+      "status": "PASS",
+      "detail": {
+        "scope": "OWNER_EDITORIAL_ACCEPTANCE",
+        "new_scores": null,
+        "message_id": null
+      }
+    },
+    {
+      "name": "Local artifact reference hashes and explicit path base",
+      "status": "PASS",
+      "detail": {
+        "checked_references": 31,
+        "failed": [],
+        "root": "research/youtube-content-intelligence"
+      }
+    },
+    {
+      "name": "001 source-to-approved diff",
+      "status": "PASS",
+      "detail": {
+        "source_sha256": "08c73f63428f46fef1bafcf178b4da8c7c1f3451146a7ffbf49ab94f8c303f53",
+        "approved_sha256": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc",
+        "diff_sha256": "5410674cc4ceff529477431cb0844b5c56f6c1faca8d6042e50b90f164b6edf0"
+      }
+    },
+    {
+      "name": "Updated and new authored Markdown file links",
+      "status": "PASS",
+      "detail": {
+        "checked": 176,
+        "broken": [],
+        "excluded": "URL fetching and anchor fragments; unchanged source documents not rescanned."
+      }
+    },
+    {
+      "name": "New JSON syntax",
+      "status": "PASS",
+      "detail": {
+        "files": [
+          "accepted-artifact-bundle.json",
+          "owner-acceptance.json",
+          "preexisting-sha256.json",
+          "verification.json"
+        ],
+        "errors": [],
+        "schema_conformance_claim": false
+      }
+    },
+    {
+      "name": "Historical receipt retained as pending at its creation",
+      "status": "PASS",
+      "detail": {
+        "historical_owner_acceptance": "PENDING",
+        "current_owner_acceptance": "OWNER_EDITORIAL_ACCEPTANCE"
+      }
+    },
+    {
+      "name": "Record is supplemental; no external import or audience claim",
+      "status": "PASS",
+      "detail": {
+        "editorial_owner_acceptance": "ACCEPTED_FOR_EXACT_HASHES",
+        "local_handoff": "PREPARED",
+        "external_delivery": "NOT_SENT_BY_YCIEL",
+        "external_import": "NOT_PERFORMED_BY_YCIEL",
+        "formal_foundation_G5": "NOT_EVALUATED_BY_YCIEL",
+        "full_phase_13_acceptance": "NOT_INFERRED",
+        "new_numeric_scoring": "NOT_RUN",
+        "new_independent_review": "NOT_RUN",
+        "audience_usefulness_predictive_validation": "NOT_RUN",
+        "production_admission": "NOT_GRANTED",
+        "pilot": "STOPPED_INCOMPLETE"
+      }
+    }
+  ],
+  "preservation": {
+    "manifest": "preexisting-sha256.json",
+    "manifest_sha256": "81a518bbe3334a0556b388404be1029b25853ef8d1551d4159102791b77cbb34",
+    "manifest_path_base": "YCIEL workspace root; keys include research/youtube-content-intelligence/.",
+    "preexisting": 301,
+    "unchanged": 295,
+    "updated_navigation_and_decision_log": [
+      {
+        "path": "research/youtube-content-intelligence/README.md",
+        "before_sha256": "756c15c66c6724a5f7f57851fb4e77af6473129b3b85b5c0aafabce84d964128",
+        "after_sha256": "d9aabb775500b1a70ec055c1b364fc3537346dbd8081c60a29c39cbca37d1126"
+      },
+      {
+        "path": "research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/owner-handoff.md",
+        "before_sha256": "23e6e0e8eeac0b80aa545087b971a4fef52fc0901c069c4e15ddad0dd659550b",
+        "after_sha256": "131158f5a559403e5a3df875e239a46161ea86b20be100b95a76ae519f250dc4"
+      },
+      {
+        "path": "research/youtube-content-intelligence/decisions/agent-led-editorial-selection-01/README.md",
+        "before_sha256": "399a3f2663d104e63674c1154ea480ad88bc8a90797dc34fc47401b55371790a",
+        "after_sha256": "151b235183fac2272b6e962cdd8ab637f154a46a2fbd42f709fc8b7f1ca4e78c"
+      },
+      {
+        "path": "research/youtube-content-intelligence/decisions/agent-led-editorial-selection-01/final-owner-review.md",
+        "before_sha256": "1d802d9d8430ca057e23375fbe994eeec186b577269469634c6ca94324f6f85b",
+        "after_sha256": "e792b9dc411c4bf67cadd99d297fe9aa0964fc5a0d6df51d6d47eb5d4823d8df"
+      },
+      {
+        "path": "research/youtube-content-intelligence/decisions/decision-log.md",
+        "before_sha256": "dd99e6d5723102f0a6cac66a20b797eedacfa7ea6c69f2ddab62b7ecb3b8aacf",
+        "after_sha256": "5b098c23a888785ab469060af46e78956e5776a39845a774df5dcfd874544880"
+      },
+      {
+        "path": "research/youtube-content-intelligence/research-progress.md",
+        "before_sha256": "df7e43034252471703a84084673156558a08b1fe4e24699b10082b8f100a9c6c",
+        "after_sha256": "e7550c0d45ab488b47b833af57579140559bdb1579e95cb9e1c79939487b876d"
+      }
+    ],
+    "deleted": [],
+    "unexpected": []
+  },
+  "new_files": [
+    "decisions/agent-led-editorial-selection-01/owner-acceptance-01/B001-source-to-approved.diff",
+    "decisions/agent-led-editorial-selection-01/owner-acceptance-01/accepted-artifact-bundle.json",
+    "decisions/agent-led-editorial-selection-01/owner-acceptance-01/handoff.md",
+    "decisions/agent-led-editorial-selection-01/owner-acceptance-01/owner-acceptance.json",
+    "decisions/agent-led-editorial-selection-01/owner-acceptance-01/preexisting-sha256.json",
+    "decisions/agent-led-editorial-selection-01/owner-acceptance-01/verification.json"
+  ],
+  "verified_document_sha256": {
+    "owner-acceptance.json": "8a8cb2f910a9b3b5c784cac8ec6cc47f7370e9ef92d357bf5784ec99e7c4f6d7",
+    "accepted-artifact-bundle.json": "a367d9ab8561a3be9d03212c8cb970d5421d6b9095f796ea2e470106168d7dd4",
+    "handoff.md": "7522a8b7f8c78d690657d54286d140f6e53663ac1232ab6528d6b1e2ac942463",
+    "B001-source-to-approved.diff": "5410674cc4ceff529477431cb0844b5c56f6c1faca8d6042e50b90f164b6edf0"
+  },
+  "not_run": [
+    "New semantic review or numeric scoring",
+    "New independent review",
+    "Audience/listening/usefulness/predictive experiments",
+    "Foundation import, schema validation, G4/G5 evaluation",
+    "External delivery, source workspace writes or chat control"
+  ],
+  "limits": [
+    "Hash checks establish byte binding, not editorial merit or audience impact.",
+    "Approval provenance is the direct conversation message; no separate identity authentication or invented timestamp/ID.",
+    "No claim that the concurrently active Narrative Lab workspace is wholly unchanged.",
+    "Old receipts keep their historical pending status; current editorial acceptance lives in the new record."
+  ]
+}

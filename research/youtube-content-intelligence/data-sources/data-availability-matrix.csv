@@ -1,0 +1,22 @@
+metric,availability,source,permission,limitations
+views,AVAILABLE_PUBLIC,statistics.viewCount / batchGetStats,PUBLIC,Counters hiện tại; regime2025/2026; không suy watch time
+likes,AVAILABLE_PUBLIC,statistics.likeCount,PUBLIC,Có thể thiếu; không thay bằng0
+comments_count,AVAILABLE_PUBLIC,statistics.commentCount,PUBLIC,Không đồng nghĩa tất cả comment text còn đọc được
+subscribers,AVAILABLE_PUBLIC,channels.statistics.subscriberCount,PUBLIC,Rounded; hiddenSubscriberCount; không suy exact delta
+publish_date,AVAILABLE_PUBLIC,videos.snippet.publishedAt; batch snippet.publishTime,PUBLIC,Publication/upload semantics theo field; timezone UTC
+duration,AVAILABLE_PUBLIC,contentDetails.duration,PUBLIC,ISO8601 ở videos; seconds string ở batch; live có thể thiếu
+impressions,AVAILABLE_OWNER_ONLY,Reporting video_thumbnail_impressions,OWNER,Reach reports2026; không công khai đối thủ
+ctr,AVAILABLE_OWNER_ONLY,Reporting video_thumbnail_impressions_ctr / Studio,OWNER,Không tổngviews/impressions; unit theo report
+average_view_duration,AVAILABLE_OWNER_ONLY,Analytics averageViewDuration,OWNER,Seconds; traffic/format differences
+average_percentage_viewed,AVAILABLE_OWNER_ONLY,Analytics averageViewPercentage,OWNER,Không trường public; không đồng nghĩa survival
+retention_curves,AVAILABLE_OWNER_ONLY,Analytics audience retention report,OWNER,Single video; đủ điều kiện dữ liệu; ratio có thể>1
+returning_viewers,AVAILABLE_OWNER_ONLY,Studio,OWNER,API mapping chưa xác nhận; không fabricate returningViewers metric
+shares,AVAILABLE_OWNER_ONLY,Analytics shares,OWNER,Các share được platform tính; không đo mọi truyền miệng
+absolute_youtube_search_demand,NOT_AVAILABLE,Không endpoint xác nhận,NONE,Trends interest/proxy không absolute viewer demand
+relative_search_interest,AVAILABLE_WITH_APPROVAL,Trends API alpha; UI permitted export theo terms,APPROVAL,Property YouTube Search trong alpha UNKNOWN
+historical_competitor_growth,AVAILABLE_WITH_APPROVAL,Approved snapshot collection; licensed provider,APPROVAL,Không backfill từ current API; max36mo trong grant phù hợp
+traffic_sources,AVAILABLE_OWNER_ONLY,Analytics insightTrafficSourceType; Reporting traffic_source_type,OWNER,Suppression và definition changes; không đọc đối thủ
+competitor_ctr_retention,NOT_AVAILABLE,Không public official endpoint,NONE,Không ước lượng rồi đặt nhãn observed
+viewer_sensitive_attributes_inferred,PROHIBITED_FOR_USE_CASE,Không thực hiện,NONE,Cấm inference protected attributes trong sentiment policy
+licensed_vendor_history,AVAILABLE_THROUGH_LICENSED_PROVIDER,Social Blade Business API hoặc provider phù hợp,LICENSE,Tồn tại sản phẩm không chứng minh account này có license
+topic_opportunity,ESTIMATABLE_WITH_LIMITATIONS,Reviewer + permitted evidence,CONDITIONAL,"Nhận định, không metric quan sát từ YouTube"

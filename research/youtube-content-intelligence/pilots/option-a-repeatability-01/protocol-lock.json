@@ -1,0 +1,26 @@
+{
+  "pilot_id": "YCIEL-A-R01",
+  "frozen_at": "2026-12-10T03:05:18.489835+00:00",
+  "files": {
+    "protocol.md": "b62ad3588ef9b1019ae03efa5344826c3b282d8eb4a6403369d2acc398ef78fb",
+    "pilot.py": "a28d3705775e966a2329dc777ce0ac74e8ca0eca01a00f7e4c293d29fbdde1bd",
+    "test_pilot.py": "8a49175962a64931d36bd3160295c41dd7d3cac5b1710bbb24c7e5bd4420f2e7",
+    "output.schema.json": "08938b2890ea29985d83ddae31078911e7a5aaca1cd7eaf54291463bb5ea08b5",
+    "input-manifest.json": "37f6b9fbf2583e569e5e789cd6f705c087ad9d36f0cfb096eb314abaaa5a766a",
+    "ai_engineer.toml": "d7931ab1de69321b383396c4812fed4fa18f9c65f8a6344536f960aa83f4d9b9",
+    "inputs/YT-EXP-001/brief.md": "5a3e861987c67c4b16dd556ffcb431237eb35dd0bb76e30416f9be388a822f0a",
+    "inputs/YT-EXP-001/packaging.md": "a0512c6412379e08f9ca3d03de21ec8b11b73d98f73c62b46cc033576f156195",
+    "inputs/YT-EXP-001/script.md": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+    "inputs/YT-EXP-002/brief.md": "e36d3ba8d9ec7e6b4869fd5ab071966cad51ec2a6d6a817763e4fdfed5f0f7b5",
+    "inputs/YT-EXP-002/packaging.md": "d32466f7e721023c5f93964adb30b68b95359cb07a0b29b613b2e2ae9648421b",
+    "inputs/YT-EXP-002/script.md": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+    "inputs/YT-EXP-003/brief.md": "55d639a42a18e7c58b2a344b0477712e8c830a75aadcbdeba7599f2cda7a7539",
+    "inputs/YT-EXP-003/packaging.md": "8fb5722b78609130ae649acbb67099ac3b023ebf0f5ef3836a80c96237595950",
+    "inputs/YT-EXP-003/script.md": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+    "inputs/rubrics/narrative-quality-rubric.md": "aaaf3fef561a56f8c2cfe14bad5c1c027ae1c0143872fd51df48c8ac768f788d",
+    "prompts/YT-EXP-001.txt": "8042c08ac57ba2e3a557facb73b6f040428980a0a4295f8cc164a13d49f177cc",
+    "prompts/YT-EXP-002.txt": "b84501326accc77bbc64e3d8c2f53e1ef4c0019aa6fdd2e3ec1c15b0554e6de8",
+    "prompts/YT-EXP-003.txt": "923033af91004b00f86c83769ee5c221c827d17cc0805053bbdc4404cf475fc2"
+  },
+  "runs_started_before_lock": 0
+}

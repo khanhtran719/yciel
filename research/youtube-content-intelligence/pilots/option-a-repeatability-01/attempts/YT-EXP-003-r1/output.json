@@ -1,0 +1,370 @@
+{
+  "script_id": "YT-EXP-003",
+  "full_read": true,
+  "dimensions": [
+    {
+      "id": "N01",
+      "anchor": 100,
+      "rationale": "Đạt100: lựa chọn của hai người nối rõ mục tiêu, năng lực và ràng buộc; phương án không chọn vẫn có lý. Nhận thức mới được thể hiện bằng việc Mai chọn phạm vi chuyên môn và Vân tổ chức bàn giao thay vì tự nhận mọi cuộc gọi.",
+      "counterevidence": "Động cơ của các nhân vật phụ được triển khai hẹp hơn, chủ yếu trong quan hệ với hai nhân vật chính; mức đánh giá này giới hạn ở tuyến quyết định trung tâm.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "start": 33,
+          "end": 33,
+          "quote": "Ở chỗ mới, chủ tiệm sẽ để cô gặp khách ngay trong tháng thử. Nếu không hợp, cô chưa biết sẽ xin ở đâu tiếp. Cô vẫn gọi lại nhận việc."
+        },
+        {
+          "start": 35,
+          "end": 35,
+          "quote": "Rời đi cũng phải dựng lại chừng ấy. Mai chọn ở lại sau khi tới xem xưởng, đứng cả buổi bên người kiểm bản."
+        },
+        {
+          "start": 97,
+          "end": 97,
+          "quote": "Cô định nhờ Mai nhìn giúp, rồi dừng. Mai chưa nhận việc này và cũng không biết khách đã đồng ý bản nào."
+        },
+        {
+          "start": 113,
+          "end": 113,
+          "quote": "Mai xin phụ trách khâu kiểm kỹ thuật và hướng dẫn hai người, thay vì nhận lịch của cả nhóm."
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "anchor": 100,
+      "rationale": "Đạt100: quy trình in, quyền duyệt, ca làm và lịch chăm sóc cùng giới hạn hành động; môi trường phản ứng khi nhân vật đổi cách làm. Chi tiết phiên bản vừa tạo vấn đề nghề nghiệp, vừa thử giới hạn của lời nhờ giữa bạn bè.",
+      "counterevidence": "Thế giới được chọn lọc quanh hai nơi làm việc và gia đình, chưa bao quát điều kiện sống địa phương; tính đúng nghề và mức tiền chưa được xác minh.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "start": 41,
+          "end": 41,
+          "quote": "Dán lên miệng túi và gấp lại thì dòng tên bánh rơi vào giữa nếp gấp."
+        },
+        {
+          "start": 99,
+          "end": 99,
+          "quote": "Xe khách ghé lấy hàng ở tiệm cũng đã phải quay lại. Chủ tiệm tự gọi xin lỗi; tiền công chuyến lấy lần hai do tiệm chịu."
+        },
+        {
+          "start": 103,
+          "end": 103,
+          "quote": "Cô in thư xác nhận của khách, đặt cùng mẫu được duyệt. Chủ tiệm chốt ai được gửi khi cô vắng."
+        },
+        {
+          "start": 115,
+          "end": 115,
+          "quote": "Ngày kia họ hỏi thêm giờ ở chỗ gửi trẻ và thống nhất trả khoản phát sinh từ tiền chung. Mẹ Vân giữ đúng buổi tập của mình."
+        }
+      ]
+    },
+    {
+      "id": "N03",
+      "anchor": 100,
+      "rationale": "Đạt100: kiến thức chủ yếu xuất hiện khi nhân vật xử lý túi tem, phân biệt bản duyệt hoặc chờ một lời trả lời; giới hạn biết được giữ rõ. Chi tiết quan hệ làm đổi cách hiểu tình huống mà không chỉ dẫn người đọc phải cảm thấy gì.",
+      "counterevidence": "Một số quãng nhiều năm được kể lược, nhất là giai đoạn giảm ca và hình thành cách bàn giao; độ hiện diện trong cảnh không đồng đều xuyên bài.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "start": 43,
+          "end": 43,
+          "quote": "Vân đem cái túi về. Trên máy, hình chữ nhật vẫn ngay ngắn. Trên bàn có một vật khác bảo nó phải nằm lệch sang bên."
+        },
+        {
+          "start": 73,
+          "end": 73,
+          "quote": "Mai mở điện thoại sau khi cuộc kiểm ở xưởng xong. Cô đọc chữ đó lâu hơn tin nhắn nhờ."
+        },
+        {
+          "start": 97,
+          "end": 97,
+          "quote": "Trên ảnh điện thoại, cô không đọc rõ dòng nhỏ cần phân biệt."
+        },
+        {
+          "start": 127,
+          "end": 127,
+          "quote": "Vân nhớ chú quay lại mua thêm một cuốn cho vợ. Lúc đó Mai đã vào trong, không nghe được chuyện ấy."
+        }
+      ]
+    },
+    {
+      "id": "N04",
+      "anchor": 100,
+      "rationale": "Đạt100: mong muốn được khách gọi tạo ra nghĩa vụ khó bàn giao về sau; lựa chọn trước thực sự làm khó lựa chọn sau. Chi phí xuất hiện ở nhân vật, người thân và tiệm, còn giải pháp chỉ phân bổ lại trách nhiệm.",
+      "counterevidence": "Một số thương lượng gia đình và công việc được giải quyết khá gọn; văn bản chưa theo dõi dài hạn độ bền của các thỏa thuận mới.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "start": 43,
+          "end": 43,
+          "quote": "Từ lúc có số của cô, khách gọi về cả việc đổi số lượng khi cô đang rửa chén."
+        },
+        {
+          "start": 99,
+          "end": 99,
+          "quote": "Khi cô trở vào, cô giáo đang phải chuyển sang cuộc hẹn kế tiếp."
+        },
+        {
+          "start": 113,
+          "end": 113,
+          "quote": "Khoản tăng nhỏ hơn chức điều phối."
+        },
+        {
+          "start": 117,
+          "end": 117,
+          "quote": "Vân nhận việc. Cô có thêm hai chiều ít gặp con."
+        }
+      ]
+    },
+    {
+      "id": "N05",
+      "anchor": 100,
+      "rationale": "Đạt100: câu hỏi ai được gọi, ai phải luôn trả lời và tình bạn còn nhờ nhau thế nào đều gắn với câu hỏi được–mất. Những tiết lộ về quyền duyệt và thời hạn cập nhật cách hiểu xung đột; động lực theo dõi nằm trong tình huống, không cần lời quảng cáo.",
+      "counterevidence": "Phần đầu thiên về đặt hai tuyến đời hơn là duy trì bất định liên tục; đây là đánh giá cơ hội tò mò trên chữ, không phải bằng chứng về hành vi theo dõi.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "start": 9,
+          "end": 9,
+          "quote": "Lần này cô hỏi giá trước, rồi hỏi có chắc kịp sáng thứ Bảy không."
+        },
+        {
+          "start": 49,
+          "end": 49,
+          "quote": "Vân kể có hôm muốn đổi số. Mai muốn có ai gọi đúng số mình khi việc còn đang quyết được."
+        },
+        {
+          "start": 79,
+          "end": 79,
+          "quote": "Cô mở tên Mai trong điện thoại rồi đóng."
+        },
+        {
+          "start": 107,
+          "end": 107,
+          "quote": "trước đó mình chỉ hỏi Mai lúc nào rảnh, chưa nói cần bản sửa để kịp in thử."
+        }
+      ]
+    },
+    {
+      "id": "N06",
+      "anchor": 100,
+      "rationale": "Đạt100: các bước tích lũy từ muốn được gọi đến chịu trách nhiệm, học bàn giao rồi chọn phạm vi công việc. Bỏ thất bại bàn giao ở C7 sẽ làm mất căn cứ cho việc Vân hiểu lại lời nhờ Mai và cách đặt đơn ở C9.",
+      "counterevidence": "Các đoạn chuyển năm dùng kể lược nên một số thay đổi nghề diễn ra ngoài cảnh; tuy vậy, những bước ngoặt chính vẫn có quan hệ nhân quả cụ thể.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "start": 47,
+          "end": 47,
+          "quote": "Cô học cách lưu bản cũ, khoanh lỗi và hỏi người có quyền xác nhận."
+        },
+        {
+          "start": 101,
+          "end": 101,
+          "quote": "Anh yêu cầu đợt tới chính người ở lại phải tìm được bản để giao, không chờ cô trả lời từ ngoài."
+        },
+        {
+          "start": 105,
+          "end": 105,
+          "quote": "Đến đợt tiếp, người mới tự giao được hàng. Chủ tiệm mới giao thêm cho cô một khách nữa."
+        },
+        {
+          "start": 123,
+          "end": 123,
+          "quote": "Vân đồng ý, gửi xác nhận như những đơn cô vẫn đặt nơi khác."
+        }
+      ]
+    },
+    {
+      "id": "N07",
+      "anchor": 100,
+      "rationale": "Đạt100: mong được công nhận cùng tồn tại với nhu cầu bớt gánh việc; sự thân thiết cùng tồn tại với khoảng cách. Phần cá từng chia trở lại thành phần ăn mua riêng, đổi nghĩa từ thói quen chung sang sự thiếu vắng mà không cần độc thoại tổng kết.",
+      "counterevidence": "Một vài câu đã diễn giải trực tiếp sắc thái, như câu về chữ “thôi”; khoảng trống diễn giải rõ nhất nằm ở hành động và đối thoại cuối.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "start": 19,
+          "end": 21,
+          "quote": "Hai đứa chia phần cá. Mai hỏi chừng nào tên mình mới xuất hiện ở một chỗ người ta nhìn thấy. Vân ngước lên, xin cô bán cơm thêm chén nước mắm. Mai tưởng bạn chưa nghe.\n\n“Có khách chịu gọi thẳng cho tao là được,” Vân nói, rồi gắp phần đuôi cá."
+        },
+        {
+          "start": 77,
+          "end": 77,
+          "quote": "Cô nhìn lịch mình, thấy ba cuộc gọi nhỡ từ mẹ trong lúc sửa bản, rồi bỏ câu đó."
+        },
+        {
+          "start": 89,
+          "end": 89,
+          "quote": "Mai tưởng mình sẽ khó chịu khi đứng cạnh mà người khác được gọi."
+        },
+        {
+          "start": 145,
+          "end": 145,
+          "quote": "Mai trả lời rằng lần này cô mua cả phần, không còn đứa nào ngồi đối diện để giành cái đuôi."
+        }
+      ]
+    },
+    {
+      "id": "N08",
+      "anchor": 75,
+      "rationale": "Đạt75: động từ cụ thể, thoại có mục đích và số liệu được chia theo quyết định; nhịp kể có chỗ dừng cho phản ứng. Một vài câu rút gọn và cách gọi chưa rõ khiến tổ chức đoạn khó chưa đạt mức100.",
+      "counterevidence": "“Chỗ mong thử” thiếu tự nhiên; “Hai tháng thử, chốt phạm vi trên tờ phân công” lược chủ thể giữa đoạn đang có nhiều người và quyền quyết định.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "start": 29,
+          "end": 29,
+          "quote": "Sáu triệu ở chỗ mong thử."
+        },
+        {
+          "start": 63,
+          "end": 65,
+          "quote": "“Con nói chỗ bấm. Để má bấm.”\n\nVân ngồi chờ. Tin nhắn khách báo đến lần thứ ba. Lần thứ tư mới có tiếng mẹ Vân nói “A lô” vào đúng chỗ."
+        },
+        {
+          "start": 113,
+          "end": 113,
+          "quote": "Hai tháng thử, chốt phạm vi trên tờ phân công."
+        }
+      ]
+    },
+    {
+      "id": "N09",
+      "anchor": 100,
+      "rationale": "Đạt100: khung tên hẹp có chức năng nghề nghiệp ngay khi xuất hiện; payoff dùng thao tác hỏi, in thử và xác nhận đã được xây trước. Hai ký ức khác nhau về đơn sổ cũ còn mở rộng cách hiểu sự phân vai giữa Mai và Vân.",
+      "counterevidence": "Các nhánh như lần khám tiếp của mẹ Mai chỉ được đặt lịch, chưa được kể tiếp; văn bản không hứa giải đáp chẩn đoán nên đây không phải payoff chính bị bỏ.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "start": 15,
+          "end": 15,
+          "quote": "Chú có mặt trong danh sách, nhưng trên cái bìa thử, tên chú mất chữ cuối."
+        },
+        {
+          "start": 17,
+          "end": 17,
+          "quote": "Mai đã mở file, kéo khung chữ rộng ra, vẫn chưa thấy bạn quay vào."
+        },
+        {
+          "start": 133,
+          "end": 133,
+          "quote": "Mai bật cười. Cô kể phải đổi cả chỗ trống để các bìa còn lại không lệch."
+        },
+        {
+          "start": 135,
+          "end": 135,
+          "quote": "Bà đứng ở bàn bếp, viết đủ ba chữ, đưa tờ giấy lên ngang mắt. “Được rồi.” Vân chụp gửi Mai trước giờ đã hẹn."
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "anchor": 100,
+      "rationale": "Đạt100: kết trả câu hỏi được–mất bằng trạng thái cụ thể: Vân vẫn muốn thêm khách nhưng cần người nhận cuộc gọi, Mai có phần việc riêng và bữa cơm thiếu người đối diện. Tình bạn tiếp tục trong một hình thức khác, giữ cả sự gần gũi lẫn khoảng cách đã hình thành.",
+      "counterevidence": "Kết không xác lập các thỏa thuận công việc và gia đình sẽ bền vững về sau; trạng thái cuối chỉ có căn cứ đến cuối năm2024.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "start": 137,
+          "end": 137,
+          "quote": "Rồi Vân chào bà, đi gặp người khách đang muốn đổi loại nhãn cho đợt sau."
+        },
+        {
+          "start": 139,
+          "end": 139,
+          "quote": "Bây giờ có những cuộc gọi cô cần nhờ người khác nhận. Đơn mới trước mặt vẫn là thứ cô muốn có."
+        },
+        {
+          "start": 145,
+          "end": 145,
+          "quote": "Vân đang bế con, đưa điện thoại sang tay kia rồi đọc lại câu ấy. Cô gửi một đoạn ghi âm. Tiếng đầu tiên Mai nghe được là tiếng con Vân hỏi mẹ đang cười với ai."
+        }
+      ]
+    }
+  ],
+  "strengths": [
+    {
+      "text": "Hai tuyến đời đối chiếu bằng cùng một mong muốn được gọi tên, nhưng phát triển thành những lựa chọn khác nhau thay vì phân định người thắng.",
+      "evidence": [
+        {
+          "start": 49,
+          "end": 49,
+          "quote": "Vân kể có hôm muốn đổi số. Mai muốn có ai gọi đúng số mình khi việc còn đang quyết được."
+        },
+        {
+          "start": 113,
+          "end": 113,
+          "quote": "Mai xin phụ trách khâu kiểm kỹ thuật và hướng dẫn hai người, thay vì nhận lịch của cả nhóm."
+        },
+        {
+          "start": 117,
+          "end": 117,
+          "quote": "Cô vẫn muốn có thêm khách; khoản giờ đã chốt với gia đình không tự nới theo những đơn cô muốn lấy."
+        }
+      ]
+    },
+    {
+      "text": "Quy trình nghề tạo hệ quả cho quan hệ: vấn đề bàn giao giúp Vân hiểu giới hạn của lời nhờ, rồi hai người đặt đơn với điều kiện rõ ràng hơn.",
+      "evidence": [
+        {
+          "start": 97,
+          "end": 97,
+          "quote": "Mai chưa nhận việc này và cũng không biết khách đã đồng ý bản nào."
+        },
+        {
+          "start": 107,
+          "end": 107,
+          "quote": "“Bữa tao nhờ mày, tao tưởng mày cứ mở file là làm được.”"
+        },
+        {
+          "start": 123,
+          "end": 123,
+          "quote": "Kịp sáng thứ Bảy, với điều kiện Vân duyệt bìa trong buổi chiều để còn chạy."
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "dimension": "N08",
+      "severity": "minor",
+      "text": "Câu chốt giai đoạn thử lược chủ thể và quan hệ giữa hai việc, giữa một đoạn đang chuyển qua quản lý, Mai và người trực ca khác.",
+      "evidence": [
+        {
+          "start": 113,
+          "end": 113,
+          "quote": "Hai tháng thử, chốt phạm vi trên tờ phân công."
+        }
+      ],
+      "change": "Đổi thành: “Hai bên chốt phạm vi trên tờ phân công và thử trong hai tháng.”",
+      "validation": "Đọc lại đoạn để kiểm tra câu mới xác định rõ người thống nhất và thời hạn, vẫn nối được sang lần Mai dừng lô."
+    },
+    {
+      "dimension": "N08",
+      "severity": "minor",
+      "text": "Cụm “chỗ mong thử” rút gọn thiếu tự nhiên, làm khựng phép đối chiếu hai mức lương.",
+      "evidence": [
+        {
+          "start": 29,
+          "end": 29,
+          "quote": "Bảy triệu hai ở tiệm cũ. Sáu triệu ở chỗ mong thử."
+        }
+      ],
+      "change": "Thay “chỗ mong thử” bằng “tiệm cô định làm thử”.",
+      "validation": "Kiểm tra hai câu vẫn phân biệt rõ khoản ở tiệm cũ và khoản dự kiến ở tiệm mới, không đổi số tiền."
+    }
+  ],
+  "brief_compliance": "Đáp ứng cấu trúc hai người, hai tuyến đời tại TP.HCM và Mỹ Tho giai đoạn2015–2024, với điểm rẽ năm2017. Câu hỏi được–mất được trả qua nghề, thời gian, gia đình và tình bạn; không biến hai cuộc đời thành cuộc thi thu nhập. Chưa xác định thời lượng đọc thực tế.",
+  "limitations": [
+    "Đánh giá trên toàn văn inline; chưa kiểm chứng số liệu mô phỏng, tính đúng nghề hoặc địa phương.",
+    "Chưa có thử nghe hay dữ liệu khán giả; các nhận định về nhập vai, tò mò và kết chỉ nói về cơ hội do văn bản tạo ra.",
+    "Rubric có giới hạn reliability/validity đã nêu; đây là đánh giá AI, không phải human rating hoặc chấp thuận sản xuất."
+  ],
+  "editorial_decision": "REVISE_AND_REVIEW",
+  "integrity": "NOT_ASSESSED",
+  "production": "NOT_ASSESSED",
+  "market": "NE",
+  "ctr": "NE",
+  "retention": "NE"
+}

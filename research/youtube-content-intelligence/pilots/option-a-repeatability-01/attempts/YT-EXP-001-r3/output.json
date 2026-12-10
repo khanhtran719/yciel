@@ -1,0 +1,366 @@
+{
+  "script_id": "YT-EXP-001",
+  "full_read": true,
+  "dimensions": [
+    {
+      "id": "N01",
+      "anchor": 75,
+      "rationale": "Các lựa chọn của chủ shop nối được mục tiêu thu hồi giá trị với tình trạng hàng, cước và khả năng tìm khách. Giới hạn chuyên môn của Vinh và sự phối hợp giữa shop, kho, người mua được thể hiện qua hành động.",
+      "counterevidence": "Chủ shop chưa có nét riêng rõ ngoài vai trò người bán thận trọng; động cơ chờ bán còn được người kể giải thích lại, nên chưa đủ mức 100.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "start": 35,
+          "end": 35,
+          "quote": "Anh có thể ghi tình trạng, nhưng người sẽ mô tả và bán món hàng là chị."
+        },
+        {
+          "start": 61,
+          "end": 61,
+          "quote": "nhìn được vết nứt không khiến anh đủ khả năng kết luận máy còn an toàn."
+        },
+        {
+          "start": 71,
+          "end": 71,
+          "quote": "Chị quyết định chờ thêm hai ngày, trong hạn mà người mua lô còn nhận bổ sung hàng."
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "anchor": 100,
+      "rationale": "Thế giới phản ứng nhất quán khi hàng đổi trạng thái: kiểm nhận, phân khay, đăng riêng rồi xuất đúng hộp. Vệt đế vừa quyết định luồng xử lý, vừa ảnh hưởng giá và sự đồng ý của người mua; những giới hạn chưa biết được giữ rõ.",
+      "counterevidence": "Mức 100 phản ánh tính nhất quán và chức năng của chi tiết trong thế giới hư cấu; không xác nhận quy trình này đại diện cho kho hay sàn thực tế.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "start": 41,
+          "end": 41,
+          "quote": "Nó vẫn nằm trong cùng tòa nhà, nhưng từ giờ chỉ đơn đồng ý với tình trạng ấy mới được lấy nó."
+        },
+        {
+          "start": 77,
+          "end": 77,
+          "quote": "Chủ shop nhờ Vinh đặt thước cạnh chiếc lót tháo rời rồi chụp lại."
+        },
+        {
+          "start": 85,
+          "end": 85,
+          "quote": "Việc đưa chúng vào khu tập kết chưa chứng minh chúng đã được tái chế."
+        }
+      ]
+    },
+    {
+      "id": "N03",
+      "anchor": 75,
+      "rationale": "Phần lớn kiến thức xuất hiện khi nhân vật kiểm hàng, báo giá, đối chiếu số đo và xuất kho. Vị trí chiếc hộp, nhiệm vụ từng người và giới hạn thông tin đều theo dõi được.",
+      "counterevidence": "Ví dụ máy xay và phần bình luận về môi trường đưa lời kể ra ngoài nhiệm vụ đang diễn ra của đôi giày; việc trở lại trải nghiệm chưa liền mạch đến mức 100.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "start": 31,
+          "end": 31,
+          "quote": "Vinh lấy khăn khô lau thử. Vệt nhạt đi một chút."
+        },
+        {
+          "start": 47,
+          "end": 47,
+          "quote": "Bên kia im một lúc rồi chụp lại một lựa chọn khác: đôi chưa mở hộp, ở cửa hàng gần hơn."
+        },
+        {
+          "start": 69,
+          "end": 69,
+          "quote": "Muốn chọn ở ngã rẽ này, phải so phần có thể thu với phần còn phải bỏ thêm."
+        }
+      ]
+    },
+    {
+      "id": "N04",
+      "anchor": 100,
+      "rationale": "Đăng riêng giữ mô tả đúng nhưng làm việc tìm khách khó hơn; bán lẻ có thể thu cao hơn nhưng phải chờ và bỏ thêm công. Các lựa chọn trước tạo chi phí cho lựa chọn sau, người tiếp nhận chi phí được nhìn thấy và bán thành công vẫn không xóa tổn thất cũ.",
+      "counterevidence": "Chi phí chờ đôi giày chủ yếu hiện qua công việc và hạn mua lô, chưa được định lượng; văn bản vẫn giữ được đánh đổi mà không cần một mức thiệt hại cụ thể.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "start": 55,
+          "end": 55,
+          "quote": "Giá cho từng đôi thấp hơn giá chị đang đăng. Đổi lại, chị không phải chờ tìm đúng người đi vừa cỡ này, thích mẫu này và chấp nhận vệt này."
+        },
+        {
+          "start": 83,
+          "end": 83,
+          "quote": "còn bên nhận phải gánh việc phân loại, tìm khách và những món khó bán."
+        },
+        {
+          "start": 95,
+          "end": 95,
+          "quote": "Tiền bán lại giúp thu hồi một phần giá trị, không xóa phí giao, kiểm và công đã mất."
+        }
+      ]
+    },
+    {
+      "id": "N05",
+      "anchor": 100,
+      "rationale": "Câu hỏi hai hộp sẽ đi đâu được cập nhật bằng vệt đế, giá sau cước và lựa chọn chờ khách hay bán lô. Các bất định cục bộ đều phục vụ câu hỏi trung tâm và được trả bằng kiểm tra, thương lượng hoặc quyết định, không cần lời quảng cáo giữ chân.",
+      "counterevidence": "Hai khách hỏi thêm chỉ xuất hiện ở L0071 nên bất định cuối được giải khá gọn; payoff vẫn tương xứng với khoảng chờ ngắn mà văn bản thiết lập.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "start": 11,
+          "end": 11,
+          "quote": "Còn chuyện đôi nào được bán tiếp, với giá nào và ai trả cho chuyến đi này, phải chờ người ở bàn mở hộp."
+        },
+        {
+          "start": 57,
+          "end": 57,
+          "quote": "Chị mở hai cửa sổ cạnh nhau: cuộc hỏi mua chưa trả lời và đề nghị lấy cả lô."
+        },
+        {
+          "start": 77,
+          "end": 77,
+          "quote": "Một người trả lời ngay: họ cần cỡ lớn hơn. Người còn lại hỏi phần lót đo từ đâu."
+        },
+        {
+          "start": 81,
+          "end": 81,
+          "quote": "Cuộc hỏi mua đầu tiên vẫn chưa trả lời. Chiếc hộp đi tiếp nhờ một người khác chấp nhận đúng món hàng bên trong."
+        }
+      ]
+    },
+    {
+      "id": "N06",
+      "anchor": 75,
+      "rationale": "Mạch chính tích lũy rõ: phân biệt hai luồng hoàn, kiểm tình trạng, đổi cách bán, gặp trở ngại giá rồi tìm được người phù hợp. Thông tin về gót lỏng còn dẫn đến hành động sửa trang bán ở cuối.",
+      "counterevidence": "Nhánh máy xay có chức năng giải thích nhưng khá độc lập; phần môi trường bổ sung phạm vi hơn là làm đổi trạng thái câu chuyện. Chưa đạt tính tích lũy khó thay thế của mức 100.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "start": 39,
+          "end": 39,
+          "quote": "“Để chị đăng riêng,” chị nhắn. “Đừng nhập chung.”"
+        },
+        {
+          "start": 61,
+          "end": 61,
+          "quote": "Cách so ấy hiện ra rõ hơn ở một chiếc máy xay vừa được chuyển tới cùng kho."
+        },
+        {
+          "start": 85,
+          "end": 85,
+          "quote": "Ở mép kho có một khu hàng đang chờ quyết định khác."
+        },
+        {
+          "start": 99,
+          "end": 99,
+          "quote": "Chị nhờ thử lại hai cỡ, đo phần lót và thêm thông tin vào trang bán."
+        }
+      ]
+    },
+    {
+      "id": "N07",
+      "anchor": 75,
+      "rationale": "Việc giữ cuộc hỏi mua ở đầu danh sách, tiếp tục đo lót và lưu ảnh xác nhận tạo sắc thái chờ đợi cùng sự cẩn trọng với người mua sau. Giá trị thu hồi tiền và mô tả trung thực hiện qua hành động, phù hợp stakes đời thường của brief.",
+      "counterevidence": "Phản ứng sau khi bán được đôi giày khá tiết chế; phần ý nghĩa mất–được chủ yếu được giải thích bằng đối soát, chưa tạo lớp cảm xúc đồng tồn tại đủ rõ để đạt 100.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "start": 51,
+          "end": 51,
+          "quote": "Chị giữ cuộc trò chuyện ở đầu danh sách. Đến hôm sau vẫn không có tin mới."
+        },
+        {
+          "start": 77,
+          "end": 77,
+          "quote": "Hai bên đối chiếu, chị nhắc rằng đôi trong ảnh đã mở hộp và có vệt đế."
+        },
+        {
+          "start": 81,
+          "end": 81,
+          "quote": "Chị giữ ảnh mặt đế trong phần xác nhận, cùng mô tả tình trạng đã gửi."
+        },
+        {
+          "start": 95,
+          "end": 95,
+          "quote": "Chị phải đặt khoản thu lần sau cạnh cả chi phí lần sau, rồi mới xem cả vòng còn lại bao nhiêu."
+        }
+      ]
+    },
+    {
+      "id": "N08",
+      "anchor": 75,
+      "rationale": "Động từ cụ thể, thoại ngắn có mục đích và chuyển đoạn bám việc kiểm, hỏi, bán giúp lời dẫn rõ. Các khái niệm kinh tế được giải thích bằng tình huống thay vì thuật ngữ.",
+      "counterevidence": "Phép so máy xay yêu cầu giữ liên tiếp năm mức tiền và hai phương án; trên chữ có thể theo được nhưng còn tải ghi nhớ khi hình dung lời nói, nên chưa đủ mức 100.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "start": 29,
+          "end": 29,
+          "quote": "Tem đúng mà bên trong thiếu một chiếc thì anh vẫn đã nhận được kiện. Anh chưa nhận đủ đôi giày."
+        },
+        {
+          "start": 63,
+          "end": 63,
+          "quote": "một người mua linh kiện chịu trả một trăm ba mươi nghìn và tự nhận hàng."
+        },
+        {
+          "start": 65,
+          "end": 65,
+          "quote": "Bán được như dự kiến thì sau phần chi thêm ấy, cửa hàng còn thu một trăm nghìn. Thấp hơn ba mươi nghìn so với giao ngay cho người mua linh kiện."
+        },
+        {
+          "start": 79,
+          "end": 79,
+          "quote": "“Em lấy đúng đôi chụp này nhé.”"
+        }
+      ]
+    },
+    {
+      "id": "N09",
+      "anchor": 100,
+      "rationale": "Vệt đế ban đầu khiến hàng bị giữ riêng, sau trở thành tình trạng được người mua chủ động chấp nhận. Gót lỏng từ lý do trả hàng trở thành đầu vào sửa thông tin bán; các payoff phát sinh từ hành động và chi tiết vốn đã có chức năng.",
+      "counterevidence": "Việc sửa trang bán chưa được chứng minh giảm đơn trả; văn bản công khai giữ giới hạn ấy nên không tạo payoff thành công vượt nền đã thiết lập.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "start": 31,
+          "end": 31,
+          "quote": "Sát rìa gót có một vệt xám bằng đầu ngón tay."
+        },
+        {
+          "start": 79,
+          "end": 79,
+          "quote": "“Em lấy đúng đôi chụp này nhé.”"
+        },
+        {
+          "start": 21,
+          "end": 21,
+          "quote": "Thử trong phòng, cô thấy phần gót lỏng."
+        },
+        {
+          "start": 99,
+          "end": 99,
+          "quote": "Có người cũng nhắc gót lỏng. Chị nhờ thử lại hai cỡ, đo phần lót và thêm thông tin vào trang bán."
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "anchor": 100,
+      "rationale": "Kết trả cả điểm đến lẫn chi phí, đồng thời nhìn lại hoàn tiền như điểm kết của người mua đầu nhưng chưa phải kết của món hàng. Hành động sửa thông tin bán và chiếc tem che địa chỉ cũ giữ được thay đổi cụ thể cùng giới hạn chưa biết, không áp đặt bài học cảm xúc.",
+      "counterevidence": "Lời giải chi phí còn được phát biểu trực tiếp ở C7; đây là phần giải đáp của thể loại điều tra kinh tế, trong khi hình ảnh cuối vẫn có hệ quả từ hành trình.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "start": 7,
+          "end": 7,
+          "quote": "Điện thoại của Hạ báo đã hoàn tiền đôi giày."
+        },
+        {
+          "start": 95,
+          "end": 95,
+          "quote": "Tiền bán lại giúp thu hồi một phần giá trị, không xóa phí giao, kiểm và công đã mất."
+        },
+        {
+          "start": 99,
+          "end": 99,
+          "quote": "Chị chưa biết việc ấy giảm được bao nhiêu đơn trả."
+        },
+        {
+          "start": 101,
+          "end": 101,
+          "quote": "Trên chiếc hộp vừa đi, tem mới che gần hết địa chỉ cũ."
+        }
+      ]
+    }
+  ],
+  "strengths": [
+    {
+      "text": "Chi tiết tình trạng hàng trực tiếp tạo lựa chọn và payoff, giúp giải thích kinh tế đi cùng hành trình vật thể.",
+      "evidence": [
+        {
+          "start": 41,
+          "end": 41,
+          "quote": "Chị tạo một mục hàng mở hộp, đưa ảnh mặt đế lên trước ảnh chụp mẫu."
+        },
+        {
+          "start": 79,
+          "end": 79,
+          "quote": "“Em lấy đúng đôi chụp này nhé.”"
+        }
+      ]
+    },
+    {
+      "text": "Đánh đổi giữ được người chịu chi phí và giới hạn của thành công, tránh biến bán lại thành xóa sạch tổn thất.",
+      "evidence": [
+        {
+          "start": 83,
+          "end": 83,
+          "quote": "còn bên nhận phải gánh việc phân loại, tìm khách và những món khó bán."
+        },
+        {
+          "start": 95,
+          "end": 95,
+          "quote": "Tiền bán lại giúp thu hồi một phần giá trị, không xóa phí giao, kiểm và công đã mất."
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "dimension": "N06",
+      "severity": "minor",
+      "text": "Hai đoạn mở rộng về xử lý và môi trường chen giữa xác nhận bán với xuất kho, tạm ngắt hệ quả vừa được tạo.",
+      "evidence": [
+        {
+          "start": 85,
+          "end": 85,
+          "quote": "Ở mép kho có một khu hàng đang chờ quyết định khác."
+        },
+        {
+          "start": 87,
+          "end": 87,
+          "quote": "Chỉ nhìn chiếc xe hoặc cái tem trả chưa đủ để kết luận phương án nào tốt hơn cho môi trường."
+        },
+        {
+          "start": 89,
+          "end": 89,
+          "quote": "Với đôi giày của Hạ, khâu chờ đã kết thúc."
+        }
+      ],
+      "change": "Rút gọn hoặc gắn phần mở rộng trực tiếp vào lúc Vinh đưa hộp ra xe, giữ rõ các giới hạn về tái chế và môi trường.",
+      "validation": "Đọc lại C6 để kiểm chuỗi xác nhận–lấy hàng–xuất kho liền mạch, đồng thời vẫn phân biệt tập kết với tái chế."
+    },
+    {
+      "dimension": "N08",
+      "severity": "minor",
+      "text": "Đoạn máy xay đưa năm mức tiền qua hai phương án, tạo tải ghi nhớ đáng kể cho lời dẫn.",
+      "evidence": [
+        {
+          "start": 63,
+          "end": 63,
+          "quote": "Nếu thay cối, kiểm lại rồi bán đúng tình trạng, cửa hàng dự kiến bán được hai trăm hai mươi nghìn."
+        },
+        {
+          "start": 65,
+          "end": 65,
+          "quote": "Nhưng phần thay, kiểm, đóng gói và chuẩn bị lượt bán mới dự kiến tốn một trăm hai mươi nghìn."
+        }
+      ],
+      "change": "Đặt hai khoản thu ròng cạnh nhau và gọi lại tên phương án khi so sánh; cân nhắc bỏ phép nhắc chênh ba mươi nghìn.",
+      "validation": "Thử đọc riêng đoạn này, kiểm người nghe có thể nhắc lại phương án nào thu ròng cao hơn và vì sao mà không nhìn số."
+    }
+  ],
+  "brief_compliance": "Đáp ứng thể loại Economic Investigation / Object Journey và câu hỏi điểm đến–người chịu chi phí; phân biệt giao hụt với trả sau nhận, giữ phạm vi giao dịch hư cấu. Chưa xác định thời lượng nghe thực tế.",
+  "limitations": [
+    "Đánh giá toàn bộ văn bản inline; không có dữ liệu nghe thử hay phản hồi khán giả.",
+    "Rubric đóng băng chưa chứng minh reliability/validity; các mức neo vẫn chứa judgment biên tập.",
+    "Không có thông tin condition để đối chiếu; không suy đoán condition hoặc model tạo văn bản.",
+    "Không xác minh tính đúng thực tế của nghiệp vụ, số tiền hoặc chính sách; đây không phải human rating hay production acceptance."
+  ],
+  "editorial_decision": "REVISE_AND_REVIEW",
+  "integrity": "NOT_ASSESSED",
+  "production": "NOT_ASSESSED",
+  "market": "NE",
+  "ctr": "NE",
+  "retention": "NE"
+}

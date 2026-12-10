@@ -1,0 +1,92 @@
+{
+  "record_id": "YCIEL-NARRATIVE-LAB-G5-HANDOFF-01",
+  "recorded_on": "2026-12-10",
+  "date_basis": "Client date, Asia/Ho_Chi_Minh",
+  "status_at_dispatch": "DELIVERED_AND_ACKNOWLEDGED_RECONCILING_G4",
+  "owner_authorization": "Tiếp tục bàn giao sang Narrative Lab để chốt G5 đi, nhớ dùng đúng bản 001 tôi đã duyệt và tránh chồng chéo với task đang chạy bên đó.",
+  "target": {
+    "thread_id": "01a259d8-819e-7923-91c7-5d170ef3f36f",
+    "host_id": "local",
+    "workspace": "/Users/trankhanh/MyFolder/narrative-lab",
+    "receiving_turn_id": "01a260dc-ea8b-7081-8765-69ae2b0f9a2e"
+  },
+  "transport": {
+    "tool": "mcp__codex_app__send_message_to_thread",
+    "result": "Success; returned target threadId.",
+    "message_id": null,
+    "single_dispatch": true,
+    "model_or_effort_overridden": false
+  },
+  "input_path_base": "research/youtube-content-intelligence/ at YCIEL workspace root",
+  "inputs": [
+    {
+      "path": "decisions/agent-led-editorial-selection-01/owner-acceptance-01/owner-acceptance.json",
+      "sha256": "8a8cb2f910a9b3b5c784cac8ec6cc47f7370e9ef92d357bf5784ec99e7c4f6d7"
+    },
+    {
+      "path": "decisions/agent-led-editorial-selection-01/owner-acceptance-01/accepted-artifact-bundle.json",
+      "sha256": "a367d9ab8561a3be9d03212c8cb970d5421d6b9095f796ea2e470106168d7dd4"
+    },
+    {
+      "path": "decisions/agent-led-editorial-selection-01/owner-acceptance-01/handoff.md",
+      "sha256": "7522a8b7f8c78d690657d54286d140f6e53663ac1232ab6528d6b1e2ac942463"
+    },
+    {
+      "path": "decisions/agent-led-editorial-selection-01/owner-acceptance-01/verification.json",
+      "sha256": "f6c8b44ae5359e92b6dd08948ec7f0c554ae435a41e53bd8f38456b3917914a1"
+    },
+    {
+      "path": "decisions/agent-led-editorial-selection-01/owner-acceptance-01/B001-source-to-approved.diff",
+      "sha256": "5410674cc4ceff529477431cb0844b5c56f6c1faca8d6042e50b90f164b6edf0"
+    }
+  ],
+  "accepted_scripts": [
+    {
+      "script_id": "001",
+      "version": "B001-v2-YCIEL",
+      "title": "Kiện hàng có hai địa chỉ",
+      "artifact": {
+        "path": "decisions/agent-led-editorial-selection-01/B001-v2-YCIEL-for-approval.md",
+        "sha256": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc"
+      }
+    },
+    {
+      "script_id": "002",
+      "version": "B002-v2",
+      "title": "Hẹn trả vào thứ Sáu",
+      "artifact": {
+        "path": "decisions/agent-led-editorial-selection-01/B002-v2-for-approval.md",
+        "sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71"
+      }
+    },
+    {
+      "script_id": "003",
+      "version": "C003-v2",
+      "title": "Tấm ảnh Vân gửi thay cho một lời nhờ",
+      "artifact": {
+        "path": "decisions/agent-led-editorial-selection-01/C003-v2-for-approval.md",
+        "sha256": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742"
+      }
+    }
+  ],
+  "source_001_not_to_substitute": "08c73f63428f46fef1bafcf178b4da8c7c1f3451146a7ffbf49ab94f8c303f53",
+  "coordination": {
+    "write_owner_in_narrative_lab": "Existing target thread only",
+    "writes_by_yciel_to_narrative_lab": 0,
+    "new_chat_or_parallel_writer_created": false,
+    "message_instruction": "Integrate into the existing G4 task at a safe point; preserve the source B001 and prior receipts; import approved B001-YCIEL separately; recheck current G4 and close script G5 if eligible."
+  },
+  "acknowledgment": {
+    "via": "mcp__codex_app__wait_threads",
+    "assistant_message_id": "msg_05e43808decd7094016b1ad87fcca487d09d9c785ee82aee15",
+    "text": "Gói duyệt xác nhận 002 và 003 khớp đúng bản đã qua G4. Bản 001 có hash khác và chỉ thay phần C5 về phép tính, chi phí đã chi và điều kiện giao lô. Tôi đang dùng S4 để đối soát phần này cùng các đoạn liên quan; bản nguồn 001 và hồ sơ cũ sẽ được giữ nguyên.",
+    "scope": "Receipt confirms work started, not G5 completion."
+  },
+  "scope_exclusions": [
+    "Full Phase 13 acceptance",
+    "Audience or predictive validation",
+    "Publishing or production admission",
+    "Restarting skipped audio or stopped pilot"
+  ],
+  "historical_rule": "Do not mutate owner-acceptance-01 bundle/verification; their NOT_SENT state describes the earlier handoff preparation. Later outcome will be a separate receipt here."
+}

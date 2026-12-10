@@ -1,0 +1,13 @@
+2026-12-10T03:10:44.243055Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-10T03:10:44.259692Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-10T03:10:44.271713Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-10T03:10:44.288038Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-10T03:10:44.299543Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-10T03:10:44.335036Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at "/Users/trankhanh/.codex/shell_snapshots/01a25ded-49ab-7661-a8bf-0c7d12bb3b4e.1796872161711104000.sh": Os { code: 2, kind: NotFound, message: "No such file or directory" }
+2026-12-10T03:10:44.346025Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-10T03:10:44.358193Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-10T03:10:44.368726Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-10T03:10:44.379642Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-10T03:10:44.390792Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-10T03:10:44.400307Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-10T03:12:59.827996Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf("/Users/trankhanh/.codex/shell_snapshots/01a25dee-8926-7192-ab6d-d03b3f0ab9b3.1796872244212097000.sh"): Os { code: 2, kind: NotFound, message: "No such file or directory" }

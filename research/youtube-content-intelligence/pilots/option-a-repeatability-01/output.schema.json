@@ -1,0 +1,287 @@
+{
+  "type": "object",
+  "properties": {
+    "script_id": {
+      "type": "string",
+      "enum": [
+        "YT-EXP-001",
+        "YT-EXP-002",
+        "YT-EXP-003"
+      ]
+    },
+    "full_read": {
+      "type": "boolean"
+    },
+    "dimensions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "N01",
+              "N02",
+              "N03",
+              "N04",
+              "N05",
+              "N06",
+              "N07",
+              "N08",
+              "N09",
+              "N10"
+            ]
+          },
+          "anchor": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "enum": [
+              0,
+              25,
+              50,
+              75,
+              100,
+              null
+            ]
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "counterevidence": {
+            "type": "string"
+          },
+          "confidence": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "integer"
+                },
+                "end": {
+                  "type": "integer"
+                },
+                "quote": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "quote"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0,
+            "maxItems": 4
+          }
+        },
+        "required": [
+          "id",
+          "anchor",
+          "rationale",
+          "counterevidence",
+          "confidence",
+          "evidence"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 10,
+      "maxItems": 10
+    },
+    "strengths": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "integer"
+                },
+                "end": {
+                  "type": "integer"
+                },
+                "quote": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "quote"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "maxItems": 4
+          }
+        },
+        "required": [
+          "text",
+          "evidence"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 2
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "dimension": {
+            "type": "string",
+            "enum": [
+              "N01",
+              "N02",
+              "N03",
+              "N04",
+              "N05",
+              "N06",
+              "N07",
+              "N08",
+              "N09",
+              "N10"
+            ]
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "minor",
+              "major",
+              "critical_suspicion"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "integer"
+                },
+                "end": {
+                  "type": "integer"
+                },
+                "quote": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "quote"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "maxItems": 4
+          },
+          "change": {
+            "type": "string"
+          },
+          "validation": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "dimension",
+          "severity",
+          "text",
+          "evidence",
+          "change",
+          "validation"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 4
+    },
+    "brief_compliance": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "maxItems": 6
+    },
+    "editorial_decision": {
+      "type": "string",
+      "enum": [
+        "NO_TEXT_CHANGE_IDENTIFIED",
+        "REVISE_AND_REVIEW",
+        "INSUFFICIENT_TEXT_EVIDENCE"
+      ]
+    },
+    "integrity": {
+      "type": "string",
+      "enum": [
+        "NOT_ASSESSED"
+      ]
+    },
+    "production": {
+      "type": "string",
+      "enum": [
+        "NOT_ASSESSED"
+      ]
+    },
+    "market": {
+      "type": "string",
+      "enum": [
+        "NE"
+      ]
+    },
+    "ctr": {
+      "type": "string",
+      "enum": [
+        "NE"
+      ]
+    },
+    "retention": {
+      "type": "string",
+      "enum": [
+        "NE"
+      ]
+    }
+  },
+  "required": [
+    "script_id",
+    "full_read",
+    "dimensions",
+    "strengths",
+    "issues",
+    "brief_compliance",
+    "limitations",
+    "editorial_decision",
+    "integrity",
+    "production",
+    "market",
+    "ctr",
+    "retention"
+  ],
+  "additionalProperties": false
+}

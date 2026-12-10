@@ -1,0 +1,192 @@
+{
+  "bundle_format": "yciel.accepted-artifact-supplement/1",
+  "bundle_id": "YCIEL-ACCEPTED-ARTIFACTS-01",
+  "recorded_on": "2026-12-10",
+  "path_base": {
+    "kind": "workspace_relative_root",
+    "path": "research/youtube-content-intelligence",
+    "rule": "Resolve every local artifact path from this root, not from this JSON directory."
+  },
+  "purpose": "Supplemental local handoff of exact owner-accepted scripts and existing evidence; not a replacement for Narrative Lab evaluation-handoff.json v1 or a foundation import payload.",
+  "owner_acceptance": {
+    "path": "decisions/agent-led-editorial-selection-01/owner-acceptance-01/owner-acceptance.json",
+    "sha256": "8a8cb2f910a9b3b5c784cac8ec6cc47f7370e9ef92d357bf5784ec99e7c4f6d7"
+  },
+  "reader_handoff": {
+    "path": "decisions/agent-led-editorial-selection-01/owner-acceptance-01/handoff.md",
+    "sha256": "7522a8b7f8c78d690657d54286d140f6e53663ac1232ab6528d6b1e2ac942463"
+  },
+  "artifacts": [
+    {
+      "script_id": "001",
+      "version": "B001-v2-YCIEL",
+      "title": "Kiện hàng có hai địa chỉ",
+      "script": {
+        "path": "decisions/agent-led-editorial-selection-01/B001-v2-YCIEL-for-approval.md",
+        "sha256": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc"
+      },
+      "body_units": 1844,
+      "count_method": "Whitespace-delimited body units from the unchanged bound portfolio receipt; not measured narration time.",
+      "brief": {
+        "path": "case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/brief.md",
+        "sha256": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132"
+      },
+      "simulation_oracle": {
+        "path": "case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/simulation-oracle.md",
+        "sha256": "7dc1127bf9ab6a58fa5f79f41d9d869a7996bff9fa0bf14a9238b440525e59a3"
+      },
+      "source_context": {
+        "path": "case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/source-context.md",
+        "sha256": "d346b4639479700bd910ce980820ac99d3572a0ee3bb60af68886fd125202d04"
+      },
+      "editorial_review": {
+        "path": "decisions/agent-led-editorial-selection-01/B001-revision-review.md",
+        "sha256": "4c2d0e62066b97c0ea47259a535c73608d0ab89b438eabc9bcaa7838c0042dab"
+      },
+      "baseline_to_approved_diff": {
+        "path": "decisions/agent-led-editorial-selection-01/B001-baseline-to-selected.diff",
+        "sha256": "5a1842f12454015afd278ef9159713d70278eecd74f5bb45a1fbcad52db86391"
+      }
+    },
+    {
+      "script_id": "002",
+      "version": "B002-v2",
+      "title": "Hẹn trả vào thứ Sáu",
+      "script": {
+        "path": "decisions/agent-led-editorial-selection-01/B002-v2-for-approval.md",
+        "sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71"
+      },
+      "body_units": 2662,
+      "count_method": "Whitespace-delimited body units from the unchanged bound portfolio receipt; not measured narration time.",
+      "brief": {
+        "path": "case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/brief.md",
+        "sha256": "6ea27bdbc00be7ed9f8651b2a1a71c326133eb292ca9867b0d84a8c7618dd8fd"
+      },
+      "simulation_oracle": {
+        "path": "case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/simulation-oracle.md",
+        "sha256": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25"
+      },
+      "source_context": {
+        "path": "case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/source-context.md",
+        "sha256": "9ee602bddc6a78e1bf1dab0bd7f75eb979536324a6d6e8bfaf9379d969a976fc"
+      },
+      "editorial_review": {
+        "path": "decisions/agent-led-editorial-selection-01/revision-review.md",
+        "sha256": "0681f274adbbfc945733ee9e57f0ca5315a019bb16603c5ff982310f7d855fa4"
+      },
+      "baseline_to_approved_diff": {
+        "path": "decisions/agent-led-editorial-selection-01/B002-to-final.diff",
+        "sha256": "ae1aec49f62f12952fc1785ccdc9c9860fdaad9934f5e22230bb72b27faa545a"
+      }
+    },
+    {
+      "script_id": "003",
+      "version": "C003-v2",
+      "title": "Tấm ảnh Vân gửi thay cho một lời nhờ",
+      "script": {
+        "path": "decisions/agent-led-editorial-selection-01/C003-v2-for-approval.md",
+        "sha256": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742"
+      },
+      "body_units": 3560,
+      "count_method": "Whitespace-delimited body units from the unchanged bound portfolio receipt; not measured narration time.",
+      "brief": {
+        "path": "case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/brief.md",
+        "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16"
+      },
+      "simulation_oracle": {
+        "path": "case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/simulation-oracle.md",
+        "sha256": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a"
+      },
+      "source_context": {
+        "path": "case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/source-context.md",
+        "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588"
+      },
+      "editorial_review": {
+        "path": "decisions/agent-led-editorial-selection-01/C003-revision-review.md",
+        "sha256": "46c661e5ee34d70d031ac8fcd75aa7e819502a3a9e4231e6f2b6eaafd85755dc"
+      },
+      "baseline_to_approved_diff": {
+        "path": "decisions/agent-led-editorial-selection-01/C003-baseline-to-selected.diff",
+        "sha256": "1e7f2aae04c3ce19760097b5b6cce6e86a634082391850683f7d449576ebf215"
+      }
+    }
+  ],
+  "existing_integrity_evidence": [
+    {
+      "path": "decisions/agent-led-editorial-selection-01/portfolio-verification.json",
+      "sha256": "e39095c2a676d67593b55926be578b0eca2f98fcfb1bea47a1b8f4f23fb5e3b4"
+    },
+    {
+      "path": "decisions/agent-led-editorial-selection-01/handoff-verification.json",
+      "sha256": "7ae249c59c88db29bb5a9d84fb5feca36233c9b734e7f377f1b1b926405cab9f"
+    },
+    {
+      "path": "decisions/agent-led-editorial-selection-01/C003-final-source-manifest.json",
+      "sha256": "a10cde4af3cdb127371c40abd1ddd0c44cb5f31b6d43aa32dbd7fef9e70b4441"
+    }
+  ],
+  "source_reconciliation": {
+    "001": {
+      "status": "DIFFERENT_FROM_SOURCE_SELECTION",
+      "source_snapshot": {
+        "path": "decisions/agent-led-editorial-selection-01/alternatives/B001-v2-narrative-lab-observed.md",
+        "sha256": "08c73f63428f46fef1bafcf178b4da8c7c1f3451146a7ffbf49ab94f8c303f53"
+      },
+      "source_comparison": {
+        "path": "decisions/agent-led-editorial-selection-01/B001-source-comparison.json",
+        "sha256": "3625c5e94967bc99007c9a5e488a9b7b36ae54dac2941f89b00df3bf454b9779"
+      },
+      "source_to_approved_diff": {
+        "path": "decisions/agent-led-editorial-selection-01/owner-acceptance-01/B001-source-to-approved.diff",
+        "sha256": "5410674cc4ceff529477431cb0844b5c56f6c1faca8d6042e50b90f164b6edf0"
+      },
+      "accepted_script_sha256": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc",
+      "instruction": "Keep both versions and approval provenance; do not silently substitute source B001-v2 for approved B001-v2-YCIEL."
+    },
+    "external_observation": {
+      "path_base": "Separate Narrative Lab workspace root; external paths are provenance, not local bundle artifact dependencies.",
+      "observed_on": "2026-12-10",
+      "source_selection_record": "research/youtube-content-optimization/phase-13-validation/owner-review.md",
+      "source_record_status": "OWNER_SELECTED_V2",
+      "source_record_quote": "Chọn cả ba bản v2",
+      "source_scripts": [
+        {
+          "script_id": "001",
+          "source_path": "research/youtube-content-optimization/phase-13-validation/editorial-revisions/B001-v2/script.md",
+          "sha256": "08c73f63428f46fef1bafcf178b4da8c7c1f3451146a7ffbf49ab94f8c303f53",
+          "matches_approved": false
+        },
+        {
+          "script_id": "002",
+          "source_path": "research/youtube-content-optimization/phase-13-validation/editorial-revisions/B002-v2/script.md",
+          "sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71",
+          "matches_approved": true
+        },
+        {
+          "script_id": "003",
+          "source_path": "research/youtube-content-optimization/phase-13-validation/editorial-revisions/C003-v2/script.md",
+          "sha256": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742",
+          "matches_approved": true
+        }
+      ],
+      "freshness": "Observed source state only; source workspace can continue independently."
+    }
+  },
+  "status_scope": {
+    "editorial_owner_acceptance": "ACCEPTED_FOR_EXACT_HASHES",
+    "local_handoff": "PREPARED",
+    "external_delivery": "NOT_SENT_BY_YCIEL",
+    "external_import": "NOT_PERFORMED_BY_YCIEL",
+    "formal_foundation_G5": "NOT_EVALUATED_BY_YCIEL",
+    "full_phase_13_acceptance": "NOT_INFERRED",
+    "new_numeric_scoring": "NOT_RUN",
+    "new_independent_review": "NOT_RUN",
+    "audience_usefulness_predictive_validation": "NOT_RUN",
+    "production_admission": "NOT_GRANTED",
+    "pilot": "STOPPED_INCOMPLETE"
+  },
+  "preservation_baseline": {
+    "path": "decisions/agent-led-editorial-selection-01/owner-acceptance-01/preexisting-sha256.json",
+    "sha256": "81a518bbe3334a0556b388404be1029b25853ef8d1551d4159102791b77cbb34"
+  }
+}

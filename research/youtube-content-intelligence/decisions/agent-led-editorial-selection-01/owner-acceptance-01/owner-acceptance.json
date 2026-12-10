@@ -1,0 +1,80 @@
+{
+  "record_format": "yciel.owner-editorial-acceptance/1",
+  "record_id": "YCIEL-OWNER-ACCEPTANCE-01",
+  "recorded_on": "2026-12-10",
+  "date_basis": "Client date context, Asia/Ho_Chi_Minh; recording date, not an exact message timestamp.",
+  "path_base": {
+    "kind": "workspace_relative_root",
+    "path": "research/youtube-content-intelligence",
+    "rule": "Resolve every local artifact path from this root, not from this JSON directory."
+  },
+  "status": "OWNER_EDITORIAL_ACCEPTANCE",
+  "decision": {
+    "actor": "owner / current conversation user",
+    "exact_quote": "Tôi duyệt cả ba bản. Tiếp tục bước tiếp theo đi.",
+    "requested_content_changes": null,
+    "numeric_scores": null,
+    "detailed_quality_feedback": null
+  },
+  "provenance": {
+    "source": "Direct owner message in the current YCIEL Codex conversation, visible in the conversation history.",
+    "message_id": null,
+    "message_timestamp": null,
+    "conversation_id": null,
+    "missing_identifiers": "No message ID, exact timestamp, or independently verified current thread ID was exposed; none inferred.",
+    "delivery_sequence": [
+      "Owner requested full script 001; selected text displayed.",
+      "Owner requested full script 002; selected text displayed.",
+      "Owner requested full script 003; first display truncated.",
+      "Owner requested remaining 003; continuation supplied through the actual ending and marked Hết bản 003., with complete-file link.",
+      "Owner then approved all three with the exact quote above."
+    ],
+    "recorded_by": "YCIEL coordinator; normalized record of the actual user decision, not a separate human signature or identity verification."
+  },
+  "accepted_scripts": [
+    {
+      "script_id": "001",
+      "version": "B001-v2-YCIEL",
+      "title": "Kiện hàng có hai địa chỉ",
+      "artifact": {
+        "path": "decisions/agent-led-editorial-selection-01/B001-v2-YCIEL-for-approval.md",
+        "sha256": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc"
+      }
+    },
+    {
+      "script_id": "002",
+      "version": "B002-v2",
+      "title": "Hẹn trả vào thứ Sáu",
+      "artifact": {
+        "path": "decisions/agent-led-editorial-selection-01/B002-v2-for-approval.md",
+        "sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71"
+      }
+    },
+    {
+      "script_id": "003",
+      "version": "C003-v2",
+      "title": "Tấm ảnh Vân gửi thay cho một lời nhờ",
+      "artifact": {
+        "path": "decisions/agent-led-editorial-selection-01/C003-v2-for-approval.md",
+        "sha256": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742"
+      }
+    }
+  ],
+  "scope": {
+    "accepted": "Editorial acceptance of these three exact scripts after reading; complete local delivery and version-bound handoff.",
+    "not_inferred": [
+      "New scores or detailed owner feedback",
+      "Measured usefulness or audience performance",
+      "Formal foundation G5 verdict or state transition",
+      "Acceptance of all Narrative Lab Phase 13 deliverables",
+      "Publishing or production admission",
+      "Approval of any differing source or future revision"
+    ]
+  },
+  "historical_receipt": {
+    "path": "decisions/agent-led-editorial-selection-01/portfolio-verification.json",
+    "sha256": "e39095c2a676d67593b55926be578b0eca2f98fcfb1bea47a1b8f4f23fb5e3b4"
+  },
+  "historical_rule": "Prior PENDING records remain unchanged as historical evidence; this decision supersedes pending human script approval only for the exact hashes above.",
+  "foundation_state_import_by_yciel": "NOT_PERFORMED"
+}

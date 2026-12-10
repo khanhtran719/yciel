@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-10T03:08:01.272025+00:00",
+  "attempt": "YT-EXP-001-r1",
+  "attempt_sha256": "3d1ab0e8112303bbe2a8ffd3a5f3f7a7d23ed8bece9f0da2797264b1632f5d7a",
+  "decision": "CONTINUE_UNCHANGED_PROTOCOL",
+  "checks": {
+    "exit_zero": true,
+    "single_completed_turn": true,
+    "no_recorded_tool_events": true,
+    "within_usage_threshold": true,
+    "contract_and_quotes_pass": true,
+    "final_output_read_by_coordinator": true,
+    "script001_full_text_read_by_coordinator": true
+  },
+  "semantic_cautions": [
+    "Evidence supports discussable editorial suggestions, not anchor ground truth",
+    "N01/N07 judgment depends on Object Journey genre; do not force biography or drama",
+    "N06 shortening environmental passage must retain factual uncertainty; no script edits authorized"
+  ],
+  "identity": "Requested gpt-6.1-sol/high; actual model and effort UNKNOWN",
+  "next_batch": "001/r2,002/r1,003/r1; maximum3 processes; no automatic retry"
+}

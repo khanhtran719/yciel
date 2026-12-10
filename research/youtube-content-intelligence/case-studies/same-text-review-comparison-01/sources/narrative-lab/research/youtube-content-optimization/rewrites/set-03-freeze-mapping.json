@@ -1,0 +1,43 @@
+{
+  "date_utc": "2026-12-09T10:40:27.825110+00:00",
+  "before_review": true,
+  "script_set": 3,
+  "mapping": [
+    {
+      "condition": "A",
+      "variant_id": "V5286",
+      "source": "rewrites/script-03/A-original.md",
+      "source_sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "packet": "rewrites/review-packets/set-03/V5286.md",
+      "packet_sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "masked_header_lines": []
+    },
+    {
+      "condition": "B",
+      "variant_id": "V3094",
+      "source": "rewrites/script-03/B-targeted.md",
+      "source_sha256": "adccffc62265e4a86548258c30e8f9c3668641df11429f2027723cbdad1dce5f",
+      "packet": "rewrites/review-packets/set-03/V3094.md",
+      "packet_sha256": "adccffc62265e4a86548258c30e8f9c3668641df11429f2027723cbdad1dce5f",
+      "masked_header_lines": []
+    },
+    {
+      "condition": "C",
+      "variant_id": "V6817",
+      "source": "rewrites/script-03/C-structural.md",
+      "source_sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+      "packet": "rewrites/review-packets/set-03/V6817.md",
+      "packet_sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+      "masked_header_lines": []
+    }
+  ],
+  "files": {
+    "source-context.md": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588",
+    "packaging-common.md": "9db8c86c33236d5b5a114baa8bb7cd9812eb7e95b0a27f02c9279d0ed5024c40",
+    "V6817.md": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+    "simulation-oracle.md": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a",
+    "V3094.md": "adccffc62265e4a86548258c30e8f9c3668641df11429f2027723cbdad1dce5f",
+    "V5286.md": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+    "brief.md": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16"
+  }
+}

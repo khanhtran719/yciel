@@ -1,0 +1,466 @@
+{
+  "snapshot_at_utc": "2026-12-10T03:24:39.535199+00:00",
+  "display_date": "2026-12-10",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "source_head": "f0cc40e367c6d2c67022fd4525698742c4662746",
+  "source_status_at_capture": "",
+  "scope": "Local byte snapshots for historical comparison; not a new review or re-verification of external market claims. Relative references inside copied source documents remain those of their original repository.",
+  "files": [
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/benchmarks/narrative-quality-rubric.md",
+      "snapshot": "sources/narrative-lab/benchmarks/narrative-quality-rubric.md",
+      "sha256": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+      "bytes": 28412
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/benchmarks/script-quality-rubric.md",
+      "snapshot": "sources/narrative-lab/benchmarks/script-quality-rubric.md",
+      "sha256": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29",
+      "bytes": 13186
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/docs/youtube-content-experiment-round-01-plan.md",
+      "snapshot": "sources/narrative-lab/docs/youtube-content-experiment-round-01-plan.md",
+      "sha256": "d2f33e6b402511d04789f053a064bf8c28c9aa88043d2f4a69d36baea741ba61",
+      "bytes": 3092
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/audience-research/04-audience-segmentation.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/audience-research/04-audience-segmentation.md",
+      "sha256": "fb44895de63bed85fb40596310495597d9a910725eb0c38636def3fd25b22cc6",
+      "bytes": 3899
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/current-decision-index.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/phase-13-validation/current-decision-index.md",
+      "sha256": "b26305adcbf9eab43158217724de7c43cdb33bc16d144b606513342266eae7da",
+      "bytes": 5195
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/execution-receipt.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/execution-receipt.json",
+      "sha256": "e277c4f615ab3f423f8e18efa5ccb255665bbced996edbf8809ba94732f5c6e4",
+      "bytes": 1119
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/input-freeze.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/input-freeze.json",
+      "sha256": "0e64ef642511b914156366d2ea91b71282c219da510ac5086e89c978ec13f8cf",
+      "bytes": 2078
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/invocation.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/invocation.json",
+      "sha256": "f59c6371da8528cad1bef865aff6cbd6d73f97ebecd9de9f909cec13cce5f520",
+      "bytes": 1369
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/market-context.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/market-context.md",
+      "sha256": "d3571316e98e8450b17c166c9e8661f6d9cd079777f304d43018af7dbe8677c1",
+      "bytes": 2212
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/prompt.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/prompt.md",
+      "sha256": "1bdc77ddbba2ae4aaec706a8df345eb624072a03e0cec24f3953b051485fd4cc",
+      "bytes": 9987
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/raw-final.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/raw-final.json",
+      "sha256": "0af70025c9d8ba756100316b7a2694addd54f2f1653e97f3d8056e946492cd03",
+      "bytes": 16647
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/report.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/report.md",
+      "sha256": "724bb91e6a5b27045a05df1b53d022c7cf98b5bf9aeba46fba4f3c32ec387a04",
+      "bytes": 16671
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/schema.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/schema.json",
+      "sha256": "c19ca88cff14c2a6616b87cf4f98c0df5a13df619eb5c69737f364cbb9e000b4",
+      "bytes": 5050
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/verification.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/phase-13-validation/market-listener-review/verification.json",
+      "sha256": "eddf2cb9bd3375de7c975a498f8fcde1458888c8a006da18dd5a7cbca969b375",
+      "bytes": 7477
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/owner-review.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/phase-13-validation/owner-review.md",
+      "sha256": "8f59cba89f7479adad66afeca64aa2511af09943ab01f80155bd7efc4a174350",
+      "bytes": 8787
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/31-independent-blind-review.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/31-independent-blind-review.md",
+      "sha256": "f4098897872a1036b68e168acd952636d7afc2f970d3f418330b71f9a2ef320e",
+      "bytes": 6404
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-01/Preferences.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-01/Preferences.json",
+      "sha256": "06b119859101827af7a52735649140ede58e28389b370f0791941fb3b4ee95e1",
+      "bytes": 883
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-01/Receipt.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-01/Receipt.json",
+      "sha256": "bf166f7edd5a97e737e3e2e4900f2856312c896b8df12783aaa92b3c501ebf56",
+      "bytes": 6669
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-01/Review.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-01/Review.md",
+      "sha256": "e29b716a9c3b08195619d7728c7a5c9ffdccb0c5f536c61312f0783311ad5def",
+      "bytes": 18147
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-01/SHA256SUMS",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-01/SHA256SUMS",
+      "sha256": "07bae01655efceefbbd9aed72286d798c323dcbe7deb7df55f4e52a001359385",
+      "bytes": 316
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-01/ratings.csv",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-01/ratings.csv",
+      "sha256": "f65e62b136eab15dd2b99094fbcc5a788ddf76044fcbdf7ca28687155174010f",
+      "bytes": 25430
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-01-execution.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-01-execution.json",
+      "sha256": "f277b608c1630e85c072528ad380c31ab2f40b5926f6fb13e6700237d1920cb5",
+      "bytes": 1581
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-01-lock.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-01-lock.json",
+      "sha256": "84f35fa5d91b73d53a5bb0d63e1a93a995b2d6fd126f043f6c88fd604261bd5e",
+      "bytes": 585
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-02/Preferences.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-02/Preferences.json",
+      "sha256": "546b72cef596205c9e6704f7ec9956d18953bac453b801ae496b4d677ac0eaa4",
+      "bytes": 798
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-02/Receipt.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-02/Receipt.json",
+      "sha256": "975bf662197fb9d716aa876f18ee1969eed7bcba426a27c8dc0614b2152d314e",
+      "bytes": 6967
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-02/Review.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-02/Review.md",
+      "sha256": "9ba7352556e4419e806b79949ab12390216bdf281f48560ee4dbe0f6d3e49314",
+      "bytes": 18355
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-02/SHA256SUMS",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-02/SHA256SUMS",
+      "sha256": "9c5c46fa2c6244a6edd7d461ca3c8a3f8695ca15547389830111e54e8a0c197f",
+      "bytes": 316
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-02/ratings.csv",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-02/ratings.csv",
+      "sha256": "914eef285e980322fbf2f0b476750d85a7309569dbaf45842879217fbf6e4c31",
+      "bytes": 26823
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-02-execution.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-02-execution.json",
+      "sha256": "64bf04d50c2559afaf4ec0a06ed111dbeb94206f34c71caf6d77aeb60ed79cb4",
+      "bytes": 1815
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-02-lock.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-02-lock.json",
+      "sha256": "c42bd8ad4cf94c3873b6816c33db549221bf36e06d2c5ff77fc48d05360818ff",
+      "bytes": 585
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-03/Preferences.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-03/Preferences.json",
+      "sha256": "368ad4dac8d8522cfe62038c837cd2400a4ee27acd698c7ab0a452360f4ac678",
+      "bytes": 808
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-03/Receipt.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-03/Receipt.json",
+      "sha256": "fdc8c4adfb8f5961d989557c47e825521bcedbb61d822b082448d87cfa349e07",
+      "bytes": 5792
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-03/Review.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-03/Review.md",
+      "sha256": "cffd783af42ed109879b0ef7cda0b46a8ed79e746e1d137d5d9e481226b31421",
+      "bytes": 20462
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-03/SHA256SUMS",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-03/SHA256SUMS",
+      "sha256": "b126b0300f84c0e966805a7db6f52fb82b2b675d5d93617b3697a95bc24f716c",
+      "bytes": 316
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-03/ratings.csv",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-03/ratings.csv",
+      "sha256": "2fdf491bc21981502cc9d203177973427e45f56cfa64708b2a7788be8ee634f6",
+      "bytes": 23295
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-03-execution.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-03-execution.json",
+      "sha256": "01022a9cfad42e3c0a67af3cb57f2facba9b2a35b0560c553c6e29954a67ba50",
+      "bytes": 1784
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-03-lock.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-03-lock.json",
+      "sha256": "dbe41c8b1e931924f3666fb8cce6a5c49f8fc6f0683c3bde3c00998c26b11e32",
+      "bytes": 585
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/V2510.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/V2510.md",
+      "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+      "bytes": 12292
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/V6138.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/V6138.md",
+      "sha256": "ef4d505b4306781507f0dd2edb84f05509e21e37bb94a40097828602eb079119",
+      "bytes": 11085
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/V8702.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/V8702.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "bytes": 12123
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/brief.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/brief.md",
+      "sha256": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132",
+      "bytes": 2097
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/packaging-common.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/packaging-common.md",
+      "sha256": "8aa94c2b74f019dd181be583b720e2d4870e1b93c237dff0f1c455e832b26910",
+      "bytes": 521
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/simulation-oracle.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/simulation-oracle.md",
+      "sha256": "7dc1127bf9ab6a58fa5f79f41d9d869a7996bff9fa0bf14a9238b440525e59a3",
+      "bytes": 478
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/source-context.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/source-context.md",
+      "sha256": "d346b4639479700bd910ce980820ac99d3572a0ee3bb60af68886fd125202d04",
+      "bytes": 6819
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/V4108.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/V4108.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "bytes": 17817
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/V7335.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/V7335.md",
+      "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+      "bytes": 17890
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/V9641.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/V9641.md",
+      "sha256": "71d723f06e8d0a729032fbe96e0a7985f9d2ade4ece08c17460085c60d3475a2",
+      "bytes": 15862
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/brief.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/brief.md",
+      "sha256": "6ea27bdbc00be7ed9f8651b2a1a71c326133eb292ca9867b0d84a8c7618dd8fd",
+      "bytes": 1986
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/packaging-common.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/packaging-common.md",
+      "sha256": "1e6cd047f4e54d6c89eae857a99eb4785b5b00bab6d2cf6bcf2d0f56791a81ce",
+      "bytes": 498
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/simulation-oracle.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/simulation-oracle.md",
+      "sha256": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25",
+      "bytes": 2904
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/source-context.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-02/source-context.md",
+      "sha256": "9ee602bddc6a78e1bf1dab0bd7f75eb979536324a6d6e8bfaf9379d969a976fc",
+      "bytes": 4825
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/V3094.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/V3094.md",
+      "sha256": "adccffc62265e4a86548258c30e8f9c3668641df11429f2027723cbdad1dce5f",
+      "bytes": 24158
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/V5286.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/V5286.md",
+      "sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "bytes": 24156
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/V6817.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/V6817.md",
+      "sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+      "bytes": 21423
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/brief.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/brief.md",
+      "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16",
+      "bytes": 2211
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/packaging-common.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/packaging-common.md",
+      "sha256": "9db8c86c33236d5b5a114baa8bb7cd9812eb7e95b0a27f02c9279d0ed5024c40",
+      "bytes": 495
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/simulation-oracle.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/simulation-oracle.md",
+      "sha256": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a",
+      "bytes": 1801
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/source-context.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-03/source-context.md",
+      "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588",
+      "bytes": 7332
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/script-01/A-original.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/script-01/A-original.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "bytes": 12123
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/script-01/B-targeted.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/script-01/B-targeted.md",
+      "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+      "bytes": 12292
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/script-01/C-structural.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/script-01/C-structural.md",
+      "sha256": "ef4d505b4306781507f0dd2edb84f05509e21e37bb94a40097828602eb079119",
+      "bytes": 11085
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/script-02/A-original.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/script-02/A-original.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "bytes": 17817
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/script-02/B-targeted.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/script-02/B-targeted.md",
+      "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+      "bytes": 17890
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/script-02/C-structural.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/script-02/C-structural.md",
+      "sha256": "71d723f06e8d0a729032fbe96e0a7985f9d2ade4ece08c17460085c60d3475a2",
+      "bytes": 15862
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/script-03/A-original.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/script-03/A-original.md",
+      "sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "bytes": 24156
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/script-03/B-targeted.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/script-03/B-targeted.md",
+      "sha256": "adccffc62265e4a86548258c30e8f9c3668641df11429f2027723cbdad1dce5f",
+      "bytes": 24158
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/script-03/C-structural.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/script-03/C-structural.md",
+      "sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+      "bytes": 21423
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/selection-and-dispositions.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/selection-and-dispositions.md",
+      "sha256": "ebbadfb98315878f3601225ed2248fc01623eef937fb51b3d2efb49e39274373",
+      "bytes": 5282
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/set-01-freeze-mapping.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/set-01-freeze-mapping.json",
+      "sha256": "d42feb8d067cecdb02e1bc0144afbc1b8750692c1f0ab117a7703fe961978814",
+      "bytes": 1928
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/set-02-freeze-mapping.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/set-02-freeze-mapping.json",
+      "sha256": "b6a7381d7ac33400050e64eae8230fc9b0a9d4508ce3f75ad951526c5033340a",
+      "bytes": 1928
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/rewrites/set-03-freeze-mapping.json",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/rewrites/set-03-freeze-mapping.json",
+      "sha256": "a375fcaadb238a1a761795bbaf5085153deac807bd36ef5a846346c8260e34e3",
+      "bytes": 1928
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/sources/calibration-preregistration.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/sources/calibration-preregistration.md",
+      "sha256": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+      "bytes": 2628
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/supplement-02/market-report.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/supplement-02/market-report.md",
+      "sha256": "4d0b58719a113eb64da535ae5302e7fb4ad653aa7a83ffeda07651f92b57bef8",
+      "bytes": 5420
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/supplement-02/topic-evidence.md",
+      "snapshot": "sources/narrative-lab/research/youtube-content-optimization/supplement-02/topic-evidence.md",
+      "sha256": "119669973e8ebd0da11372aa58e5fc05b7f872a3e5176bce747fda5a3e66d4be",
+      "bytes": 7000
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/skills/narrative-editorial-review/SKILL.md",
+      "snapshot": "sources/narrative-lab/skills/narrative-editorial-review/SKILL.md",
+      "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "bytes": 4710
+    },
+    {
+      "original": "/Users/trankhanh/MyFolder/narrative-lab/skills/narrative-integrity-audit/SKILL.md",
+      "snapshot": "sources/narrative-lab/skills/narrative-integrity-audit/SKILL.md",
+      "sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+      "bytes": 4606
+    }
+  ]
+}

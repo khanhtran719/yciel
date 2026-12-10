@@ -1,0 +1,19 @@
+{
+  "files": [
+    {
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/editorial-revisions/B002-v2/script.md",
+      "snapshot": "B002-v2-for-approval.md",
+      "sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71"
+    },
+    {
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/editorial-revisions/B002-v2/revision-note.md",
+      "snapshot": "source-revision-note.md",
+      "sha256": "f5156c5d9c990dcdd74a909580f997d95885718eee5f745d3680b2f48f8185aa"
+    },
+    {
+      "source": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/editorial-revisions/B002-v2/verification.json",
+      "snapshot": "source-verification.json",
+      "sha256": "7b660d17ffc125960a72b32f6a2003d6de2343420455ff7805b0a16d4265b33a"
+    }
+  ]
+}

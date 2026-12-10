@@ -1,0 +1,9 @@
+script_id,repeat,status,wall_seconds,input_tokens,cached_input_tokens,cache_write_input_tokens,output_tokens,reasoning_output_tokens,errors
+YT-EXP-001,1,VALID,129.61,34886,0,0,5923,2131,
+YT-EXP-001,2,VALID,147.342,34886,20608,0,6897,2588,
+YT-EXP-001,3,VALID,132.816,34886,0,0,6210,2070,
+YT-EXP-001,4,VALID,202.524,34884,0,0,8591,4678,
+YT-EXP-002,1,VALID,143.986,36360,0,0,6417,2588,
+YT-EXP-002,2,INVALID,137.007,36360,0,0,6393,2451,strengths[1]:quote mismatch
+YT-EXP-003,1,VALID,165.955,38056,0,0,7939,3578,
+YT-EXP-003,2,VALID,156.685,38054,0,0,6974,3228,

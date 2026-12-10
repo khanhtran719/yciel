@@ -1,0 +1,110 @@
+{
+  "status": "PASS_WITHIN_SCOPE",
+  "checked_at_utc": "2026-12-10T14:46:39.580981+00:00",
+  "selected_final_sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71",
+  "original_B002_sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+  "decision": "COORDINATOR_SELECTED_FOR_FINAL_OWNER_APPROVAL",
+  "owner_acceptance": "PENDING",
+  "source_content_status": "COMPLETE per source revision note and verification",
+  "source_chat_at_handoff": "active / waitingOnApproval for local Git commit; commit not performed by YCIEL",
+  "read_scope": {
+    "baseline": [
+      [
+        1,
+        60
+      ],
+      [
+        61,
+        118
+      ]
+    ],
+    "observed_draft": [
+      [
+        1,
+        112
+      ]
+    ],
+    "final_recheck": [
+      [
+        17,
+        23
+      ]
+    ],
+    "only_changed_lines_from_observed": [
+      19,
+      21
+    ]
+  },
+  "changed_chapters": [
+    "C2",
+    "C7"
+  ],
+  "unchanged_chapters": [
+    "C1",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C8"
+  ],
+  "counts": {
+    "whole_body_before": 2920,
+    "whole_body_after": 2662,
+    "c2_before": 501,
+    "c2_after": 290,
+    "c7_before": 360,
+    "c7_after": 313
+  },
+  "numeric_new_score": "NOT_RUN",
+  "source_verification_groups": {
+    "PASS": 8,
+    "FAIL": 0
+  },
+  "source_snapshots_match_current_files": true,
+  "preserved_yciel_files": 76,
+  "preserved_drift": [],
+  "simulation_arithmetic": [
+    {
+      "claim": "Thursday available",
+      "formula": "120 + 600 - 692",
+      "actual": 28,
+      "expected": 28
+    },
+    {
+      "claim": "Friday after both payments",
+      "formula": "28 + 80 - 64 - 42",
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "claim": "Remaining signed installment",
+      "formula": "300 - 80",
+      "actual": 220,
+      "expected": 220
+    },
+    {
+      "claim": "Project surplus before tax/owner labor",
+      "formula": "1200 + 22 - (692 + 64 + 42 + 210 + 102)",
+      "actual": 112,
+      "expected": 112
+    },
+    {
+      "claim": "Closing cash includes initial capital",
+      "formula": "120 + 112",
+      "actual": 232,
+      "expected": 232
+    }
+  ],
+  "source_write_actions_by_yciel": 0,
+  "new_reviewer_calls_by_yciel": 0,
+  "limitations": [
+    "Coordinator follow-up self-review, no fresh independent critic",
+    "No measured listening or audience effect",
+    "No production approval",
+    "Prior pilot remains STOPPED_INCOMPLETE; original experiment registry unchanged"
+  ],
+  "artifact_links_checked": 139,
+  "artifact_broken_links": [],
+  "local_json_files_parsed": 7,
+  "snapshot_source_links_note": "Relative links inside byte-preserved source-revision-note.md remain anchored to its original Narrative Lab directory; only authored navigation/review documents checked."
+}

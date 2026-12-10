@@ -1,0 +1,8 @@
+{
+  "observed_at_utc": "2026-12-10T15:20:35.185593+00:00",
+  "source": "/Users/trankhanh/MyFolder/narrative-lab/research/youtube-content-optimization/phase-13-validation/editorial-revisions/B001-v2/script.md",
+  "sha256": "08c73f63428f46fef1bafcf178b4da8c7c1f3451146a7ffbf49ab94f8c303f53",
+  "snapshot": "alternatives/B001-v2-narrative-lab-observed.md",
+  "scope_read": "Full original B001 L1-101 plus complete diff to source v2; source revision note read",
+  "decision": "Reuse source L61 to clarify separate appliance shop; retain local split numbers and F02 wording"
+}

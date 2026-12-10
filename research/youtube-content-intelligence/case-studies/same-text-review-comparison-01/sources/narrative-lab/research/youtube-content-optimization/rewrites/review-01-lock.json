@@ -1,0 +1,12 @@
+{
+  "locked_at_utc": "2026-12-09T16:46:12.355673+00:00",
+  "before_coordinator_unmask_analysis": true,
+  "session_exit_code": 0,
+  "files": {
+    "Preferences.json": "06b119859101827af7a52735649140ede58e28389b370f0791941fb3b4ee95e1",
+    "Receipt.json": "bf166f7edd5a97e737e3e2e4900f2856312c896b8df12783aaa92b3c501ebf56",
+    "Review.md": "e29b716a9c3b08195619d7728c7a5c9ffdccb0c5f536c61312f0783311ad5def",
+    "SHA256SUMS": "07bae01655efceefbbd9aed72286d798c323dcbe7deb7df55f4e52a001359385",
+    "ratings.csv": "f65e62b136eab15dd2b99094fbcc5a788ddf76044fcbdf7ca28687155174010f"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "result": {
+    "status": "pass",
+    "errors": [],
+    "scope": "mechanical evidence contract; not semantic correctness or release approval"
+  }
+}

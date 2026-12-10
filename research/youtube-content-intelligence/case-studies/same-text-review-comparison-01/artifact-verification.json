@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-12-10T03:30:51.599625+00:00",
+  "display_date": "2026-12-10",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "scope": "Self-verification of newly authored reconciliation/navigation and data artifacts, not an independent semantic review or audience validation",
+  "authored_documents_checked": 10,
+  "local_links_checked": 181,
+  "unresolved_links": [],
+  "json_files_parsed": 27,
+  "source_snapshots_checked": 76,
+  "protected_existing_yciel_files_checked": 170,
+  "external_selected_sources_at_final_check": {
+    "checked": 76,
+    "changed_since_snapshot": [],
+    "whole_repository_unchanged": "INCONCLUSIVE; only selected files compared, concurrent work exists"
+  },
+  "narrative_anchor_rows": 30,
+  "historical_totals_recomputed_decimal": {
+    "YT-EXP-001": "80.00",
+    "YT-EXP-002": "86.25",
+    "YT-EXP-003": "91.25"
+  },
+  "owner_002_quote_blocks_exact": 2,
+  "historical_experiment_registry": {
+    "rows": 14,
+    "all_actual_runs_zero": true
+  },
+  "pilot_status_counts": {
+    "VALID": 7,
+    "INVALID": 1
+  },
+  "binding_and_arithmetic_checks": 192,
+  "new_model_invocations": 0,
+  "owner_review": "PENDING_OWNER_REVIEW",
+  "cohort": "STOPPED_INCOMPLETE",
+  "not_run": [
+    "New AI review",
+    "New human or owner ratings",
+    "Matched-workflow experiment",
+    "External market-source re-verification",
+    "Predictive validation",
+    "Engineering harness rerun (no code behavior changed)"
+  ],
+  "issues": []
+}
