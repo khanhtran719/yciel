@@ -1,0 +1,96 @@
+{
+  "script_id": "CASH-FIXTURE",
+  "version": "F1",
+  "author_id": "fixture-author",
+  "mode": "fixture",
+  "permission": {
+    "scope": "local_editorial_review",
+    "basis": "synthetic_fixture",
+    "note": "R1 deterministic fixture only."
+  },
+  "inputs": {
+    "script": {
+      "path": "inputs/script.md",
+      "sha256": "f116fb45769336c9e60a023563b11d4ab6cd4b020d7cf8bcda0eb9433c1ecee0",
+      "lines": 3,
+      "source_path": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/evidence/r1/lifecycle-02/inputs/final.md",
+      "label": "CONTEXT",
+      "provenance": "Supplied intake; R1 deterministic fixture only."
+    },
+    "brief": {
+      "path": "inputs/brief.md",
+      "sha256": "534f003514bffc911fe57981c89cfce204f4030ebd6efd63df617668b3b8832f",
+      "lines": 1,
+      "source_path": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/evidence/r1/lifecycle-02/inputs/brief.md",
+      "label": "CONTEXT",
+      "provenance": "Supplied intake; R1 deterministic fixture only."
+    },
+    "content_promise": {
+      "path": "inputs/content_promise.md",
+      "sha256": "86c59e000a21e8841b57379556111b7bfcd4ba19b6f4ac7a3486bb63c3f4e44e",
+      "lines": 1,
+      "label": "HYPOTHESIS",
+      "source_path": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/evidence/r1/lifecycle-02/inputs/final.intake.json",
+      "provenance": "Declared promise, not audience evidence."
+    },
+    "title": {
+      "path": "inputs/title.md",
+      "sha256": "aaeffe5350fb5bf3bf5ec12315be74af402bcfed06f36cf36b4e7c8ec735b32d",
+      "lines": 1,
+      "source_path": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/evidence/r1/lifecycle-02/inputs/final-title.md",
+      "label": "CONTEXT",
+      "provenance": "Supplied title; not market evidence."
+    },
+    "thumbnail_concept": {
+      "path": "inputs/thumbnail_concept.md",
+      "sha256": "feabc59f58f353a017dfe0f50bdba53580c1774fa6e913fcb352139aa99e7027",
+      "lines": 1,
+      "source_path": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/evidence/r1/lifecycle-02/inputs/concept.md",
+      "label": "CONTEXT",
+      "provenance": "Supplied thumbnail concept"
+    },
+    "ledger": {
+      "path": "inputs/ledger.md",
+      "sha256": "2900b2c1accb26e39d39e5cc1bb377eed4fbb84dfb5a22e42ca5f009402ededd",
+      "lines": 1,
+      "source_path": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/evidence/r1/lifecycle-02/inputs/ledger.md",
+      "label": "SIMULATION",
+      "provenance": "Predetermined arithmetic fixture."
+    }
+  },
+  "contract_source": "/Users/trankhanh/MyFolder/narrative-lab",
+  "workflow_effect": "NONE",
+  "project_id": "R1-SYNTHETIC",
+  "stage": "final_integrity",
+  "review_scope": "Ba câu, lời hứa và packaging được cung cấp; không kiểm thị trường.",
+  "source_limitations": [
+    "Dữ liệu và nhận xét dựng sẵn; chưa có reviewer hay phản hồi người xem."
+  ],
+  "thumbnail": {
+    "kind": "concept",
+    "path": "concept.md",
+    "inspection_available": false
+  },
+  "review_contract": 2,
+  "format": "yciel.packet/1",
+  "id": "final",
+  "created_at": "2026-12-11T03:01:38.288214+00:00",
+  "files": {
+    "intake.json": "e8e849a612bb97ee6ce5f8d41b472cae094d5df8c1b48fe43a1a2b06325d44ee",
+    "inputs/script.md": "f116fb45769336c9e60a023563b11d4ab6cd4b020d7cf8bcda0eb9433c1ecee0",
+    "inputs/brief.md": "534f003514bffc911fe57981c89cfce204f4030ebd6efd63df617668b3b8832f",
+    "inputs/content_promise.md": "86c59e000a21e8841b57379556111b7bfcd4ba19b6f4ac7a3486bb63c3f4e44e",
+    "inputs/title.md": "aaeffe5350fb5bf3bf5ec12315be74af402bcfed06f36cf36b4e7c8ec735b32d",
+    "inputs/thumbnail_concept.md": "feabc59f58f353a017dfe0f50bdba53580c1774fa6e913fcb352139aa99e7027",
+    "inputs/ledger.md": "2900b2c1accb26e39d39e5cc1bb377eed4fbb84dfb5a22e42ca5f009402ededd",
+    "contracts/skills/narrative-editorial-review/SKILL.md": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+    "contracts/skills/narrative-integrity-audit/SKILL.md": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+    "contracts/standards/editorial-standard-v1.0.md": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+    "contracts/standards/narrative-writing-standard-v1.0.md": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042",
+    "contracts/standards/research-standard-v1.0.md": "01be48fe331a7533339d6bc35bf84163dd9148c73c69dc79971b6bcfb379d977",
+    "contracts/studio/contracts.md": "d3cd76ee5b3c7286a884bfcd53586367a05bcbd87b0249339a3d654308b4d54d",
+    "contracts/studio/skill-contracts.md": "82abc45f5979831f556ca6b9afbcc9253e302eb2a5436b4f697eb720a6e44eb2",
+    "contracts/studio/integrity-contract.md": "44d394ad294d9935b1840df65f2e2cc5fd5e5b342b1713508b8fe2602988985a",
+    "contracts/workflows/standard-writing-workflow-v1.0.md": "4ab92b13ea657e50b31bf7067a63d9230541d4c38856efc0c34ce043015a05e4"
+  }
+}

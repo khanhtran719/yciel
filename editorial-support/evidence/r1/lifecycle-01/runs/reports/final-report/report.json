@@ -1,0 +1,340 @@
+{
+  "format": "yciel.synthesis/2",
+  "script_id": "CASH-FIXTURE",
+  "version": "F1",
+  "script_sha256": "f116fb45769336c9e60a023563b11d4ab6cd4b020d7cf8bcda0eb9433c1ecee0",
+  "packet_sha256": "00a86af1f13c8e943e80b038b0b0f04a564d71c6a3e1e7c8665da128f6ef19c7",
+  "mode": "fixture",
+  "readiness": "BLOCKED_MATERIAL",
+  "reviews": {
+    "S4": {
+      "format": "yciel.review/2",
+      "role": "S4",
+      "packet_sha256": "00a86af1f13c8e943e80b038b0b0f04a564d71c6a3e1e7c8665da128f6ef19c7",
+      "actor_id": "fixture-reviewer",
+      "execution_id": "final-S4",
+      "mode": "fixture",
+      "status": "COMPLETE",
+      "read_scope": [
+        {
+          "artifact_id": "script",
+          "start": 1,
+          "end": 3
+        },
+        {
+          "artifact_id": "brief",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "artifact_id": "content_promise",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "artifact_id": "title",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "artifact_id": "thumbnail_concept",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "artifact_id": "ledger",
+          "start": 1,
+          "end": 1
+        }
+      ],
+      "strengths": [],
+      "findings": [],
+      "limitations": [
+        "Predetermined fixture; no live reviewer execution."
+      ],
+      "disposition": "Đối soát tại NarrativeLab; fixture không cấp gate.",
+      "audit_scope": "Dòng tiền thuần và title mới theo ledger mô phỏng.",
+      "uninspected": [
+        "Kế toán thực tế, pháp lý, chất lượng truyện và thị trường."
+      ],
+      "claims": [
+        {
+          "id": "C1",
+          "material": true,
+          "status": "PASS",
+          "label": "SIMULATION",
+          "locator": {
+            "artifact_id": "script",
+            "sha256": "f116fb45769336c9e60a023563b11d4ab6cd4b020d7cf8bcda0eb9433c1ecee0",
+            "start": 2,
+            "end": 2,
+            "quote": "Thu 12, chi 5, dòng tiền thuần còn 7; chưa đủ dữ kiện tính lợi nhuận."
+          },
+          "oracle": [
+            {
+              "artifact_id": "ledger",
+              "sha256": "2900b2c1accb26e39d39e5cc1bb377eed4fbb84dfb5a22e42ca5f009402ededd",
+              "start": 1,
+              "end": 1,
+              "quote": "SIMULATION: thu 12, chi 5, dòng tiền thuần 7; chưa có đủ dữ liệu tính lợi nhuận."
+            }
+          ],
+          "reasoning": "12 - 5 = 7; phiên bản mới không khẳng định lợi nhuận là 12.",
+          "dependencies": [
+            "script",
+            "ledger"
+          ],
+          "required_action": "Coordinator đối soát với finding gốc.",
+          "limitations": "Chỉ fixture; không xác minh báo cáo tài chính thực."
+        },
+        {
+          "id": "C2",
+          "material": true,
+          "status": "PASS",
+          "label": "SIMULATION",
+          "locator": {
+            "artifact_id": "title",
+            "sha256": "aaeffe5350fb5bf3bf5ec12315be74af402bcfed06f36cf36b4e7c8ec735b32d",
+            "start": 1,
+            "end": 1,
+            "quote": "Thu 12, còn bao nhiêu?"
+          },
+          "oracle": [
+            {
+              "artifact_id": "ledger",
+              "sha256": "2900b2c1accb26e39d39e5cc1bb377eed4fbb84dfb5a22e42ca5f009402ededd",
+              "start": 1,
+              "end": 1,
+              "quote": "SIMULATION: thu 12, chi 5, dòng tiền thuần 7; chưa có đủ dữ liệu tính lợi nhuận."
+            }
+          ],
+          "reasoning": "12 - 5 = 7; phiên bản mới không khẳng định lợi nhuận là 12.",
+          "dependencies": [
+            "title",
+            "ledger"
+          ],
+          "required_action": "Coordinator đối soát với finding gốc.",
+          "limitations": "Chỉ fixture; không xác minh báo cáo tài chính thực."
+        }
+      ],
+      "coverage": {
+        "integrity": {
+          "status": "ASSESSED",
+          "rationale": "Hai claim theo audit_scope.",
+          "evidence": [
+            {
+              "artifact_id": "script",
+              "sha256": "f116fb45769336c9e60a023563b11d4ab6cd4b020d7cf8bcda0eb9433c1ecee0",
+              "start": 2,
+              "end": 2,
+              "quote": "Thu 12, chi 5, dòng tiền thuần còn 7; chưa đủ dữ kiện tính lợi nhuận."
+            },
+            {
+              "artifact_id": "ledger",
+              "sha256": "2900b2c1accb26e39d39e5cc1bb377eed4fbb84dfb5a22e42ca5f009402ededd",
+              "start": 1,
+              "end": 1,
+              "quote": "SIMULATION: thu 12, chi 5, dòng tiền thuần 7; chưa có đủ dữ liệu tính lợi nhuận."
+            }
+          ],
+          "modality": "text"
+        }
+      },
+      "bundle_id": "final-s4",
+      "bundle_sha256": "c0943ffe636e901be750f3870d63af9a6c32b225ee8434ac7510912fcaf225f8"
+    }
+  },
+  "missing": [],
+  "invalid": [],
+  "strengths": [],
+  "findings": [],
+  "claims": [
+    {
+      "id": "C1",
+      "material": true,
+      "status": "PASS",
+      "label": "SIMULATION",
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "f116fb45769336c9e60a023563b11d4ab6cd4b020d7cf8bcda0eb9433c1ecee0",
+        "start": 2,
+        "end": 2,
+        "quote": "Thu 12, chi 5, dòng tiền thuần còn 7; chưa đủ dữ kiện tính lợi nhuận."
+      },
+      "oracle": [
+        {
+          "artifact_id": "ledger",
+          "sha256": "2900b2c1accb26e39d39e5cc1bb377eed4fbb84dfb5a22e42ca5f009402ededd",
+          "start": 1,
+          "end": 1,
+          "quote": "SIMULATION: thu 12, chi 5, dòng tiền thuần 7; chưa có đủ dữ liệu tính lợi nhuận."
+        }
+      ],
+      "reasoning": "12 - 5 = 7; phiên bản mới không khẳng định lợi nhuận là 12.",
+      "dependencies": [
+        "script",
+        "ledger"
+      ],
+      "required_action": "Coordinator đối soát với finding gốc.",
+      "limitations": "Chỉ fixture; không xác minh báo cáo tài chính thực.",
+      "origin_role": "S4",
+      "origin_review": "final-s4",
+      "origin_sha256": "c0943ffe636e901be750f3870d63af9a6c32b225ee8434ac7510912fcaf225f8"
+    },
+    {
+      "id": "C2",
+      "material": true,
+      "status": "PASS",
+      "label": "SIMULATION",
+      "locator": {
+        "artifact_id": "title",
+        "sha256": "aaeffe5350fb5bf3bf5ec12315be74af402bcfed06f36cf36b4e7c8ec735b32d",
+        "start": 1,
+        "end": 1,
+        "quote": "Thu 12, còn bao nhiêu?"
+      },
+      "oracle": [
+        {
+          "artifact_id": "ledger",
+          "sha256": "2900b2c1accb26e39d39e5cc1bb377eed4fbb84dfb5a22e42ca5f009402ededd",
+          "start": 1,
+          "end": 1,
+          "quote": "SIMULATION: thu 12, chi 5, dòng tiền thuần 7; chưa có đủ dữ liệu tính lợi nhuận."
+        }
+      ],
+      "reasoning": "12 - 5 = 7; phiên bản mới không khẳng định lợi nhuận là 12.",
+      "dependencies": [
+        "title",
+        "ledger"
+      ],
+      "required_action": "Coordinator đối soát với finding gốc.",
+      "limitations": "Chỉ fixture; không xác minh báo cáo tài chính thực.",
+      "origin_role": "S4",
+      "origin_review": "final-s4",
+      "origin_sha256": "c0943ffe636e901be750f3870d63af9a6c32b225ee8434ac7510912fcaf225f8"
+    }
+  ],
+  "material_blockers": [
+    "HISTORY:draft-s3:finding:F1"
+  ],
+  "limitations": [
+    "Identity/full-read/semantic correctness require coordinator verification.",
+    "No audience, market, CTR, retention, ROI or production validation.",
+    "Predetermined fixture; no live reviewer execution.",
+    "Historical dispositions/rechecks are proposals; semantic relevance and canonical resolution remain NarrativeLab-owned."
+  ],
+  "workflow_effect": "NONE",
+  "foundation_import": "NOT_PERFORMED",
+  "owner_approval": "NOT_REQUESTED_BY_TOOL",
+  "predictive_claims_enabled": false,
+  "project_id": "R1-SYNTHETIC",
+  "stage": "final_integrity",
+  "review_scope": "Ba câu, lời hứa và packaging được cung cấp; không kiểm thị trường.",
+  "not_required": [
+    "S3"
+  ],
+  "coverage": {
+    "integrity": {
+      "status": "ASSESSED",
+      "rationale": "Hai claim theo audit_scope.",
+      "evidence": [
+        {
+          "artifact_id": "script",
+          "sha256": "f116fb45769336c9e60a023563b11d4ab6cd4b020d7cf8bcda0eb9433c1ecee0",
+          "start": 2,
+          "end": 2,
+          "quote": "Thu 12, chi 5, dòng tiền thuần còn 7; chưa đủ dữ kiện tính lợi nhuận."
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "2900b2c1accb26e39d39e5cc1bb377eed4fbb84dfb5a22e42ca5f009402ededd",
+          "start": 1,
+          "end": 1,
+          "quote": "SIMULATION: thu 12, chi 5, dòng tiền thuần 7; chưa có đủ dữ liệu tính lợi nhuận."
+        }
+      ],
+      "modality": "text"
+    }
+  },
+  "source_limitations": [
+    "Dữ liệu và nhận xét dựng sẵn; chưa có reviewer hay phản hồi người xem."
+  ],
+  "history": {
+    "prior_report_id": "draft-report",
+    "prior_report_sha256": "b91951a87772782442809d941820eb2f62a662f2c0c22108d9031b012d88805c",
+    "prior_packet_sha256": "caf916c6986f3216f22195e780da4ffe81606c0b1c0543dee6656bb028ca233d",
+    "prior_readiness": "BLOCKED_MATERIAL",
+    "issues": [
+      {
+        "origin_version": "D1",
+        "origin_script_sha256": "3313aa6b4f3b98236bb5ac4299d060f06cdbbb1eb28a3225720a3ebab8df8d7d",
+        "origin_packet_id": "draft",
+        "origin_packet_sha256": "caf916c6986f3216f22195e780da4ffe81606c0b1c0543dee6656bb028ca233d",
+        "item_type": "finding",
+        "issue": {
+          "id": "F1",
+          "category": "economic_storytelling",
+          "severity": "Major",
+          "confirmed": true,
+          "material_hold": true,
+          "affected": [
+            "script",
+            "title"
+          ],
+          "locator": {
+            "artifact_id": "script",
+            "sha256": "3313aa6b4f3b98236bb5ac4299d060f06cdbbb1eb28a3225720a3ebab8df8d7d",
+            "start": 2,
+            "end": 2,
+            "quote": "Thu 12, chi 5, nên lợi nhuận là 12."
+          },
+          "summary": "Đồng nhất tiền thu với lợi nhuận.",
+          "reasoning": "Thu 12 không có nghĩa lãi 12 khi có chi 5 và chưa có đầy đủ chi phí.",
+          "impact": "Cơ chế kinh tế và lời hứa title gây hiểu sai.",
+          "proposed_change": "Nêu dòng tiền thuần 7 và giới hạn dữ liệu; sửa title.",
+          "verification": "S4 đối chiếu script/title mới với ledger.",
+          "limitation": "Finding dựng sẵn; không chứng minh reviewer tự phát hiện.",
+          "origin_role": "S3",
+          "origin_review": "draft-s3",
+          "origin_sha256": "abd33f394a2079afc66747894d0f0256eb6751354a65270a7263570932d421d2"
+        },
+        "disposition": {
+          "origin_review": "draft-s3",
+          "item_type": "finding",
+          "id": "F1",
+          "action": "recheck_supplied",
+          "reason": "Có audit hiện tại; coordinator vẫn quyết định canonical disposition.",
+          "required_recheck": "Cơ chế tiền, title và dependencies.",
+          "evidence": [
+            {
+              "artifact_id": "script",
+              "sha256": "f116fb45769336c9e60a023563b11d4ab6cd4b020d7cf8bcda0eb9433c1ecee0",
+              "start": 2,
+              "end": 2,
+              "quote": "Thu 12, chi 5, dòng tiền thuần còn 7; chưa đủ dữ kiện tính lợi nhuận."
+            },
+            {
+              "artifact_id": "title",
+              "sha256": "aaeffe5350fb5bf3bf5ec12315be74af402bcfed06f36cf36b4e7c8ec735b32d",
+              "start": 1,
+              "end": 1,
+              "quote": "Thu 12, còn bao nhiêu?"
+            }
+          ],
+          "recheck_claim_ids": [
+            "C1",
+            "C2"
+          ]
+        },
+        "material": true,
+        "canonical_resolution": "NOT_DECIDED_BY_YCIEL"
+      }
+    ],
+    "changed_inputs": [
+      "script",
+      "title"
+    ],
+    "changed_scope": "Tác giả sửa câu tiền và title; giữ tờ hẹn.",
+    "changed_contracts": []
+  }
+}

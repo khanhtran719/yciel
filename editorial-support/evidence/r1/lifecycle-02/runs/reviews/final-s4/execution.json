@@ -1,0 +1,12 @@
+{
+  "packet_sha256": "279c63ec43be39f6815e3124d71ae568b07d902c3040abef636661f787204619",
+  "actor_id": "fixture-reviewer",
+  "execution_id": "final-S4",
+  "role": "S4",
+  "mode": "fixture",
+  "format": "yciel.execution/1",
+  "review_sha256": "b220d21330eb619a30d198b2e8b802a0c907d8df3e8c3cff9e7cdd7f06f8d52f",
+  "raw_sha256": "c872d5af371ad6685f55732f287d7f56c13fa564ac82319010b26133fd886379",
+  "method": "demo_r1.py deterministic fixture",
+  "evidence_reference": "Source fixture; no actor execution."
+}

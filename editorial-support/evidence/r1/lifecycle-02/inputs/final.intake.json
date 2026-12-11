@@ -1,0 +1,35 @@
+{
+  "format": "yciel.intake/2",
+  "project_id": "R1-SYNTHETIC",
+  "script_id": "CASH-FIXTURE",
+  "version": "F1",
+  "author_id": "fixture-author",
+  "mode": "fixture",
+  "permission": {
+    "scope": "local_editorial_review",
+    "basis": "synthetic_fixture",
+    "note": "R1 deterministic fixture only."
+  },
+  "stage": "final_integrity",
+  "review_scope": "Ba câu, lời hứa và packaging được cung cấp; không kiểm thị trường.",
+  "content_promise": "Phân biệt tiền thu và lợi nhuận qua cửa tiệm.",
+  "source_limitations": [
+    "Dữ liệu và nhận xét dựng sẵn; chưa có reviewer hay phản hồi người xem."
+  ],
+  "script": "final.md",
+  "script_sha256": "f116fb45769336c9e60a023563b11d4ab6cd4b020d7cf8bcda0eb9433c1ecee0",
+  "brief": "brief.md",
+  "title": "final-title.md",
+  "thumbnail": {
+    "kind": "concept",
+    "path": "concept.md",
+    "inspection_available": false
+  },
+  "evidence": {
+    "ledger": {
+      "path": "ledger.md",
+      "label": "SIMULATION",
+      "provenance": "Predetermined arithmetic fixture."
+    }
+  }
+}

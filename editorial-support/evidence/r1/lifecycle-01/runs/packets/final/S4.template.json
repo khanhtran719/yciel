@@ -1,0 +1,29 @@
+{
+  "format": "yciel.review/2",
+  "role": "S4",
+  "packet_sha256": "00a86af1f13c8e943e80b038b0b0f04a564d71c6a3e1e7c8665da128f6ef19c7",
+  "actor_id": "",
+  "execution_id": "",
+  "mode": "fixture",
+  "status": "BLOCKED",
+  "read_scope": [],
+  "strengths": [],
+  "findings": [],
+  "limitations": [
+    "Chưa thực hiện review."
+  ],
+  "disposition": "Chờ review theo workflow hiện có.",
+  "audit_scope": "",
+  "uninspected": [
+    "Chưa kiểm script/nguồn."
+  ],
+  "claims": [],
+  "coverage": {
+    "integrity": {
+      "status": "NOT_ASSESSED",
+      "rationale": "Chưa đánh giá trong lượt này.",
+      "evidence": [],
+      "modality": "text"
+    }
+  }
+}

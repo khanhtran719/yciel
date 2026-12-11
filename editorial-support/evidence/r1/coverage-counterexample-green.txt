@@ -1,0 +1,20 @@
+test_actual_image_uninspected_stays_not_run_and_hash_is_not_vision (test_r1.R1Tests) ... ok
+test_context_and_ledger_changes_invalidate_review (test_r1.R1Tests) ... ok
+test_coverage_must_consume_promise_and_alignment_assets (test_r1.R1Tests) ... ok
+test_draft_does_not_require_s4_or_optional_packaging (test_r1.R1Tests) ... ok
+test_expected_script_and_contract_drift_fail_closed (test_r1.R1Tests) ... ok
+test_final_links_draft_without_reassigning_s3_or_hiding_material_issue (test_r1.R1Tests) ... ok
+test_image_and_lifecycle_dependencies_detect_tamper (test_r1.R1Tests) ... ok
+test_missing_invalid_and_not_applicable_are_distinct (test_r1.R1Tests) ... ok
+test_prior_receipt_cannot_be_new_final_execution (test_r1.R1Tests) ... ok
+test_revision_resolution_requires_bound_evidence_and_does_not_resolve_canonical (test_r1.R1Tests) ... ok
+test_title_concept_scope_and_mismatch_finding_are_visible (test_r1.R1Tests) ... ok
+test_title_only_and_concept_only_keep_missing_optional_asset_visible (test_r1.R1Tests) ... ok
+test_v1_review_not_relabelled_as_v2_and_partial_coverage_visible (test_r1.R1Tests) ... ok
+test_visual_locator_requires_explicit_inspection_and_valid_asset_hash (test_r1.R1Tests) ... ok
+test_wrong_revision_identity_changes_and_nonpass_recheck_are_rejected (test_r1.R1Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 5.045s
+
+OK

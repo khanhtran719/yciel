@@ -1,0 +1,24 @@
+# R1.1 — capability audit tại baseline 715bb9e
+
+Ngày 11/12/2026. HEAD YCIEL `715bb9ef8135f28d4087f90a6e0ae5fabd4c858e`, worktree sạch. NarrativeLab HEAD `0e607292b92ddea8e4e22ef749bf7d7f6b7ab33f`, worktree sạch; thread nguồn **idle**, thread YCIEL hiện tại **active** theo metadata app. Không có invocation con, task được gửi hoặc output đang viết dở của R1. Packet demo-01 lịch sử là attempt staging thất bại đã reconcile, được giữ nguyên; demo-02 hoàn tất. Không thao tác FLAGSHIP-018.
+
+Đã đọc code, test, README/DESIGN/HANDOFF, demo, verifier, record và các intent/receipt được tham chiếu, packet approved-001/demo-02 và reports; đối chiếu chín tài liệu nghiên cứu bắt buộc. Chín reference S3/S4 hiện tại giống byte các snapshot cũ; contracts/skills đọc từ nguồn ở chế độ read-only. Bằng chứng chi tiết: [baseline](../evidence/r1/baseline.json), [record triển khai trước R1](../evidence/verification.json).
+
+|ID / trách nhiệm|Implementation và locator tại baseline|Runtime evidence|Giới hạn / dependency|Missing behavior / required action|Disposition|
+|---|---|---|---|---|---|
+|A01 Intake/freeze|`editorial.py:prepare/load`, packet approved-001|18 tests; actual 001 hash; current source snapshot match|UTF-8, một packaging chung; permission do coordinator khai|Thêm project/stage/scope, expected script hash và modalities vào contract version mới; giữ v1|MINIMAL_IMPLEMENTATION|
+|A02 Narrative/script|S3 + EDR1–4, template/read_scope/strengths/findings|Mechanical full-read/locator tests; demo fixture|Semantic review do reviewer thật, không wrapper; chưa xác minh reviewer quality|Một supplement chỉ dẫn coverage, category/reasoning; không rubric/score mới|REUSE_EXISTING|
+|A03 Integrity|S4 + claims/oracle/dependency validator|PASS/FAIL/HOLD/NOT_RUN và missing oracle tested|Kinh tế/luật/source applicability vẫn cần auditor; phép tính fixture không là fact|Ghi coverage integrity; reuse S4, không parser tiền/nguồn tự động|REUSE_EXISTING|
+|A04 Content promise|S3 own-brief; `promise` hiện gắn packaging|Fixture packaging test|Không thể ghi promise ASSESSED khi thiếu packaging dù script/brief có lời hứa|Tách content promise khỏi title/thumbnail và gộp vào cùng lượt S3|MINIMAL_IMPLEMENTATION|
+|A05 Title|Packaging text chung|Exact text locator + matching script|Không có title status độc lập; không sinh title|Field title optional và coverage NOT_ASSESSED khi thiếu|MINIMAL_IMPLEMENTATION|
+|A06 Thumbnail|Chưa có binary intake/asset locator|Không có runtime image evidence|CLI không nhìn ảnh; concept/ảnh bị lẫn nếu dùng text|Nhận asset PNG/JPEG nguyên byte; image locator + khai inspection, hoặc VISUAL_ASSESSMENT_NOT_RUN; không vision service|MINIMAL_IMPLEMENTATION|
+|A07 Packaging alignment|S3 promise chung|Fixture test hiện có|COMPLETE đang buộc packaging đã xét; không hợp partial modality|Coverage theo artifact thực, không chặn internal script review vì thiếu packaging|MINIMAL_IMPLEMENTATION|
+|A08 Evidence/raw/identity|collect/read_review/exact quotes + receipt binding|18 tests bao gồm bad hash/range, raw tamper, author độc lập giả, fixture/live|Metadata không authenticate identity; không sửa quote tự động|Giữ exact match và raw; reuse test; thêm negative cho v2 modality/lifecycle|KEEP|
+|A09 Draft→final|Separate immutable packets sẵn có|Stale packet rejection tested|report yêu cầu cả S3/S4 cùng packet; không liên kết origin/disposition|Report theo stage + read-only reference tới prior report/disposition; không state machine|MINIMAL_IMPLEMENTATION|
+|A10 Owner report|Markdown/JSON renderer|Demo/readback/link checks|Raw hashes/JSON ranges nổi quá nhiều; chưa có next action theo stage|Lead bằng vấn đề/đề nghị/coverage; provenance xuống cuối; giữ ID/origins|MINIMAL_IMPLEMENTATION|
+|A11 Cross-lab operation|Integration research + README CLI|Source snapshots, không runtime API integration|Chưa có SOP sequential/intake-handoff checklist|Tài liệu thao tác/ownership/fallback; không gửi real task|DOCUMENT_ONLY|
+|A12 Usefulness observation|Research protocols; pilot dừng|8 attempts/7 valid lịch sử, không đủ kết luận utility|Human usefulness/time saving/predictive đều chưa chứng minh|Template quan sát lần dùng thật, chưa điền kết quả hoặc chạy commission|DOCUMENT_ONLY|
+|A13 Canonical state/gates/revision|NarrativeLab foundation, S2, G1–G5|Ngoài nhiệm vụ R1; không chạy lại gate|Nguồn giữ quyền quyết định|Không sao chép state hoặc tự resolve findings/approve|REJECT|
+|A14 Market/prediction/large experiments|Research design|Không có live validation|Ngoài phạm vi, quyền/dữ liệu chưa đủ|Giữ NO-GO predictive, pilot STOPPED_INCOMPLETE; không thu dữ liệu|DEFER|
+
+Kết luận audit: transport cũ chạy được và có evidence; semantic evaluation không phải chức năng tự chạy của CLI. Blocker vận hành thực trước lần dùng tới là lifecycle/report theo stage, modality/coverage rõ và SOP bàn giao. Một report đẹp hoặc fixture PASS không chứng minh reviewer phát hiện lỗi độc lập hay giúp khán giả.

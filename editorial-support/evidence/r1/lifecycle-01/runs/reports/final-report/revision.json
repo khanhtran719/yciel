@@ -1,0 +1,40 @@
+{
+  "format": "yciel.revision/1",
+  "parent_packet_sha256": "caf916c6986f3216f22195e780da4ffe81606c0b1c0543dee6656bb028ca233d",
+  "final_packet_sha256": "00a86af1f13c8e943e80b038b0b0f04a564d71c6a3e1e7c8665da128f6ef19c7",
+  "changed_inputs": [
+    "script",
+    "title"
+  ],
+  "changed_scope": "Tác giả sửa câu tiền và title; giữ tờ hẹn.",
+  "dispositions": [
+    {
+      "origin_review": "draft-s3",
+      "item_type": "finding",
+      "id": "F1",
+      "action": "recheck_supplied",
+      "reason": "Có audit hiện tại; coordinator vẫn quyết định canonical disposition.",
+      "required_recheck": "Cơ chế tiền, title và dependencies.",
+      "evidence": [
+        {
+          "artifact_id": "script",
+          "sha256": "f116fb45769336c9e60a023563b11d4ab6cd4b020d7cf8bcda0eb9433c1ecee0",
+          "start": 2,
+          "end": 2,
+          "quote": "Thu 12, chi 5, dòng tiền thuần còn 7; chưa đủ dữ kiện tính lợi nhuận."
+        },
+        {
+          "artifact_id": "title",
+          "sha256": "aaeffe5350fb5bf3bf5ec12315be74af402bcfed06f36cf36b4e7c8ec735b32d",
+          "start": 1,
+          "end": 1,
+          "quote": "Thu 12, còn bao nhiêu?"
+        }
+      ],
+      "recheck_claim_ids": [
+        "C1",
+        "C2"
+      ]
+    }
+  ]
+}

@@ -2,9 +2,20 @@
 
 Python 3.9+, chỉ standard library. Công cụ đóng gói input, kiểm kết quả S3/S4 rồi xuất báo cáo Markdown/JSON để coordinator và chủ sở hữu xem. Không cài thêm gói, không gọi model, mạng, foundation hoặc Git.
 
-**Điểm bắt đầu:** [bản bàn giao](HANDOFF.md) · [báo cáo demo](runs/reports/demo-02/report.md) · [packet đúng bản 001](runs/packets/approved-001/REVIEW-S3.md).
+**R1 — điểm bắt đầu:** [bản bàn giao hiện tại](HANDOFF.md) · [quy trình tuần tự](operations/operating-procedure.md) · [nghiệm thu](operations/operational-acceptance.md).
 
-## Cách dùng trong workflow hiện có
+R1 giữ wrapper hiện có và tái dùng S3/S4. Công việc mới dùng intake/review v2: stage draft_review chỉ cần S3, final_integrity chỉ cần S4; liên kết hai báo cáo bằng prior-report/revision, không đổi owner/state/gates. Title/concept/image có coverage riêng; thiếu packaging không ngăn review script. Hợp đồng v1 và toàn bộ bundles cũ vẫn được giữ nguyên.
+
+- [Input/reviewer contract v2](operations/input-contract.md) và [output/revision contract](operations/output-contract.md).
+- [Demo D1](evidence/r1/lifecycle-03/runs/reports/draft-report/report.md) → [demo F1](evidence/r1/lifecycle-03/runs/reports/final-report/report.md): fixture dựng sẵn, không có reviewer/model thực thi.
+- [Bàn giao NarrativeLab](operations/narrativelab-handoff.md), [checklist](operations/first-use-checklist.md), [mẫu quan sát lần dùng thật](operations/live-use-observation-template.md).
+- [Record kiểm chứng R1](evidence/r1/verification.json) và [ghi chú phạm vi/lỗi đã sửa](evidence/r1/verification-notes.md). Evidence trước R1 bên dưới là lịch sử, không dùng chứng nhận mã mới.
+
+Kiểm tra cục bộ: `python3 -m unittest discover -s editorial-support -p 'test_*.py' -v`. Demo mới dùng `python3 editorial-support/demo_r1.py --narrative-lab /Users/trankhanh/MyFolder/narrative-lab --id lifecycle-new`; mỗi ID mới nằm trong evidence/r1, không đè attempt trước. Không chạy lại review 001–003 để minh họa.
+
+## Legacy v1 — tham khảo hồ sơ cũ
+
+Các lệnh dưới mô tả wrapper trước R1; **không thực thi lại các bản 001–003 đã duyệt**. Lệnh cho commission mới nằm trong SOP R1 ở trên.
 
 Chạy từ root YCIEL. Mỗi ID phải mới; lệnh không ghi đè. Chỉ ghi vào `editorial-support/runs/`. Ví dụ đã chạy được giữ nguyên, khi thử lại hãy chọn ID khác.
 
@@ -95,4 +106,4 @@ python3 editorial-support/verify_delivery.py
 
 Demo dùng **fixture định trước**, không gọi reviewer/model. Nó minh họa gói có điểm cần giữ, lỗi timing tiền và material blocker. Việc nhận/xuất thật được kiểm; chất lượng review fixture không chứng minh năng lực S3/S4. Bản 001 chỉ dùng để kiểm input chính xác và missing-data; không chạy lại review hay thay approval đã có.
 
-Phạm vi quyết định, invariant và giới hạn: [DESIGN.md](DESIGN.md). Bằng chứng chạy và lịch sử lỗi/sửa: [verification.json](evidence/verification.json), [verification-notes.md](evidence/verification-notes.md). Các tài liệu này phân biệt self-review với independent review; không chứng nhận production-ready.
+Phạm vi quyết định, invariant và giới hạn: [DESIGN.md](DESIGN.md). Bằng chứng **trước R1**, giữ nguyên: [verification.json](evidence/verification.json), [verification-notes.md](evidence/verification-notes.md). Chúng không chứng nhận revision R1; dùng record R1 ở đầu trang. Không có chứng nhận production-ready.

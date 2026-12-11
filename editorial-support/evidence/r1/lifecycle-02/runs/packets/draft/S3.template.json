@@ -1,0 +1,74 @@
+{
+  "format": "yciel.review/2",
+  "role": "S3",
+  "packet_sha256": "d4a2b37b7dd524dfdadd160b701ca56074a0b59c663f7e29960fe53d9ba4ae2c",
+  "actor_id": "",
+  "execution_id": "",
+  "mode": "fixture",
+  "status": "BLOCKED",
+  "read_scope": [],
+  "strengths": [],
+  "findings": [],
+  "limitations": [
+    "Chưa thực hiện review."
+  ],
+  "disposition": "Chờ review theo workflow hiện có.",
+  "full_read": false,
+  "brief_assessment": "",
+  "coverage": {
+    "narrative": {
+      "status": "NOT_ASSESSED",
+      "rationale": "Chưa đánh giá trong lượt này.",
+      "evidence": [],
+      "modality": "text"
+    },
+    "economic_storytelling": {
+      "status": "NOT_ASSESSED",
+      "rationale": "Chưa đánh giá trong lượt này.",
+      "evidence": [],
+      "modality": "text"
+    },
+    "character": {
+      "status": "NOT_ASSESSED",
+      "rationale": "Chưa đánh giá trong lượt này.",
+      "evidence": [],
+      "modality": "text"
+    },
+    "content_promise": {
+      "status": "NOT_ASSESSED",
+      "rationale": "Chưa đánh giá trong lượt này.",
+      "evidence": [],
+      "modality": "text"
+    },
+    "pacing": {
+      "status": "NOT_ASSESSED",
+      "rationale": "Chưa đánh giá trong lượt này.",
+      "evidence": [],
+      "modality": "text"
+    },
+    "listening_clarity": {
+      "status": "NOT_ASSESSED",
+      "rationale": "Chưa đánh giá trong lượt này.",
+      "evidence": [],
+      "modality": "text"
+    },
+    "title": {
+      "status": "NOT_ASSESSED",
+      "rationale": "Chưa đánh giá trong lượt này.",
+      "evidence": [],
+      "modality": "text"
+    },
+    "thumbnail": {
+      "status": "NOT_ASSESSED",
+      "rationale": "Chưa đánh giá trong lượt này.",
+      "evidence": [],
+      "modality": "concept"
+    },
+    "alignment": {
+      "status": "NOT_ASSESSED",
+      "rationale": "Chưa đánh giá trong lượt này.",
+      "evidence": [],
+      "modality": "text"
+    }
+  }
+}

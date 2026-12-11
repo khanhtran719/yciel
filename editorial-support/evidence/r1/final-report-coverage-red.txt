@@ -1,0 +1,15 @@
+test_final_links_draft_without_reassigning_s3_or_hiding_material_issue (test_r1.R1Tests.test_final_links_draft_without_reassigning_s3_or_hiding_material_issue) ... ERROR
+
+======================================================================
+ERROR: test_final_links_draft_without_reassigning_s3_or_hiding_material_issue (test_r1.R1Tests.test_final_links_draft_without_reassigning_s3_or_hiding_material_issue)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 208, in test_final_links_draft_without_reassigning_s3_or_hiding_material_issue
+    self.assertEqual(out['coverage']['narrative']['status'], 'NOT_ASSESSED')
+                     ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+KeyError: 'narrative'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.377s
+
+FAILED (errors=1)

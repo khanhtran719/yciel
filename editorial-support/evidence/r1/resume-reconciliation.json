@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "scope": "YCIEL/NarrativeLab relevant threads only",
+  "threads": [
+    {
+      "id": "01a25db8-d24d-7481-b517-2247cd9da82b",
+      "status": "active",
+      "cwd": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab"
+    },
+    {
+      "id": "01a259d8-819e-7923-91c7-5d170ef3f36f",
+      "status": "idle",
+      "cwd": "/Users/trankhanh/MyFolder/narrative-lab"
+    }
+  ],
+  "resumed_from_session": 62069,
+  "collected_exit": 1,
+  "corrected_preimplementation": {
+    "tests": 10,
+    "failures": 10,
+    "reason": "intake/2 not implemented; feature baseline, not semantic reproduction"
+  },
+  "new_codex_invocations": 0,
+  "dispatches": 0,
+  "source_head": "0e607292b92ddea8e4e22ef749bf7d7f6b7ab33f",
+  "source_status": "clean",
+  "yciel_head": "715bb9ef8135f28d4087f90a6e0ae5fabd4c858e"
+}

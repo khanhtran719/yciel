@@ -1,0 +1,169 @@
+test_actual_image_uninspected_stays_not_run_and_hash_is_not_vision (test_r1.R1Tests) ... FAIL
+test_context_and_ledger_changes_invalidate_review (test_r1.R1Tests) ... FAIL
+test_draft_does_not_require_s4_or_optional_packaging (test_r1.R1Tests) ... FAIL
+test_expected_script_and_contract_drift_fail_closed (test_r1.R1Tests) ... FAIL
+test_final_links_draft_without_reassigning_s3_or_hiding_material_issue (test_r1.R1Tests) ... FAIL
+test_prior_receipt_cannot_be_new_final_execution (test_r1.R1Tests) ... FAIL
+test_revision_resolution_requires_bound_evidence_and_does_not_resolve_canonical (test_r1.R1Tests) ... FAIL
+test_title_concept_scope_and_mismatch_finding_are_visible (test_r1.R1Tests) ... FAIL
+test_v1_review_not_relabelled_as_v2_and_partial_coverage_visible (test_r1.R1Tests) ... FAIL
+test_visual_locator_requires_explicit_inspection_and_valid_asset_hash (test_r1.R1Tests) ... FAIL
+test_audit_evidence_must_be_within_declared_read_scope (test_editorial.WorkflowTests) ... ok
+test_critical_finding_stays_blocking_despite_disposition (test_editorial.WorkflowTests) ... ok
+test_end_to_end_preserves_input_bytes_and_returns_scoped_report (test_editorial.WorkflowTests) ... ok
+test_fabricated_quote_range_and_hash_are_rejected_and_raw_retained (test_editorial.WorkflowTests) ... ok
+test_independence_and_fixture_live_mismatch (test_editorial.WorkflowTests) ... ok
+test_lying_full_read_and_missing_brief_are_rejected (test_editorial.WorkflowTests) ... ok
+test_manifest_or_file_tamper_is_detected (test_editorial.WorkflowTests) ... ok
+test_material_not_run_and_hold_never_become_pass (test_editorial.WorkflowTests) ... ok
+test_missing_reviews_and_partial_reads_are_visible (test_editorial.WorkflowTests) ... ok
+test_no_overwrite_and_two_processes_have_one_winner (test_editorial.WorkflowTests) ... ok
+test_packaging_requires_actual_asset_and_script_locators (test_editorial.WorkflowTests) ... ok
+test_pass_without_oracle_and_empty_complete_audit_are_rejected (test_editorial.WorkflowTests) ... ok
+test_receipt_mismatch_cannot_claim_execution (test_editorial.WorkflowTests) ... ok
+test_report_recheck_detects_changed_raw_review (test_editorial.WorkflowTests) ... ok
+test_snapshot_preserves_crlf_and_rejects_missing_source_before_writing (test_editorial.WorkflowTests) ... ok
+test_stale_packet_is_rejected_after_changed_brief (test_editorial.WorkflowTests) ... ok
+test_traversal_symlink_and_incomplete_output_are_refused (test_editorial.WorkflowTests) ... ok
+test_unknown_field_and_duplicate_json_keys_fail_closed (test_editorial.WorkflowTests) ... ok
+
+======================================================================
+FAIL: test_actual_image_uninspected_stays_not_run_and_hash_is_not_vision (test_r1.R1Tests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 107, in test_actual_image_uninspected_stays_not_run_and_hash_is_not_vision
+    p=self.prepare()
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 71, in prepare
+    self.cli('prepare', '--intake', self.intake_file, '--narrative-lab', self.source, '--id', packet)
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 67, in cli
+    self.assertEqual(r.returncode, expected, r.stdout + r.stderr)
+AssertionError: 2 != 0 : {"status": "BLOCKED", "error": "intake: unexpected/missing keys"}
+
+
+======================================================================
+FAIL: test_context_and_ledger_changes_invalidate_review (test_r1.R1Tests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 189, in test_context_and_ledger_changes_invalidate_review
+    self.prepare(); r=self.review('S3')
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 71, in prepare
+    self.cli('prepare', '--intake', self.intake_file, '--narrative-lab', self.source, '--id', packet)
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 67, in cli
+    self.assertEqual(r.returncode, expected, r.stdout + r.stderr)
+AssertionError: 2 != 0 : {"status": "BLOCKED", "error": "intake: unexpected/missing keys"}
+
+
+======================================================================
+FAIL: test_draft_does_not_require_s4_or_optional_packaging (test_r1.R1Tests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 49, in test_draft_does_not_require_s4_or_optional_packaging
+    self.prepare()
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 71, in prepare
+    self.cli('prepare', '--intake', self.intake_file, '--narrative-lab', self.source, '--id', packet)
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 67, in cli
+    self.assertEqual(r.returncode, expected, r.stdout + r.stderr)
+AssertionError: 2 != 0 : {"status": "BLOCKED", "error": "intake: unexpected/missing keys"}
+
+
+======================================================================
+FAIL: test_expected_script_and_contract_drift_fail_closed (test_r1.R1Tests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 68, in test_expected_script_and_contract_drift_fail_closed
+    self.prepare()
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 71, in prepare
+    self.cli('prepare', '--intake', self.intake_file, '--narrative-lab', self.source, '--id', packet)
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 67, in cli
+    self.assertEqual(r.returncode, expected, r.stdout + r.stderr)
+AssertionError: 2 != 0 : {"status": "BLOCKED", "error": "intake: unexpected/missing keys"}
+
+
+======================================================================
+FAIL: test_final_links_draft_without_reassigning_s3_or_hiding_material_issue (test_r1.R1Tests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 157, in test_final_links_draft_without_reassigning_s3_or_hiding_material_issue
+    _,_,rev=self.lifecycle()
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 135, in lifecycle
+    self.prepare(); r=self.review('S3')
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 71, in prepare
+    self.cli('prepare', '--intake', self.intake_file, '--narrative-lab', self.source, '--id', packet)
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 67, in cli
+    self.assertEqual(r.returncode, expected, r.stdout + r.stderr)
+AssertionError: 2 != 0 : {"status": "BLOCKED", "error": "intake: unexpected/missing keys"}
+
+
+======================================================================
+FAIL: test_prior_receipt_cannot_be_new_final_execution (test_r1.R1Tests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 183, in test_prior_receipt_cannot_be_new_final_execution
+    old,_,rev=self.lifecycle()
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 135, in lifecycle
+    self.prepare(); r=self.review('S3')
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 71, in prepare
+    self.cli('prepare', '--intake', self.intake_file, '--narrative-lab', self.source, '--id', packet)
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 67, in cli
+    self.assertEqual(r.returncode, expected, r.stdout + r.stderr)
+AssertionError: 2 != 0 : {"status": "BLOCKED", "error": "intake: unexpected/missing keys"}
+
+
+======================================================================
+FAIL: test_revision_resolution_requires_bound_evidence_and_does_not_resolve_canonical (test_r1.R1Tests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 170, in test_revision_resolution_requires_bound_evidence_and_does_not_resolve_canonical
+    _,audit,rev=self.lifecycle()
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 135, in lifecycle
+    self.prepare(); r=self.review('S3')
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 71, in prepare
+    self.cli('prepare', '--intake', self.intake_file, '--narrative-lab', self.source, '--id', packet)
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 67, in cli
+    self.assertEqual(r.returncode, expected, r.stdout + r.stderr)
+AssertionError: 2 != 0 : {"status": "BLOCKED", "error": "intake: unexpected/missing keys"}
+
+
+======================================================================
+FAIL: test_title_concept_scope_and_mismatch_finding_are_visible (test_r1.R1Tests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 79, in test_title_concept_scope_and_mismatch_finding_are_visible
+    p = self.prepare()
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 71, in prepare
+    self.cli('prepare', '--intake', self.intake_file, '--narrative-lab', self.source, '--id', packet)
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 67, in cli
+    self.assertEqual(r.returncode, expected, r.stdout + r.stderr)
+AssertionError: 2 != 0 : {"status": "BLOCKED", "error": "intake: unexpected/missing keys"}
+
+
+======================================================================
+FAIL: test_v1_review_not_relabelled_as_v2_and_partial_coverage_visible (test_r1.R1Tests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 195, in test_v1_review_not_relabelled_as_v2_and_partial_coverage_visible
+    self.prepare(); r=self.review('S3')
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 71, in prepare
+    self.cli('prepare', '--intake', self.intake_file, '--narrative-lab', self.source, '--id', packet)
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 67, in cli
+    self.assertEqual(r.returncode, expected, r.stdout + r.stderr)
+AssertionError: 2 != 0 : {"status": "BLOCKED", "error": "intake: unexpected/missing keys"}
+
+
+======================================================================
+FAIL: test_visual_locator_requires_explicit_inspection_and_valid_asset_hash (test_r1.R1Tests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py", line 116, in test_visual_locator_requires_explicit_inspection_and_valid_asset_hash
+    raw=self.image_intake(True); self.prepare(); r=self.review('S3')
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 71, in prepare
+    self.cli('prepare', '--intake', self.intake_file, '--narrative-lab', self.source, '--id', packet)
+  File "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py", line 67, in cli
+    self.assertEqual(r.returncode, expected, r.stdout + r.stderr)
+AssertionError: 2 != 0 : {"status": "BLOCKED", "error": "intake: unexpected/missing keys"}
+
+
+----------------------------------------------------------------------
+Ran 28 tests in 6.974s
+
+FAILED (failures=10)

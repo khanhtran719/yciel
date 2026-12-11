@@ -1,0 +1,371 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Local reversible wrapper; wrong version/scope/approval inference can mislead editorial decisions. No external dispatch or canonical writes.",
+  "invariants": {
+    "R1-V": "Exact version, input, source-contract, receipt and quote bindings; v1 compatible.",
+    "R1-M": "Explicit title/concept/image capabilities and missingness; hashes are not vision.",
+    "R1-L": "Draft S3 stays with D1, final S4 stays with F1; no inherited approval or canonical resolution.",
+    "R1-R": "Owner can see priorities, strengths, missing scope and current/historical material issues.",
+    "R1-P": "Protected research/approvals/evidence and observed NarrativeLab source unchanged.",
+    "R1-W": "Exclusive append-only files; denial of traversal/symlinks; incomplete attempts preserved."
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/editorial.py",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_r1.py",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/demo.py",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/demo_r1.py",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/verify_delivery.py",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/verify_r1.py",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/README.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/DESIGN.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/HANDOFF.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/evidence/r1/baseline.json",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/evidence/r1/resume-reconciliation.json",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/operations/current-capability-matrix.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/operations/first-use-checklist.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/operations/implementation-gap-assessment.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/operations/input-contract.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/operations/live-use-observation-template.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/operations/narrativelab-handoff.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/operations/operating-procedure.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/operations/output-contract.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/operations/remaining-scope.md"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    },
+    "compatibility": {
+      "status": "required"
+    },
+    "authorization": {
+      "status": "required"
+    },
+    "concurrency": {
+      "status": "required"
+    },
+    "recovery": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "version",
+      "invariants": [
+        "R1-V"
+      ],
+      "category": "boundary",
+      "failure_mode": "Stale script/brief/ledger/contract, receipt mismatch or quote outside scope",
+      "technique": "contract",
+      "oracle": "Frozen fixture bytes and prescribed packet/receipt/quote contracts",
+      "check_ids": [
+        "unit-integration"
+      ]
+    },
+    {
+      "id": "modality",
+      "invariants": [
+        "R1-M"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Missing optional asset becomes blocker or hash masquerades as visual assessment",
+      "technique": "integration",
+      "oracle": "R1.2 modality levels; absent title/concept/image declaration and image hash counterexamples",
+      "check_ids": [
+        "unit-integration"
+      ]
+    },
+    {
+      "id": "lifecycle",
+      "invariants": [
+        "R1-L",
+        "R1-R"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Rebind draft S3 to final or hide historical material findings/rechecks",
+      "technique": "e2e",
+      "oracle": "Two intentionally different script/title versions; PASS current audit with unresolved canonical historical issue",
+      "check_ids": [
+        "unit-integration",
+        "lifecycle-demo",
+        "preservation-delivery"
+      ]
+    },
+    {
+      "id": "coverage",
+      "invariants": [
+        "R1-M",
+        "R1-R"
+      ],
+      "category": "failure",
+      "failure_mode": "Unsupported promise/alignment coverage or partial/invalid results appear complete",
+      "technique": "integration",
+      "oracle": "Explicit supplied promise/title locators required; retained raw INVALID; PARTIAL remains INCOMPLETE",
+      "check_ids": [
+        "unit-integration"
+      ]
+    },
+    {
+      "id": "compatibility",
+      "invariants": [
+        "R1-V"
+      ],
+      "category": "compatibility",
+      "failure_mode": "New contract changes old v1 behavior or relabels history",
+      "technique": "contract",
+      "oracle": "18 original CLI tests and six preserved sealed bundles; no review v1 on v2 packet",
+      "check_ids": [
+        "unit-integration",
+        "preservation-delivery"
+      ]
+    },
+    {
+      "id": "preservation",
+      "invariants": [
+        "R1-P"
+      ],
+      "category": "boundary",
+      "failure_mode": "Research, approved bytes, historical evidence or source refs changed",
+      "technique": "integration",
+      "oracle": "416 baseline hashes; three approved script hashes; nine source references plus AGENTS and Git status",
+      "check_ids": [
+        "preservation-delivery"
+      ]
+    },
+    {
+      "id": "isolation",
+      "invariants": [
+        "R1-W",
+        "R1-P"
+      ],
+      "category": "authorization",
+      "failure_mode": "Traversal/symlink writes outside authorized runs tree",
+      "technique": "integration",
+      "oracle": "Original CLI path rejection tests, untouched source inputs",
+      "check_ids": [
+        "unit-integration"
+      ]
+    },
+    {
+      "id": "writers",
+      "invariants": [
+        "R1-W"
+      ],
+      "category": "concurrency",
+      "failure_mode": "Two output writers overwrite the same ID",
+      "technique": "concurrency",
+      "oracle": "Original real-process race: one winner, one rejected; original bytes unchanged",
+      "check_ids": [
+        "unit-integration"
+      ]
+    },
+    {
+      "id": "recovery",
+      "invariants": [
+        "R1-W"
+      ],
+      "category": "recovery",
+      "failure_mode": "Interrupted bundle becomes completed or overwritten",
+      "technique": "recovery",
+      "oracle": "Original incomplete-folder fixture remains blocked and preserved",
+      "check_ids": [
+        "unit-integration"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "unit-integration",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "editorial-support",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "safe_output_patterns": [
+        "test_[a-z_]+ \\(.*\\) \\.\\.\\. (ok|FAIL|ERROR)",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "FAILED \\(.*\\)",
+        "R1_[A-Z_]+_PASS: [A-Za-z0-9 ,;.\\-/]+",
+        "[A-Z_]+_PASS: [A-Za-z0-9 ,;.\\-/]+"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d",
+      "attempt_id": "0820cb5efdd544fe8a51932008738fb1",
+      "artifact": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/0820cb5efdd544fe8a51932008738fb1/receipt.json",
+      "artifact_sha256": "735ff8019e263936e5b9e689c569addf8110723d6f93871158096f2a355df7d0",
+      "attempts": [
+        {
+          "attempt_id": "94f86b350a9c4422a0017cbecd3a4f8e",
+          "intent": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/94f86b350a9c4422a0017cbecd3a4f8e/intent.json",
+          "intent_sha256": "9a708bea5911b58c4e7cf9799d1671cc17999510bb0fc6227472bbf9f2a217a0",
+          "artifact": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/94f86b350a9c4422a0017cbecd3a4f8e/receipt.json",
+          "artifact_sha256": "4a1841821f4d41740e9e7ebec871b0a50d854430483772ab9c2566affd51f6dc",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "e54afc5e81e946309bab5cf99dd395c6",
+          "intent": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/e54afc5e81e946309bab5cf99dd395c6/intent.json",
+          "intent_sha256": "955511f29a2debc6d8ef7d75eecc56e8b09837d28420f22cc67fad712892cfe0",
+          "artifact": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/e54afc5e81e946309bab5cf99dd395c6/receipt.json",
+          "artifact_sha256": "d6409ca4323c61bb8803af63cb9520f04c3d857742910c52453a92d86576f1a2",
+          "status": "fail",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "0820cb5efdd544fe8a51932008738fb1",
+          "intent": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/0820cb5efdd544fe8a51932008738fb1/intent.json",
+          "intent_sha256": "2070f063e528324cbf0eee73cfb4211ceec249462050c6545c1a32220a19aa41",
+          "artifact": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/0820cb5efdd544fe8a51932008738fb1/receipt.json",
+          "artifact_sha256": "735ff8019e263936e5b9e689c569addf8110723d6f93871158096f2a355df7d0",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "lifecycle-demo",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "editorial-support/demo_r1.py",
+        "--narrative-lab",
+        "/Users/trankhanh/MyFolder/narrative-lab",
+        "--id",
+        "lifecycle-03"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "safe_output_patterns": [
+        "test_[a-z_]+ \\(.*\\) \\.\\.\\. (ok|FAIL|ERROR)",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "FAILED \\(.*\\)",
+        "R1_[A-Z_]+_PASS: [A-Za-z0-9 ,;.\\-/]+",
+        "[A-Z_]+_PASS: [A-Za-z0-9 ,;.\\-/]+"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d",
+      "attempt_id": "26b068a2ff8b4c90a46e749471e5c5d4",
+      "artifact": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/26b068a2ff8b4c90a46e749471e5c5d4/receipt.json",
+      "artifact_sha256": "b8376cf9abe90b9fe118aef62e7c396ff6b5d645d53020fb437c61a1c61e672b",
+      "attempts": [
+        {
+          "attempt_id": "44ea836cb5df43a4a47df5703ee09528",
+          "intent": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/44ea836cb5df43a4a47df5703ee09528/intent.json",
+          "intent_sha256": "1b72fc4e5850d462b64ccc7e11e3150fef7813a5fbf0d6d9d00febd37b004283",
+          "artifact": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/44ea836cb5df43a4a47df5703ee09528/receipt.json",
+          "artifact_sha256": "93f813c925ac791c2f40b2bab1454d35e31a871329fbb802ed89ab2b96941f90",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "26b068a2ff8b4c90a46e749471e5c5d4",
+          "intent": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/26b068a2ff8b4c90a46e749471e5c5d4/intent.json",
+          "intent_sha256": "ac46927311b905e98c1441e53d80b65c66e0bf5bb5a3c059266f4eb8a7a818cd",
+          "artifact": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/26b068a2ff8b4c90a46e749471e5c5d4/receipt.json",
+          "artifact_sha256": "b8376cf9abe90b9fe118aef62e7c396ff6b5d645d53020fb437c61a1c61e672b",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "preservation-delivery",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "editorial-support/verify_r1.py",
+        "--demo-id",
+        "lifecycle-03"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1,
+        2,
+        3
+      ],
+      "safe_output_patterns": [
+        "test_[a-z_]+ \\(.*\\) \\.\\.\\. (ok|FAIL|ERROR)",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "FAILED \\(.*\\)",
+        "R1_[A-Z_]+_PASS: [A-Za-z0-9 ,;.\\-/]+",
+        "[A-Z_]+_PASS: [A-Za-z0-9 ,;.\\-/]+"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d",
+      "attempt_id": "1e2dffe9a64d481b9105803417f920c2",
+      "artifact": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/1e2dffe9a64d481b9105803417f920c2/receipt.json",
+      "artifact_sha256": "d8df8e2e17be8bb861428c4d1639c2bf1a3e58444cf136284d951b2098d05acc",
+      "attempts": [
+        {
+          "attempt_id": "c455cb20488e4f9696ea68fcfaa0ccbc",
+          "intent": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/c455cb20488e4f9696ea68fcfaa0ccbc/intent.json",
+          "intent_sha256": "6f6eeb67656c7e0003b08c5e743db71253e40b00fa9c0adfb68135dc57a4c61f",
+          "artifact": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/c455cb20488e4f9696ea68fcfaa0ccbc/receipt.json",
+          "artifact_sha256": "9deba2699ee79a786b287fa4dcf80a1bbc1c25588ea653ffbb3aee2ed7e6087b",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "1e2dffe9a64d481b9105803417f920c2",
+          "intent": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/1e2dffe9a64d481b9105803417f920c2/intent.json",
+          "intent_sha256": "fb725bcab02d0aa43538aefb541d75691143bd326c24f366b2012b4a6b0d5149",
+          "artifact": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/1e2dffe9a64d481b9105803417f920c2/receipt.json",
+          "artifact_sha256": "d8df8e2e17be8bb861428c4d1639c2bf1a3e58444cf136284d951b2098d05acc",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "integration-verified",
+  "claim_scope": "Local Python CLI/filesystem/immutable packet and report links with synthetic reviewer payloads; current source reference snapshots only.",
+  "unverified": [
+    "No live reviewer execution or semantic discovery/quality/independence validation.",
+    "No audience, market, predictive validity, time-saving or superiority evidence.",
+    "Self-review only; no independent software reviewer due single-invocation task constraint.",
+    "No power-loss/full-disk/adversarial-filesystem certification or production admission.",
+    "No visual model; only binary asset/read-scope transport with synthetic inspection declarations.",
+    "Multiple revision graphs, canonical resolution and owner acceptance remain outside wrapper."
+  ]
+}

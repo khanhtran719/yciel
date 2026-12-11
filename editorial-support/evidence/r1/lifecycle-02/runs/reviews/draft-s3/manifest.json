@@ -1,0 +1,13 @@
+{
+  "packet_id": "draft",
+  "packet_sha256": "d4a2b37b7dd524dfdadd160b701ca56074a0b59c663f7e29960fe53d9ba4ae2c",
+  "format": "yciel.review/1",
+  "id": "draft-s3",
+  "created_at": "2026-12-11T03:01:38.269895+00:00",
+  "files": {
+    "normalized.json": "3981773165f9882e5a390efc3b95564065189c9bae337dd9c0cddc5d626f59ff",
+    "raw.md": "31e07e36b7a9e829b095a2e8555c22eee2288b49e129b4237b68bc396c21b69b",
+    "execution.json": "755c0413023b2dd2b6598f39e821c55e590a2e52a0e47370104184fe81644ce0",
+    "validation.json": "87879f66fcdbab8a245bfc5aac9a852aaba7754d9fff88addee2f4137d30c77b"
+  }
+}

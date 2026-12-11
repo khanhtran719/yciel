@@ -1,5 +1,19 @@
 # Lớp hỗ trợ biên tập tối thiểu — quyết định triển khai
 
+## R1 — mở rộng tương thích theo khoảng trống đã audit
+
+Phần baseline bên dưới được giữ để giải thích wrapper v1. R1 opt-in intake/review v2, giữ container `/1` và parser/validator/immutable output hiện có. [Gap assessment](operations/implementation-gap-assessment.md) và [scenario matrix](operations/remaining-scope.md) giải thích phạm vi. Chỉ thêm stage, coverage/modality và một liên kết đọc draft→final; không xây state machine, dispatcher, dashboard hay database.
+
+Chỉ giữ hai packet + tài liệu chưa đủ vì synthesis v1 luôn đòi S3/S4 trên cùng snapshot. Chọn stage-aware report: draft_review cần S3(D1), final_integrity cần S4(F1). Liên kết prior-report/revision giữ origin, changed inputs, dispositions và evidence; material history luôn hiện để coordinator đối soát. Một graph version tổng quát hoặc tự resolve canonical issue sẽ tăng ownership/state trùng lặp nên không làm. Nếu dùng thật cần nhiều vòng, đối soát tại NarrativeLab; chỉ mở rộng link khi friction thực chứng minh cần.
+
+Content promise được snapshot độc lập, title/concept/image là optional typed inputs. Coverage mô tả việc reviewer thật đã/chưa làm; không là bộ chấm tự động. Image chỉ lưu bytes/hash và khai báo inspection, không decode/vision service. Content promise phải dẫn script và promise; title dẫn title/script; alignment dẫn các asset thực có. Không gộp semantic findings hoặc thêm score.
+
+V1 callers/bundles không bị relabel; v2 không nhận review v1. Check historical integrity khác check current contract freshness. Output chain v2 tái dựng để kiểm binding; không thay packet hoặc receipt cũ. Một bên nhận không hỗ trợ v2 vẫn có thể dùng v1 theo scope cũ, không có migration bắt buộc. Fallback là bỏ wrapper và tiếp tục workflow gốc.
+
+R1 chỉ thêm Python standard library; kiểm bằng subprocess/filesystem thật và fixture có expected version/status, không model/reviewer execution. Quy mô rủi ro MEDIUM, không bảo đảm chống người có quyền sửa chương trình/digests hoặc mất điện. [Record R1](evidence/r1/verification.json) có scope hashes/receipts riêng; [nghiệm thu](operations/operational-acceptance.md) phân biệt readiness kỹ thuật và owner acceptance.
+
+## Baseline trước R1
+
 Phạm vi được chủ sở hữu ủy quyền ngày 11/12/2026: triển khai tại YCIEL, tái dùng S3/S4, giữ workflow hiện có; giao sản phẩm đã kiểm tra để duyệt cuối. Đây là phần triển khai mới sau nghiên cứu, không sửa kết quả nghiên cứu cũ.
 
 Chọn Python 3.9+ standard library và ba thao tác: `prepare`, `collect`, `report`. `check` kiểm tra lại tính toàn vẹn một gói. Không cần cài dependency, dịch vụ, database hay dispatcher. Chỉ thao tác thư mục `runs/` cạnh chương trình; ID không phải đường dẫn. Narrative Lab được đọc một lần để chụp S3/S4 và các hợp đồng/tiêu chuẩn liên quan; không gọi foundation, Git, model hoặc mạng. Giữ workflow mười bước/năm gate và quyền ghi của thread Narrative Lab hiện tại.

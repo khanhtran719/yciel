@@ -1,0 +1,12 @@
+{
+  "packet_sha256": "d4a2b37b7dd524dfdadd160b701ca56074a0b59c663f7e29960fe53d9ba4ae2c",
+  "actor_id": "fixture-reviewer",
+  "execution_id": "draft-S3",
+  "role": "S3",
+  "mode": "fixture",
+  "format": "yciel.execution/1",
+  "review_sha256": "3981773165f9882e5a390efc3b95564065189c9bae337dd9c0cddc5d626f59ff",
+  "raw_sha256": "31e07e36b7a9e829b095a2e8555c22eee2288b49e129b4237b68bc396c21b69b",
+  "method": "demo_r1.py deterministic fixture",
+  "evidence_reference": "Source fixture; no actor execution."
+}
