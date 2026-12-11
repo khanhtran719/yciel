@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "record_id": "7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6",
+  "check_id": "delivery",
+  "attempt_id": "f88f751bc7f7432aa897d973faf80098",
+  "command": [
+    "python3",
+    "verify_delivery.py"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support",
+  "started": "2026-12-11T02:28:17.322739+00:00",
+  "finished": "2026-12-11T02:28:17.453058+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/editorial.py": "e845047696837a9269f7c5051ccf62028c00101929e59663308a49aec609431d",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py": "3a9157cb32c074dbf5476156f048dd0b2121328536cca94eb29d538c253d7d9f",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/demo.py": "9394d2c745bfa8fa6e0bdc3e9ebbecf4a199d3d5f5d5a309ccef603541372f3b",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/verify_delivery.py": "687b017f9e2ee0acbadc570abf007387e248c18e4255108ff3467e68d97ce0f6",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/approved-001.intake.json": "d945479446461f8e9dadf13cc853153d992a1e36fcf2e89dba7d51f877c01028",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/demo-brief.md": "b5c1226eed78d6e364d6fdc404aa34ff5560be42242510547a658167fef77a03",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/demo-oracle.md": "52e24c965229fb1bb676c77496e029da9ec4a5f312e89871a9fd477a721debcb",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/demo-script.md": "703864c6a9f738e78852739c88394f3bf4677eefbb3047d71286b605dab82cd7",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/demo.intake.json": "bd21404a1bc2380eda2d726ccacdb9b03c6709fc6e0cad3047f5882689522e31"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "PRESERVATION_PASS: 311 preexisting research files unchanged.\nAPPROVED_SCRIPTS_PASS: all 3 exact accepted hashes preserved.\nLIVE_INPUT_PASS: approved 001 exact hash; no new S3/S4 review or gate inferred.\nDEMO_REPORT_PASS: strengths, prioritized findings and material cash-timing failure retained.\nHANDOFF_LINKS_PASS: new user-facing direct links resolve.\nSOURCE_SNAPSHOT_PASS: both packets match all 9 current canonical S3/S4 reference files.",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 0
+}

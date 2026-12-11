@@ -1,0 +1,12 @@
+{
+  "packet_sha256": "1887856ab21f92003e74b7ed92df6be865262fe18fd928c78e61d9799ec6e86a",
+  "actor_id": "synthetic-fixture-generator",
+  "execution_id": "demo-02-s3",
+  "role": "S3",
+  "mode": "fixture",
+  "format": "yciel.execution/1",
+  "review_sha256": "4db8a0f1a27ca0fa51b59a570638de99bf4124175e2a1c3b6278f6cc45cc13e7",
+  "raw_sha256": "a632f1ab14faca9b2f2d38307f29d01db297d321aaac84dd62d73d8202b3027b",
+  "method": "Synthetic fixture construction by demo.py; no S3/S4 actor execution.",
+  "evidence_reference": "demo.py fixture source; not an independent review receipt."
+}

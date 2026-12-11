@@ -1,0 +1,27 @@
+{
+  "format": "yciel.intake/1",
+  "script_id": "001",
+  "version": "B001-v2-YCIEL",
+  "author_id": "YCIEL coordinator as recorded in B001-revision-review.md",
+  "mode": "live",
+  "permission": {
+    "scope": "local_editorial_review",
+    "basis": "owner_authorized",
+    "note": "Owner authorized this local support layer and reuse of the exact accepted 001; no new reviewer execution or approval is inferred."
+  },
+  "script": "../../research/youtube-content-intelligence/decisions/agent-led-editorial-selection-01/B001-v2-YCIEL-for-approval.md",
+  "brief": "../../research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/brief.md",
+  "packaging": null,
+  "evidence": {
+    "simulation_oracle": {
+      "path": "../../research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/simulation-oracle.md",
+      "label": "SIMULATION",
+      "provenance": "Existing frozen simulation oracle for set-01; not real accounts or current market verification."
+    },
+    "source_context": {
+      "path": "../../research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/source-context.md",
+      "label": "SOURCE",
+      "provenance": "Existing frozen source-context record; this implementation does not refetch or validate current source claims."
+    }
+  }
+}

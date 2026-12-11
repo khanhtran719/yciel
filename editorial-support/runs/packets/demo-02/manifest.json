@@ -1,0 +1,57 @@
+{
+  "script_id": "DEMO-CASH-TIMING",
+  "version": "fixture-v1",
+  "author_id": "fixture-author",
+  "mode": "fixture",
+  "permission": {
+    "scope": "local_editorial_review",
+    "basis": "synthetic_fixture",
+    "note": "Synthetic text for testing local transport and evidence binding; no real review or audience data."
+  },
+  "inputs": {
+    "script": {
+      "path": "inputs/script.md",
+      "sha256": "703864c6a9f738e78852739c88394f3bf4677eefbb3047d71286b605dab82cd7",
+      "lines": 5,
+      "source_path": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/demo-script.md",
+      "label": "CONTEXT",
+      "provenance": "Supplied intake; Synthetic text for testing local transport and evidence binding; no real review or audience data."
+    },
+    "brief": {
+      "path": "inputs/brief.md",
+      "sha256": "b5c1226eed78d6e364d6fdc404aa34ff5560be42242510547a658167fef77a03",
+      "lines": 2,
+      "source_path": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/demo-brief.md",
+      "label": "CONTEXT",
+      "provenance": "Supplied intake; Synthetic text for testing local transport and evidence binding; no real review or audience data."
+    },
+    "oracle": {
+      "path": "inputs/oracle.md",
+      "sha256": "52e24c965229fb1bb676c77496e029da9ec4a5f312e89871a9fd477a721debcb",
+      "lines": 5,
+      "source_path": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/demo-oracle.md",
+      "label": "SIMULATION",
+      "provenance": "Declared synthetic cash schedule supplied with this fixture; arithmetic only."
+    }
+  },
+  "contract_source": "/Users/trankhanh/MyFolder/narrative-lab",
+  "workflow_effect": "NONE",
+  "format": "yciel.packet/1",
+  "id": "demo-02",
+  "created_at": "2026-12-11T02:27:55.456375+00:00",
+  "files": {
+    "intake.json": "bd21404a1bc2380eda2d726ccacdb9b03c6709fc6e0cad3047f5882689522e31",
+    "inputs/script.md": "703864c6a9f738e78852739c88394f3bf4677eefbb3047d71286b605dab82cd7",
+    "inputs/brief.md": "b5c1226eed78d6e364d6fdc404aa34ff5560be42242510547a658167fef77a03",
+    "inputs/oracle.md": "52e24c965229fb1bb676c77496e029da9ec4a5f312e89871a9fd477a721debcb",
+    "contracts/skills/narrative-editorial-review/SKILL.md": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+    "contracts/skills/narrative-integrity-audit/SKILL.md": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+    "contracts/standards/editorial-standard-v1.0.md": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+    "contracts/standards/narrative-writing-standard-v1.0.md": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042",
+    "contracts/standards/research-standard-v1.0.md": "01be48fe331a7533339d6bc35bf84163dd9148c73c69dc79971b6bcfb379d977",
+    "contracts/studio/contracts.md": "d3cd76ee5b3c7286a884bfcd53586367a05bcbd87b0249339a3d654308b4d54d",
+    "contracts/studio/skill-contracts.md": "82abc45f5979831f556ca6b9afbcc9253e302eb2a5436b4f697eb720a6e44eb2",
+    "contracts/studio/integrity-contract.md": "44d394ad294d9935b1840df65f2e2cc5fd5e5b342b1713508b8fe2602988985a",
+    "contracts/workflows/standard-writing-workflow-v1.0.md": "4ab92b13ea657e50b31bf7067a63d9230541d4c38856efc0c34ce043015a05e4"
+  }
+}

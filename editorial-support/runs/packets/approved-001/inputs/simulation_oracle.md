@@ -1,0 +1,1 @@
+SIMULATION: hai luồng hàng khác nhau; hoàn tiền của Hạ đã xong, COD chưa thu.220−120=100 nghìn là phần thu theo phương án máy xay, so130nghìn lấy linhkiện, chưa phải lãi toànvòng. Giá và phí là hợpđồng hưcấu của ca; không quy luật sàn hay ViệtNam. Nguồn nguồncontext chỉ là dossier kếthừa, không source đọc trực tiếp trong lượt này. Không biết kếtquả táichế của hàng mới được gom.

@@ -1,0 +1,66 @@
+{
+  "script_id": "001",
+  "version": "B001-v2-YCIEL",
+  "author_id": "YCIEL coordinator as recorded in B001-revision-review.md",
+  "mode": "live",
+  "permission": {
+    "scope": "local_editorial_review",
+    "basis": "owner_authorized",
+    "note": "Owner authorized this local support layer and reuse of the exact accepted 001; no new reviewer execution or approval is inferred."
+  },
+  "inputs": {
+    "script": {
+      "path": "inputs/script.md",
+      "sha256": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc",
+      "lines": 97,
+      "source_path": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/../../research/youtube-content-intelligence/decisions/agent-led-editorial-selection-01/B001-v2-YCIEL-for-approval.md",
+      "label": "CONTEXT",
+      "provenance": "Supplied intake; Owner authorized this local support layer and reuse of the exact accepted 001; no new reviewer execution or approval is inferred."
+    },
+    "brief": {
+      "path": "inputs/brief.md",
+      "sha256": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132",
+      "lines": 11,
+      "source_path": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/../../research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/brief.md",
+      "label": "CONTEXT",
+      "provenance": "Supplied intake; Owner authorized this local support layer and reuse of the exact accepted 001; no new reviewer execution or approval is inferred."
+    },
+    "simulation_oracle": {
+      "path": "inputs/simulation_oracle.md",
+      "sha256": "7dc1127bf9ab6a58fa5f79f41d9d869a7996bff9fa0bf14a9238b440525e59a3",
+      "lines": 1,
+      "source_path": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/../../research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/simulation-oracle.md",
+      "label": "SIMULATION",
+      "provenance": "Existing frozen simulation oracle for set-01; not real accounts or current market verification."
+    },
+    "source_context": {
+      "path": "inputs/source_context.md",
+      "sha256": "d346b4639479700bd910ce980820ac99d3572a0ee3bb60af68886fd125202d04",
+      "lines": 27,
+      "source_path": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/../../research/youtube-content-intelligence/case-studies/same-text-review-comparison-01/sources/narrative-lab/research/youtube-content-optimization/rewrites/review-packets/set-01/source-context.md",
+      "label": "SOURCE",
+      "provenance": "Existing frozen source-context record; this implementation does not refetch or validate current source claims."
+    }
+  },
+  "contract_source": "/Users/trankhanh/MyFolder/narrative-lab",
+  "workflow_effect": "NONE",
+  "format": "yciel.packet/1",
+  "id": "approved-001",
+  "created_at": "2026-12-11T02:27:29.409720+00:00",
+  "files": {
+    "intake.json": "d945479446461f8e9dadf13cc853153d992a1e36fcf2e89dba7d51f877c01028",
+    "inputs/script.md": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc",
+    "inputs/brief.md": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132",
+    "inputs/simulation_oracle.md": "7dc1127bf9ab6a58fa5f79f41d9d869a7996bff9fa0bf14a9238b440525e59a3",
+    "inputs/source_context.md": "d346b4639479700bd910ce980820ac99d3572a0ee3bb60af68886fd125202d04",
+    "contracts/skills/narrative-editorial-review/SKILL.md": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+    "contracts/skills/narrative-integrity-audit/SKILL.md": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+    "contracts/standards/editorial-standard-v1.0.md": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+    "contracts/standards/narrative-writing-standard-v1.0.md": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042",
+    "contracts/standards/research-standard-v1.0.md": "01be48fe331a7533339d6bc35bf84163dd9148c73c69dc79971b6bcfb379d977",
+    "contracts/studio/contracts.md": "d3cd76ee5b3c7286a884bfcd53586367a05bcbd87b0249339a3d654308b4d54d",
+    "contracts/studio/skill-contracts.md": "82abc45f5979831f556ca6b9afbcc9253e302eb2a5436b4f697eb720a6e44eb2",
+    "contracts/studio/integrity-contract.md": "44d394ad294d9935b1840df65f2e2cc5fd5e5b342b1713508b8fe2602988985a",
+    "contracts/workflows/standard-writing-workflow-v1.0.md": "4ab92b13ea657e50b31bf7067a63d9230541d4c38856efc0c34ce043015a05e4"
+  }
+}

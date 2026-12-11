@@ -1,0 +1,27 @@
+# Hồ sơ nghiên cứu · YT-EXP-001
+
+Truy cập công khai 09/12/2026. Bên dưới là ghi nhận nguồn, diễn giải và giả định riêng. Phạm vi Việt Nam là một tình huống giả định bán qua sàn; tài liệu vận hành quốc tế minh họa cơ chế, không làm đại diện cho kho nội địa.
+
+| ID · xuất xứ | Phạm vi đọc, locator và nội dung | Giới hạn · tác động lên truyện |
+|---|---|---|
+| R01 Shopee Uni Vietnam, [quy trình trả hàng Shopee Mall](https://www.youtube.com/watch?v=pHzRdLwbd4c), đăng 02/12/2024 giờ VN | SOURCE · mô tả của kênh đào tạo người bán; với loại yêu cầu được chấp nhận nêu trong mô tả, mốc chuyển luồng 09/12/2024 từ kho sàn về người bán Mall | Minh họa việc trả về đâu phụ thuộc quy trình và thời điểm. Chỉ đọc mô tả; không suy chính sách đương thời, ngành nào cũng dùng kho sàn hoặc chỉ một địa chỉ trả. |
+| R02 ShipBob, [Reverse Logistics](https://www.shipbob.com/blog/reverse-logistics/) | SOURCE · các mục về quy trình và xử lý: vận chuyển về, kiểm có thể bán, cập nhật kệ, xử lý nguồn hàng không bán được | Nhà cung cấp quốc tế mô tả dịch vụ/mô hình của họ. Cảnh quét mã tiếp nhận và tạm giữ là giả định minh họa; không đặt tên chuẩn xếp loại của ngành. |
+| R03 Shopify, [Returns Management](https://www.shopify.com/blog/returns-management) | SOURCE · “Set up, track and report on fees”, “Restock inventory”, FAQ. Tách quản lý yêu cầu, phí, kho và khả năng mở bán | Sản phẩm Shopify; có tùy chọn riêng, không áp phí này cho sàn Việt Nam. Tạo cảnh hai trạng thái phần mềm khác nhau. |
+| R04 NRF + Happy Returns, [2024 Consumer Returns](https://nrf.com/research/2024-consumer-returns-retail-industry) | SOURCE · các điểm chính trên landing page, gồm vai trò của chính sách trả miễn phí và quan ngại lạm dụng từ người được khảo sát | Một xuất xứ đồng tác giả; khảo sát nước ngoài, không suy tỷ lệ hoàn hàng, gian lận hoặc nhân khẩu học Việt Nam. Nhân viên kiểm chứng tình trạng, không kết tội khách. |
+| R05 Ủy ban châu Âu, [Waste Framework Directive](https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en) | SOURCE · phần Waste hierarchy, phân biệt chuẩn bị tái sử dụng, tái chế và thải bỏ | Khung EU dùng để phân biệt khái niệm, không phải nghĩa vụ Việt Nam. Tránh gắn nhãn “tái chế” cho vật mới chỉ được gom. |
+
+## Findings và phạm vi
+
+- **F1** Tách giao đi, giao không thành công (trong đó có khách từ chối nhận COD) và trả sau khi nhận. Câu chuyện giả định bên giao ghi nhận sự kiện; không mặc định mọi lần giao bất thành là bị từ chối. Kiện COD trở lại kho chưa phát sinh tiền thu hộ trong ca này. R01/R02, C1–C2. Kho không luôn nhận hàng trước quyết định của sàn.
+- **F2** Tách trạng thái tiền, tiền vật lý và inventory sellable. R01–R03, C1–C4. Sửa hiểu lầm “đã duyệt nghĩa là được nhập kệ”. Hàng nguyên, mở thử, sai mã, thiếu bộ phận và nghi lỗi cần những câu hỏi khác nhau. Quyền đổi trả và quyền phân loại là hai việc; phân bổ phí cụ thể trong truyện là SIM.
+- **F3** Cơ hội tái bán, sửa, bán lô và xử lý cuối vòng đời phụ thuộc người mua, chi phí tăng thêm, thời gian, an toàn và độ tin cậy phân loại. C4–C6, R02/R03/R05. Không ước lượng tỷ lệ theo nhánh. Nguồn quốc tế đề cập tái sử dụng và tái chế; ca máy giữ riêng chỉ là một diễn biến mô phỏng.
+- **F4** Giảm khả năng trả có thể giảm một phần phí nhưng đổi mức sẵn lòng mua; R04 chỉ hỗ trợ khả năng có trade-off, không xác nhận tối ưu ở Việt Nam. C7 không đổ nghi ngờ vào mọi người trả; quy trình lưu dấu bằng mã và hiện trạng theo giả định.
+- **Gaps** Chưa có dữ liệu nội địa về các điểm đến sau kiểm định, phân loại nào phổ biến, phát thải từng phương án, hoặc nghĩa vụ xử lý cho từng loại sản phẩm. Không có kết luận cụ thể về luật, chủ thể trả phí, tỷ lệ hay tác động môi trường ròng. G1 trung tâm cho story mô phỏng có căn cứ, phạm vi ngành Việt Nam PARTIAL.
+
+## Bổ sung nội địa và nhánh điện máy
+
+- **R06 GHN** · [Điều khoản sử dụng](https://ghn.vn/pages/dieu-khoan-su-dung), không thấy ngày trên phần đọc. Mục định nghĩa Dịch vụ, Phần mềm, Quyền và nghĩa vụ khách hàng bao gồm tiến độ lô hàng, đối soát cước và một số trường hợp vẫn phải trả cước theo lộ trình. [Mô tả quảng cáo GHN](https://www.youtube.com/watch?v=AmMZtfC2r2Y) (07/01/2020 giờ VN) nêu shop đối mặt hàng hoàn do khách bỏ nhận, cùng họ nguồn. SOURCE về một nhà vận chuyển; không dùng để nói chính xác mức cước hay ai trả mọi đơn.
+- **R07 CNBC** · [How Liquidating Unwanted Goods Became a $644 Billion Business](https://www.youtube.com/watch?v=ddbb2nPwC-c), 19/02/2022 giờ VN. Chỉ sử dụng excerpt mô tả, không lấy con số tiêu đề làm ước lượng Việt Nam. Có ví dụ thanh lý và phục hồi để bán ở Mỹ, không xác nhận thị trường thiết bị demo.
+- **R08 EPA** · [Electronics Donation and Recycling](https://www.epa.gov/recycle/electronics-donation-and-recycling), trang hướng dẫn công khai. SOURCE · phần trước tặng/tái chế và nơi tặng/tái chế. Minh họa nhánh thu gom có bên nhận phù hợp; phạm vi Mỹ; không quy chiếu vào trách nhiệm của một shop Việt Nam.
+- **R09 Lazada** · [Return Policy](https://www.lazada.vn/return-policy/) trả khung điều hướng, trang trợ giúp redirect shell. PARTIAL; loại khỏi nguồn chứng minh điều kiện, thời hạn, phí hay quyền của người mua.
+- **R10 Luật bảo vệ người tiêu dùng** · Ghi MISSING EVIDENCE cấp điều/khoản trong hồ sơ hiện tại. Bản kể không kết luận quyền pháp định hoặc cam kết ai hoàn cước. Đơn được duyệt trong ví dụ; sự khác nhau giữa nhu cầu trả vì không vừa, hàng sai mô tả và hàng lỗi là căn cứ phân loại tình huống, không là hướng dẫn khiếu nại.

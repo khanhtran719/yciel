@@ -1,0 +1,222 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Local reversible wrapper, no external dispatch or gate changes; version/evidence misbinding can mislead editorial decisions.",
+  "invariants": {
+    "I1": "Exact immutable version bindings",
+    "I2": "Valid locators, read coverage and oracle requirements",
+    "I3": "Preserved provenance and no invented independence/approval",
+    "I4": "Exclusive output creation and failure-safe local writes",
+    "I5": "Visible material blockers and missing/invalid scope",
+    "I6": "Preserve existing research and read-only Narrative Lab"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/editorial.py",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    },
+    "concurrency": {
+      "status": "required"
+    },
+    "authorization": {
+      "status": "required"
+    },
+    "recovery": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "chain",
+      "invariants": [
+        "I1",
+        "I5",
+        "I6"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Wrong version or report in nominal flow",
+      "technique": "e2e",
+      "oracle": "Hand-declared fixture bytes, 12-5=7 and S3/S4 contracts",
+      "check_ids": [
+        "cli-contracts"
+      ]
+    },
+    {
+      "id": "binding",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "boundary",
+      "failure_mode": "Stale version, wrong quote/range/identity, missing oracle",
+      "technique": "contract",
+      "oracle": "Exact approved hash/line text and S3 full-read/S4 oracle requirements",
+      "check_ids": [
+        "cli-contracts"
+      ]
+    },
+    {
+      "id": "failures",
+      "invariants": [
+        "I3",
+        "I5"
+      ],
+      "category": "failure",
+      "failure_mode": "Partial/invalid review or material uncertainty becomes success",
+      "technique": "integration",
+      "oracle": "Missing evidence stays INCOMPLETE or BLOCKED_MATERIAL; no gate changes",
+      "check_ids": [
+        "cli-contracts"
+      ]
+    },
+    {
+      "id": "writers",
+      "invariants": [
+        "I4"
+      ],
+      "category": "concurrency",
+      "failure_mode": "Concurrent creation overwrites an existing packet",
+      "technique": "concurrency",
+      "oracle": "One exclusive directory owner; one success, one rejection; unchanged bytes",
+      "check_ids": [
+        "cli-contracts"
+      ]
+    },
+    {
+      "id": "isolation",
+      "invariants": [
+        "I4",
+        "I6"
+      ],
+      "category": "authorization",
+      "failure_mode": "Path traversal or symlink writes outside runs",
+      "technique": "integration",
+      "oracle": "CLI writes only its sibling runs tree; source bytes preserved",
+      "check_ids": [
+        "cli-contracts"
+      ]
+    },
+    {
+      "id": "interruption",
+      "invariants": [
+        "I4"
+      ],
+      "category": "recovery",
+      "failure_mode": "Incomplete output accepted or automatically overwritten",
+      "technique": "recovery",
+      "oracle": "Missing READY means blocked; original partial bytes preserved",
+      "check_ids": [
+        "cli-contracts"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "cli-contracts",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "safe_output_patterns": [
+        "test_[a-z_]+ \\(.*\\) \\.\\.\\. (ok|FAIL|ERROR)",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "FAILED \\(.*\\)"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "-v",
+        "test_editorial"
+      ],
+      "record_id": "7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6",
+      "attempt_id": "869b9609ca514e179adc5ddfbfab9be8",
+      "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/869b9609ca514e179adc5ddfbfab9be8/receipt.json",
+      "artifact_sha256": "b0da8a65040a5b568436af647af645de37930d7e5c7cdd23d2316e0e5dbf19d7",
+      "attempts": [
+        {
+          "attempt_id": "fdf1fb89853048f8b3fe40ab8a401c2e",
+          "intent": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/fdf1fb89853048f8b3fe40ab8a401c2e/intent.json",
+          "intent_sha256": "1cb4c9aa6f14d99696e1f960c8cf7f4d536e52fda2ef1a762c261c37f4561b11",
+          "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/fdf1fb89853048f8b3fe40ab8a401c2e/receipt.json",
+          "artifact_sha256": "c0735a1e83be422ee6a3927dcef92191a5c61bdb2f72117f7618ba66e228ec29",
+          "status": "fail",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "869b9609ca514e179adc5ddfbfab9be8",
+          "intent": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/869b9609ca514e179adc5ddfbfab9be8/intent.json",
+          "intent_sha256": "c76f167ecce85f4223e0559ed5c2fc796828a5e3cdeb86d3da5cf9f751f2b41e",
+          "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/869b9609ca514e179adc5ddfbfab9be8/receipt.json",
+          "artifact_sha256": "b0da8a65040a5b568436af647af645de37930d7e5c7cdd23d2316e0e5dbf19d7",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "scope-regression-red",
+      "required": false,
+      "status": "fail",
+      "cwd": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "safe_output_patterns": [
+        "test_[a-z_]+ \\(.*\\) \\.\\.\\. (ok|FAIL|ERROR)",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "FAILED \\(.*\\)"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "-v",
+        "test_editorial.WorkflowTests.test_audit_evidence_must_be_within_declared_read_scope",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6",
+      "attempt_id": "0c8f206dd60641f09844bc78d68f4e07",
+      "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/0c8f206dd60641f09844bc78d68f4e07/receipt.json",
+      "artifact_sha256": "86cad3c3390ceddfccb617073bd4855d0d06a662484bab5c077d327c2f4c5c77",
+      "attempts": [
+        {
+          "attempt_id": "0c8f206dd60641f09844bc78d68f4e07",
+          "intent": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/0c8f206dd60641f09844bc78d68f4e07/intent.json",
+          "intent_sha256": "a380edee5d89385f38cdada70f20afe85ac3ef5b42681cefff4d30f3a41e5e85",
+          "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/0c8f206dd60641f09844bc78d68f4e07/receipt.json",
+          "artifact_sha256": "86cad3c3390ceddfccb617073bd4855d0d06a662484bab5c077d327c2f4c5c77",
+          "status": "fail",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "implemented",
+  "unverified": [
+    "No model/actor authenticity verification; no independent software review; no audience/market or foundation integration verification."
+  ]
+}

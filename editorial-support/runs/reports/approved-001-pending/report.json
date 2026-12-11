@@ -1,0 +1,27 @@
+{
+  "format": "yciel.synthesis/1",
+  "script_id": "001",
+  "version": "B001-v2-YCIEL",
+  "script_sha256": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc",
+  "packet_sha256": "26757eef47e67e8cb91541ce1153b0e6e5be5b30d5d9fd09d1e9ba7381c97311",
+  "mode": "live",
+  "readiness": "INCOMPLETE",
+  "reviews": {},
+  "missing": [
+    "S3",
+    "S4"
+  ],
+  "invalid": [],
+  "strengths": [],
+  "findings": [],
+  "claims": [],
+  "material_blockers": [],
+  "limitations": [
+    "Identity/full-read/semantic correctness require coordinator verification.",
+    "No audience, market, CTR, retention, ROI or production validation."
+  ],
+  "workflow_effect": "NONE",
+  "foundation_import": "NOT_PERFORMED",
+  "owner_approval": "NOT_REQUESTED_BY_TOOL",
+  "predictive_claims_enabled": false
+}

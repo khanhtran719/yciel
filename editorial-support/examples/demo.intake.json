@@ -1,0 +1,22 @@
+{
+  "format": "yciel.intake/1",
+  "script_id": "DEMO-CASH-TIMING",
+  "version": "fixture-v1",
+  "author_id": "fixture-author",
+  "mode": "fixture",
+  "permission": {
+    "scope": "local_editorial_review",
+    "basis": "synthetic_fixture",
+    "note": "Synthetic text for testing local transport and evidence binding; no real review or audience data."
+  },
+  "script": "demo-script.md",
+  "brief": "demo-brief.md",
+  "packaging": null,
+  "evidence": {
+    "oracle": {
+      "path": "demo-oracle.md",
+      "label": "SIMULATION",
+      "provenance": "Declared synthetic cash schedule supplied with this fixture; arithmetic only."
+    }
+  }
+}

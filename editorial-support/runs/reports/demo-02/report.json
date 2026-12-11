@@ -1,0 +1,249 @@
+{
+  "format": "yciel.synthesis/1",
+  "script_id": "DEMO-CASH-TIMING",
+  "version": "fixture-v1",
+  "script_sha256": "703864c6a9f738e78852739c88394f3bf4677eefbb3047d71286b605dab82cd7",
+  "packet_sha256": "1887856ab21f92003e74b7ed92df6be865262fe18fd928c78e61d9799ec6e86a",
+  "mode": "fixture",
+  "readiness": "BLOCKED_MATERIAL",
+  "reviews": {
+    "S3": {
+      "format": "yciel.review/1",
+      "role": "S3",
+      "packet_sha256": "1887856ab21f92003e74b7ed92df6be865262fe18fd928c78e61d9799ec6e86a",
+      "actor_id": "synthetic-fixture-generator",
+      "execution_id": "demo-02-s3",
+      "mode": "fixture",
+      "status": "COMPLETE",
+      "read_scope": [
+        {
+          "artifact_id": "script",
+          "start": 1,
+          "end": 5
+        },
+        {
+          "artifact_id": "brief",
+          "start": 1,
+          "end": 2
+        },
+        {
+          "artifact_id": "oracle",
+          "start": 1,
+          "end": 5
+        }
+      ],
+      "strengths": [
+        {
+          "summary": "Giữ tờ hẹn ở câu kết: vật thể gắn với nghĩa vụ còn mở.",
+          "evidence": [
+            {
+              "artifact_id": "script",
+              "sha256": "703864c6a9f738e78852739c88394f3bf4677eefbb3047d71286b605dab82cd7",
+              "start": 5,
+              "end": 5,
+              "quote": "Cửa hàng mở, nhưng tờ hẹn vẫn nằm trước mặt."
+            }
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "id": "F1",
+          "severity": "Major",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "script"
+          ],
+          "locator": {
+            "artifact_id": "script",
+            "sha256": "703864c6a9f738e78852739c88394f3bf4677eefbb3047d71286b605dab82cd7",
+            "start": 4,
+            "end": 4,
+            "quote": "Khách sẽ trả 18 triệu lúc 17 giờ, nên bạn bảo đã đủ tiền thanh toán đúng 9 giờ."
+          },
+          "summary": "Sự tự tin trả đúng 9 giờ không được chuỗi sự kiện hỗ trợ.",
+          "impact": "Người đọc nhận một cơ chế phục hồi tiền không hợp lý.",
+          "proposed_change": "Cho nhân vật nhận ra thiếu 2 triệu và xử lý nghĩa vụ trong phạm vi brief.",
+          "verification": "Đọc lại causal bridge và đối chiếu từng mốc thu/chi.",
+          "limitation": "Nhận định viết sẵn cho fixture; không là audience evidence."
+        }
+      ],
+      "limitations": [
+        "Fixture được viết sẵn để kiểm transport; không có critic/auditor/model thực thi."
+      ],
+      "disposition": "Giữ tờ hẹn, sửa logic trả tiền theo timeline rồi kiểm lại bản mới.",
+      "full_read": true,
+      "brief_assessment": "Fixture: vật thể tờ hẹn giữ mạch cảnh; cầu nối tiền cần sửa.",
+      "promise": {
+        "status": "NOT_RUN",
+        "rationale": "Chưa kiểm packaging; không suy audience outcome.",
+        "evidence": []
+      },
+      "bundle_id": "demo-02-s3",
+      "bundle_sha256": "df247427e0de4d64c298367f178cf481daa3047fff8105974367e9911c5aeba4"
+    },
+    "S4": {
+      "format": "yciel.review/1",
+      "role": "S4",
+      "packet_sha256": "1887856ab21f92003e74b7ed92df6be865262fe18fd928c78e61d9799ec6e86a",
+      "actor_id": "synthetic-fixture-generator",
+      "execution_id": "demo-02-s4",
+      "mode": "fixture",
+      "status": "COMPLETE",
+      "read_scope": [
+        {
+          "artifact_id": "script",
+          "start": 1,
+          "end": 5
+        },
+        {
+          "artifact_id": "brief",
+          "start": 1,
+          "end": 2
+        },
+        {
+          "artifact_id": "oracle",
+          "start": 1,
+          "end": 5
+        }
+      ],
+      "strengths": [],
+      "findings": [],
+      "limitations": [
+        "Fixture được viết sẵn để kiểm transport; không có critic/auditor/model thực thi."
+      ],
+      "disposition": "Giữ tờ hẹn, sửa logic trả tiền theo timeline rồi kiểm lại bản mới.",
+      "audit_scope": "Chỉ chronology khoản thu/chi trong oracle mô phỏng.",
+      "uninspected": [
+        "Nguồn thực tế, luật, tính khả thi kinh doanh, quyền quyết định ngoài cảnh này."
+      ],
+      "claims": [
+        {
+          "id": "C1",
+          "material": true,
+          "status": "FAIL",
+          "label": "SIMULATION",
+          "locator": {
+            "artifact_id": "script",
+            "sha256": "703864c6a9f738e78852739c88394f3bf4677eefbb3047d71286b605dab82cd7",
+            "start": 4,
+            "end": 4,
+            "quote": "Khách sẽ trả 18 triệu lúc 17 giờ, nên bạn bảo đã đủ tiền thanh toán đúng 9 giờ."
+          },
+          "oracle": [
+            {
+              "artifact_id": "oracle",
+              "sha256": "52e24c965229fb1bb676c77496e029da9ec4a5f312e89871a9fd477a721debcb",
+              "start": 2,
+              "end": 5,
+              "quote": "Tại 09:00 thiếu 2 triệu vì 10 - 12 = -2; khoản thu 17:00 không có sẵn lúc 09:00."
+            }
+          ],
+          "reasoning": "Tại 09:00, 10 - 12 = -2 triệu; 18 triệu đến lúc 17:00 không trả được nghĩa vụ sáng.",
+          "dependencies": [
+            "script",
+            "oracle"
+          ],
+          "required_action": "Sửa hoặc bỏ claim đã đủ tiền lúc 9 giờ; không bịa khoản vay để lấp thiếu hụt.",
+          "limitations": "Chỉ đối chiếu fixture định trước; không kiểm kế toán/pháp lý thực."
+        }
+      ],
+      "bundle_id": "demo-02-s4",
+      "bundle_sha256": "4e0d056f22d4af8a05c4ed317d2bdf11547a571ab259fb2ef0686b7b109ec8e8"
+    }
+  },
+  "missing": [],
+  "invalid": [],
+  "strengths": [
+    {
+      "summary": "Giữ tờ hẹn ở câu kết: vật thể gắn với nghĩa vụ còn mở.",
+      "evidence": [
+        {
+          "artifact_id": "script",
+          "sha256": "703864c6a9f738e78852739c88394f3bf4677eefbb3047d71286b605dab82cd7",
+          "start": 5,
+          "end": 5,
+          "quote": "Cửa hàng mở, nhưng tờ hẹn vẫn nằm trước mặt."
+        }
+      ],
+      "origin_role": "S3",
+      "origin_review": "demo-02-s3",
+      "origin_sha256": "df247427e0de4d64c298367f178cf481daa3047fff8105974367e9911c5aeba4"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "Major",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "script"
+      ],
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "703864c6a9f738e78852739c88394f3bf4677eefbb3047d71286b605dab82cd7",
+        "start": 4,
+        "end": 4,
+        "quote": "Khách sẽ trả 18 triệu lúc 17 giờ, nên bạn bảo đã đủ tiền thanh toán đúng 9 giờ."
+      },
+      "summary": "Sự tự tin trả đúng 9 giờ không được chuỗi sự kiện hỗ trợ.",
+      "impact": "Người đọc nhận một cơ chế phục hồi tiền không hợp lý.",
+      "proposed_change": "Cho nhân vật nhận ra thiếu 2 triệu và xử lý nghĩa vụ trong phạm vi brief.",
+      "verification": "Đọc lại causal bridge và đối chiếu từng mốc thu/chi.",
+      "limitation": "Nhận định viết sẵn cho fixture; không là audience evidence.",
+      "origin_role": "S3",
+      "origin_review": "demo-02-s3",
+      "origin_sha256": "df247427e0de4d64c298367f178cf481daa3047fff8105974367e9911c5aeba4"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "material": true,
+      "status": "FAIL",
+      "label": "SIMULATION",
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "703864c6a9f738e78852739c88394f3bf4677eefbb3047d71286b605dab82cd7",
+        "start": 4,
+        "end": 4,
+        "quote": "Khách sẽ trả 18 triệu lúc 17 giờ, nên bạn bảo đã đủ tiền thanh toán đúng 9 giờ."
+      },
+      "oracle": [
+        {
+          "artifact_id": "oracle",
+          "sha256": "52e24c965229fb1bb676c77496e029da9ec4a5f312e89871a9fd477a721debcb",
+          "start": 2,
+          "end": 5,
+          "quote": "Tại 09:00 thiếu 2 triệu vì 10 - 12 = -2; khoản thu 17:00 không có sẵn lúc 09:00."
+        }
+      ],
+      "reasoning": "Tại 09:00, 10 - 12 = -2 triệu; 18 triệu đến lúc 17:00 không trả được nghĩa vụ sáng.",
+      "dependencies": [
+        "script",
+        "oracle"
+      ],
+      "required_action": "Sửa hoặc bỏ claim đã đủ tiền lúc 9 giờ; không bịa khoản vay để lấp thiếu hụt.",
+      "limitations": "Chỉ đối chiếu fixture định trước; không kiểm kế toán/pháp lý thực.",
+      "origin_role": "S4",
+      "origin_review": "demo-02-s4",
+      "origin_sha256": "4e0d056f22d4af8a05c4ed317d2bdf11547a571ab259fb2ef0686b7b109ec8e8"
+    }
+  ],
+  "material_blockers": [
+    "S4:C1"
+  ],
+  "limitations": [
+    "Identity/full-read/semantic correctness require coordinator verification.",
+    "No audience, market, CTR, retention, ROI or production validation.",
+    "Fixture được viết sẵn để kiểm transport; không có critic/auditor/model thực thi.",
+    "PACKAGING_NOT_ASSESSED: Chưa kiểm packaging; không suy audience outcome.",
+    "Fixture được viết sẵn để kiểm transport; không có critic/auditor/model thực thi."
+  ],
+  "workflow_effect": "NONE",
+  "foundation_import": "NOT_PERFORMED",
+  "owner_approval": "NOT_REQUESTED_BY_TOOL",
+  "predictive_claims_enabled": false
+}

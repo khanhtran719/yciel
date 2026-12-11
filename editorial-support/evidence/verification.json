@@ -1,0 +1,325 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Local reversible wrapper, no external dispatch or gate changes; version/evidence misbinding can mislead editorial decisions.",
+  "invariants": {
+    "I1": "Exact immutable version bindings",
+    "I2": "Valid locators, read coverage and oracle requirements",
+    "I3": "Preserved provenance and no invented independence/approval",
+    "I4": "Exclusive output creation and failure-safe local writes",
+    "I5": "Visible material blockers and missing/invalid scope",
+    "I6": "Preserve existing research and read-only Narrative Lab"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/editorial.py",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/test_editorial.py",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/demo.py",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/verify_delivery.py",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/approved-001.intake.json",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/demo-brief.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/demo-oracle.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/demo-script.md",
+    "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support/examples/demo.intake.json"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    },
+    "concurrency": {
+      "status": "required"
+    },
+    "authorization": {
+      "status": "required"
+    },
+    "recovery": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "chain",
+      "invariants": [
+        "I1",
+        "I5",
+        "I6"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Wrong version or report in nominal flow",
+      "technique": "e2e",
+      "oracle": "Hand-declared fixture bytes, 12-5=7 and S3/S4 contracts",
+      "check_ids": [
+        "cli-contracts"
+      ]
+    },
+    {
+      "id": "binding",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "boundary",
+      "failure_mode": "Stale version, wrong quote/range/identity, missing oracle",
+      "technique": "contract",
+      "oracle": "Exact approved hash/line text and S3 full-read/S4 oracle requirements",
+      "check_ids": [
+        "cli-contracts"
+      ]
+    },
+    {
+      "id": "failures",
+      "invariants": [
+        "I3",
+        "I5"
+      ],
+      "category": "failure",
+      "failure_mode": "Partial/invalid review or material uncertainty becomes success",
+      "technique": "integration",
+      "oracle": "Missing evidence stays INCOMPLETE or BLOCKED_MATERIAL; no gate changes",
+      "check_ids": [
+        "cli-contracts"
+      ]
+    },
+    {
+      "id": "writers",
+      "invariants": [
+        "I4"
+      ],
+      "category": "concurrency",
+      "failure_mode": "Concurrent creation overwrites an existing packet",
+      "technique": "concurrency",
+      "oracle": "One exclusive directory owner; one success, one rejection; unchanged bytes",
+      "check_ids": [
+        "cli-contracts"
+      ]
+    },
+    {
+      "id": "isolation",
+      "invariants": [
+        "I4",
+        "I6"
+      ],
+      "category": "authorization",
+      "failure_mode": "Path traversal or symlink writes outside runs",
+      "technique": "integration",
+      "oracle": "CLI writes only its sibling runs tree; source bytes preserved",
+      "check_ids": [
+        "cli-contracts"
+      ]
+    },
+    {
+      "id": "interruption",
+      "invariants": [
+        "I4"
+      ],
+      "category": "recovery",
+      "failure_mode": "Incomplete output accepted or automatically overwritten",
+      "technique": "recovery",
+      "oracle": "Missing READY means blocked; original partial bytes preserved",
+      "check_ids": [
+        "cli-contracts"
+      ]
+    },
+    {
+      "id": "demo-live-contracts",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3",
+        "I5"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Synthetic end-to-end flow masks cash timing or claims live actor execution",
+      "technique": "e2e",
+      "oracle": "Declared fixture cash10 due12 at09:00, receipt18 at17:00; exact S4:C1 material blocker and fixture label",
+      "check_ids": [
+        "demo-pipeline"
+      ]
+    },
+    {
+      "id": "delivery-preservation",
+      "invariants": [
+        "I1",
+        "I4",
+        "I5",
+        "I6"
+      ],
+      "category": "boundary",
+      "failure_mode": "Wrong approved001, changed historical research, broken handoff or relabelled historical reviews",
+      "technique": "integration",
+      "oracle": "311 prechange SHA-256 hashes, 3 owner-accepted hashes, missing new reviews, explicit fixture outcome and existing-file links",
+      "check_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "cli-contracts",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "safe_output_patterns": [
+        "test_[a-z_]+ \\(.*\\) \\.\\.\\. (ok|FAIL|ERROR)",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "FAILED \\(.*\\)"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "-v",
+        "test_editorial"
+      ],
+      "record_id": "7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6",
+      "attempt_id": "751eed988e3749fe81c47cb6ff8c1a1d",
+      "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/751eed988e3749fe81c47cb6ff8c1a1d/receipt.json",
+      "artifact_sha256": "e0c21d4c05bae763e874956e14adf94f97bf9dd8fc6b3d977fe16ace9c729ce0",
+      "attempts": [
+        {
+          "attempt_id": "fdf1fb89853048f8b3fe40ab8a401c2e",
+          "intent": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/fdf1fb89853048f8b3fe40ab8a401c2e/intent.json",
+          "intent_sha256": "1cb4c9aa6f14d99696e1f960c8cf7f4d536e52fda2ef1a762c261c37f4561b11",
+          "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/fdf1fb89853048f8b3fe40ab8a401c2e/receipt.json",
+          "artifact_sha256": "c0735a1e83be422ee6a3927dcef92191a5c61bdb2f72117f7618ba66e228ec29",
+          "status": "fail",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "869b9609ca514e179adc5ddfbfab9be8",
+          "intent": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/869b9609ca514e179adc5ddfbfab9be8/intent.json",
+          "intent_sha256": "c76f167ecce85f4223e0559ed5c2fc796828a5e3cdeb86d3da5cf9f751f2b41e",
+          "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/869b9609ca514e179adc5ddfbfab9be8/receipt.json",
+          "artifact_sha256": "b0da8a65040a5b568436af647af645de37930d7e5c7cdd23d2316e0e5dbf19d7",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "b8b3ff9f64d3422580aa2965f65fa285",
+          "intent": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/b8b3ff9f64d3422580aa2965f65fa285/intent.json",
+          "intent_sha256": "a771e364d81b51f266fd6d7f3a87ad5729576b4e094519cbe53c809151c4507f",
+          "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/b8b3ff9f64d3422580aa2965f65fa285/receipt.json",
+          "artifact_sha256": "6690f912146d5aa0835fb7915e8b50c39042b71987677c67c74fc97b7978ee79",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "751eed988e3749fe81c47cb6ff8c1a1d",
+          "intent": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/751eed988e3749fe81c47cb6ff8c1a1d/intent.json",
+          "intent_sha256": "2a45f576ec09a7251c2cec5b052e6a488c65be7bfe7785733f5ad7e9f5eb9fce",
+          "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/751eed988e3749fe81c47cb6ff8c1a1d/receipt.json",
+          "artifact_sha256": "e0c21d4c05bae763e874956e14adf94f97bf9dd8fc6b3d977fe16ace9c729ce0",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "demo-pipeline",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "safe_output_patterns": [
+        "DEMO_PASS: BLOCKED_MATERIAL, fixture only; no reviewer execution."
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "demo.py",
+        "--narrative-lab",
+        "/Users/trankhanh/MyFolder/narrative-lab",
+        "--id",
+        "demo-02"
+      ],
+      "record_id": "7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6",
+      "attempt_id": "00b0e719c7514dbea2ed63d22b1455ad",
+      "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/00b0e719c7514dbea2ed63d22b1455ad/receipt.json",
+      "artifact_sha256": "93df83c2edd5f35e44b41a9d29ac215a53c65ed85b9c367c5b3ee5ed54eeb2dd",
+      "attempts": [
+        {
+          "attempt_id": "c2430198b6a140ff987292eed3b712e2",
+          "intent": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/c2430198b6a140ff987292eed3b712e2/intent.json",
+          "intent_sha256": "e0cf2df39239f26c11bae69161eb1cc9f7bfb86f80fe1a6290a435c333902673",
+          "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/c2430198b6a140ff987292eed3b712e2/receipt.json",
+          "artifact_sha256": "f503ba87a89640943fb593c298cac6489d064b649dd3ccb6c5efa3934e43f4b2",
+          "status": "fail",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "00b0e719c7514dbea2ed63d22b1455ad",
+          "intent": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/00b0e719c7514dbea2ed63d22b1455ad/intent.json",
+          "intent_sha256": "1115fa8c8a4e1c7b6db964439faac2caaa10adfd3e7ba8bec358d54c481e71ed",
+          "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/00b0e719c7514dbea2ed63d22b1455ad/receipt.json",
+          "artifact_sha256": "93df83c2edd5f35e44b41a9d29ac215a53c65ed85b9c367c5b3ee5ed54eeb2dd",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab/editorial-support",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "[A-Z_]+: .*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "verify_delivery.py"
+      ],
+      "record_id": "7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6",
+      "attempt_id": "f88f751bc7f7432aa897d973faf80098",
+      "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/f88f751bc7f7432aa897d973faf80098/receipt.json",
+      "artifact_sha256": "9eef9143321e39208b020126b0cec72e7bfcc4a92214508ae98732dbb3d71354",
+      "attempts": [
+        {
+          "attempt_id": "f88f751bc7f7432aa897d973faf80098",
+          "intent": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/f88f751bc7f7432aa897d973faf80098/intent.json",
+          "intent_sha256": "edcf3de0fc9614738cc52d91d8875e10873b3a55100768513982d3059319dc19",
+          "artifact": "check-evidence/7d3ec05c8ee0b6f1940d8c76815a38d89dffd332f67a17a873fc20b21f285ac6/f88f751bc7f7432aa897d973faf80098/receipt.json",
+          "artifact_sha256": "9eef9143321e39208b020126b0cec72e7bfcc4a92214508ae98732dbb3d71354",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "integration-verified",
+  "unverified": [
+    "Reviewer authenticity and actual full reading are not authenticated by this wrapper.",
+    "No independent software reviewer; implementation and verification are coordinator self-review.",
+    "No new live S3/S4 review, semantic quality or audience/market/CTR/retention/ROI validation.",
+    "No foundation state import or G3/G4/G5 mutation; no production admission.",
+    "No power-loss/full-disk/adversarial-filesystem testing; incomplete directory recovery is a controlled fixture."
+  ],
+  "historical_red": "red-verification-before-fix.json (pre-fix scope; intentionally not current verification)",
+  "claim_scope": "Local CLI, actual filesystem/subprocess contracts, synthetic end-to-end demo and exact-hash live input preparation only."
+}

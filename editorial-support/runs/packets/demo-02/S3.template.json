@@ -1,0 +1,23 @@
+{
+  "format": "yciel.review/1",
+  "role": "S3",
+  "packet_sha256": "1887856ab21f92003e74b7ed92df6be865262fe18fd928c78e61d9799ec6e86a",
+  "actor_id": "",
+  "execution_id": "",
+  "mode": "fixture",
+  "status": "BLOCKED",
+  "read_scope": [],
+  "strengths": [],
+  "findings": [],
+  "limitations": [
+    "Chưa thực hiện review."
+  ],
+  "disposition": "Chờ review theo workflow hiện có.",
+  "full_read": false,
+  "brief_assessment": "",
+  "promise": {
+    "status": "NOT_RUN",
+    "rationale": "Chưa kiểm packaging; không suy audience outcome.",
+    "evidence": []
+  }
+}
