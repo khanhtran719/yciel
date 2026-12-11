@@ -1,0 +1,30 @@
+{
+  "format": "yciel.owner-acceptance/1",
+  "recorded_date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "source": {
+    "kind": "explicit_owner_message",
+    "thread_id": "01a25db8-d24d-7481-b517-2247cd9da82b",
+    "message_title": "YCIEL R1 — OPERATIONAL ACCEPTANCE & RELEASE CLOSURE"
+  },
+  "owner_decision": "ACCEPTED_WITH_LIMITATIONS",
+  "operational_status": "READY_FOR_BOUNDED_LIVE_EDITORIAL_USE",
+  "live_use_authorization": "AUTHORIZED_OPTIONAL_BOUNDED_USE_IN_ONE_REAL_COMMISSION",
+  "live_use_execution": "NOT_RUN",
+  "human_usefulness": "NOT_RUN",
+  "r1_closure_status": "R1_CLOSED_ACCEPTED_WITH_LIMITATIONS",
+  "r2_status": "R2_READY_AWAITING_ACTUAL_COMMISSION_INPUT",
+  "anticipated_commission": "FLAGSHIP-018",
+  "start_commission_authorized_in_this_task": false,
+  "narrativelab_policy": "KEEP_CURRENT_SYSTEM",
+  "gates_and_roles": "S3/S4 and G3/G4/G5 remain unchanged; canonical ownership remains NarrativeLab.",
+  "prohibited_claims": [
+    "production certification",
+    "reviewer superiority",
+    "audience uplift",
+    "time saving",
+    "predictive validity"
+  ],
+  "owner_quote": "Tôi chấp thuận nghiệm thu YCIEL R1 với các giới hạn đã ghi trong operational-acceptance report.",
+  "notes": "Owner decision recorded from the actual message; not inferred from technical verification. No live-use results or script approvals are created."
+}

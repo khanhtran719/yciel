@@ -1,0 +1,13 @@
+M	editorial-support/HANDOFF.md
+M	editorial-support/README.md
+M	editorial-support/operations/operational-acceptance.md
+A	editorial-support/evidence/r1/closure/baseline.json
+A	editorial-support/evidence/r1/closure/check_closure.py
+A	editorial-support/evidence/r1/closure/closure-files.tsv
+A	editorial-support/evidence/r1/closure/consistency.json
+A	editorial-support/evidence/r1/closure/implementation-files.tsv
+A	editorial-support/evidence/r1/closure/owner-decision.json
+A	editorial-support/evidence/r1/closure/thread-reconciliation.json
+A	editorial-support/operations/r2-handoff.md
+A	editorial-support/operations/release-closure.md
+A	editorial-support/evidence/r1/closure/consistency-02.json

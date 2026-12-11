@@ -1,0 +1,91 @@
+{
+  "format": "yciel.release-consistency/1",
+  "status": "pass",
+  "claim_scope": "Static reconciliation and evidence reuse only; no new runtime/reviewer test.",
+  "implementation_commit": "f70ad029d6a33bf8b59ef2b0715f4ee175419742",
+  "head_at_check": "f70ad029d6a33bf8b59ef2b0715f4ee175419742",
+  "historical_record_sha256": "4d16a4481efdb555707950b17b7c6f00ff90e15e610219e15d7ab0f7902eda6c",
+  "historical_validator_script_sha256": "4bd57870a4fa06d0aeb3fcce9b18d1fc9673e4ac20686973643d55087812b056",
+  "historical_record_validated_against": "Committed f70ad029 scope for scope files; actual preserved bytes for receipts.",
+  "historical_scope_file_count": 21,
+  "unchanged_scope_files": 19,
+  "prose_only_scope_delta": {
+    "editorial-support/HANDOFF.md": {
+      "verified_sha256": "597ca59e8e706e4aa20a9bbe28b614c43102dc84cb82b395c58c85734a60cd4c",
+      "current_sha256": "ca797d29786ae221ec0a6338cc1d5be1a3a0a12a847bd4e1e15b5042fd13508e"
+    },
+    "editorial-support/README.md": {
+      "verified_sha256": "5b3aef6848bbc39971745c67f3ea36c33f73ef42ebc1953e81f1bba5e83a4ef9",
+      "current_sha256": "6e4600d58d7ef709f719548112f12f007d23ce63a46f14cec032bc3f1001993a"
+    }
+  },
+  "reused_receipts": [
+    {
+      "check": "unit-integration",
+      "status": "pass",
+      "exit_code": 0,
+      "path": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/0820cb5efdd544fe8a51932008738fb1/receipt.json",
+      "sha256": "735ff8019e263936e5b9e689c569addf8110723d6f93871158096f2a355df7d0",
+      "executed_in_closure": false
+    },
+    {
+      "check": "lifecycle-demo",
+      "status": "pass",
+      "exit_code": 0,
+      "path": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/26b068a2ff8b4c90a46e749471e5c5d4/receipt.json",
+      "sha256": "b8376cf9abe90b9fe118aef62e7c396ff6b5d645d53020fb437c61a1c61e672b",
+      "executed_in_closure": false
+    },
+    {
+      "check": "preservation-delivery",
+      "status": "pass",
+      "exit_code": 0,
+      "path": "check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/1e2dffe9a64d481b9105803417f920c2/receipt.json",
+      "sha256": "d8df8e2e17be8bb861428c4d1639c2bf1a3e58444cf136284d951b2098d05acc",
+      "executed_in_closure": false
+    }
+  ],
+  "tests_rerun": false,
+  "reason_not_rerun": "Product code, tests, contracts and all fixture evidence unchanged; only acceptance/navigation prose added or updated.",
+  "preclosure_tracked_files_unchanged": 710,
+  "changed_preclosure_files": [
+    "editorial-support/HANDOFF.md",
+    "editorial-support/README.md",
+    "editorial-support/operations/operational-acceptance.md"
+  ],
+  "protected_baseline_artifacts": 416,
+  "three_approved_script_hashes": {
+    "B001-v2-YCIEL-for-approval.md": "8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc",
+    "B002-v2-for-approval.md": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71",
+    "C003-v2-for-approval.md": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742"
+  },
+  "narrativelab_head": "0e607292b92ddea8e4e22ef749bf7d7f6b7ab33f",
+  "narrativelab_worktree": "clean",
+  "observed_source_files": 10,
+  "links_checked": 79,
+  "current_document_hashes": {
+    "editorial-support/README.md": "6e4600d58d7ef709f719548112f12f007d23ce63a46f14cec032bc3f1001993a",
+    "editorial-support/operations/operational-acceptance.md": "849956836bcf0951252033cf946195f013a040f0432328ab7131df553a56abf2",
+    "editorial-support/HANDOFF.md": "ca797d29786ae221ec0a6338cc1d5be1a3a0a12a847bd4e1e15b5042fd13508e",
+    "editorial-support/operations/release-closure.md": "f86bc3cb8c65f690d2b00ed102d103d6600c61ea7555feca0f55cc121254fe5f",
+    "editorial-support/operations/r2-handoff.md": "5245e5b69ae142e87e2a5682af48d1239c93851916a180da7edc9a8aac308184",
+    "editorial-support/operations/input-contract.md": "115824764f4020a00f17f5a65a56137f3eac1d8380e9bd40041510ac3ba8ec1b",
+    "editorial-support/operations/output-contract.md": "aa0f4034ea99bdfbf33c8ac7bb5fa5eafb8641f95657d1db612ae333239a404e",
+    "editorial-support/operations/operating-procedure.md": "56793d7a63688dd34f97c7ba936c561c2adc0dcb384245c4058b883d7e1d5be3",
+    "editorial-support/operations/first-use-checklist.md": "68ba8a01b0de6af1d4c2bc456eab3186b621801ab036dae208c7e44ff624cc35",
+    "editorial-support/operations/live-use-observation-template.md": "14181e360fd6094c071834a13e47d6ae99c39bcd0d01d4fc81f81d6a50519e00"
+  },
+  "owner_decision_sha256": "c8d8bea788ed693883f0e0176b5829c773e54696cb1611397886ae7b4b680d74",
+  "live_use_execution": "NOT_RUN",
+  "human_usefulness": "NOT_RUN",
+  "r1_status": "R1_CLOSED_ACCEPTED_WITH_LIMITATIONS",
+  "r2_status": "R2_READY_AWAITING_ACTUAL_COMMISSION_INPUT",
+  "checker_sha256": "c4a3a424603b6aeea0f64214ed6b0384a4a0eff12e64c3b035e57694f3cd5c81",
+  "command": [
+    "python3",
+    "editorial-support/evidence/r1/closure/check_closure.py",
+    "--output",
+    "editorial-support/evidence/r1/closure/consistency.json"
+  ],
+  "cwd": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab"
+}

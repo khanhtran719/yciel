@@ -1,0 +1,19 @@
+{
+  "observed_date": "2026-12-11",
+  "scope": "Two relevant project threads; read-only app metadata",
+  "threads": [
+    {
+      "id": "01a25db8-d24d-7481-b517-2247cd9da82b",
+      "status": "active",
+      "cwd": "/Users/trankhanh/MyFolder/labs/ytb-content-intelligence-lab"
+    },
+    {
+      "id": "01a259d8-819e-7923-91c7-5d170ef3f36f",
+      "status": "idle",
+      "cwd": "/Users/trankhanh/MyFolder/narrative-lab"
+    }
+  ],
+  "new_invocations": 0,
+  "new_agents": 0,
+  "dispatches": 0
+}

@@ -1,10 +1,10 @@
 # YCIEL R1 — báo cáo nghiệm thu vận hành
 
-**READY_FOR_BOUNDED_LIVE_EDITORIAL_USE. Owner acceptance: PENDING.** Ngày báo cáo: 11/12/2026 (Asia/Ho_Chi_Minh).
+**READY_FOR_BOUNDED_LIVE_EDITORIAL_USE. Owner acceptance: ACCEPTED_WITH_LIMITATIONS.** Ngày báo cáo: 11/12/2026 (Asia/Ho_Chi_Minh).
 
 ## Baseline và trạng thái repository
 
-Initial HEAD: 715bb9ef8135f28d4087f90a6e0ae5fabd4c858e. HEAD tại lần bàn giao này không đổi; R1 ở worktree để duyệt, chưa commit/push. Baseline clean; thay đổi hiện tại chỉ trong editorial-support, gồm mã wrapper, tài liệu, test/demo và evidence R1 mới. Không xóa file, không đổi research/runs/examples/evidence cũ.
+Initial HEAD: 715bb9ef8135f28d4087f90a6e0ae5fabd4c858e. Tại bàn giao kỹ thuật trước owner acceptance, R1 còn ở worktree. Đối soát đóng release ghi nhận implementation đã nằm trong commit f70ad029d6a33bf8b59ef2b0715f4ee175419742 và worktree sạch. Commit này có trước lượt đóng release; không viết lại lịch sử. Thay đổi R1 chỉ trong editorial-support, gồm mã wrapper, tài liệu, test/demo và evidence mới; danh sách đầy đủ ở [inventory](../evidence/r1/closure/implementation-files.tsv). Trạng thái đóng release và commit locator ở [release closure](release-closure.md). Không xóa file, không đổi research/runs/examples/evidence cũ.
 
 NarrativeLab HEAD quan sát: 0e607292b92ddea8e4e22ef749bf7d7f6b7ab33f, worktree clean tại baseline, resume và kiểm bàn giao cuối. Thread YCIEL hiện tại active; thread NarrativeLab 01a259d8-819e-7923-91c7-5d170ef3f36f idle khi đối soát đầu và cuối. Chỉ đọc metadata hai thread liên quan; không tạo invocation/agent/thread khác, không dispatch hoặc ghi workspace NarrativeLab. [Baseline](../evidence/r1/baseline.json) và [resume reconciliation](../evidence/r1/resume-reconciliation.json) giữ phạm vi quan sát.
 
@@ -36,7 +36,7 @@ Không xây score tổng, agent council, vision service, database/dashboard/API,
 
 ## Kiểm chứng
 
-Kết quả theo [record R1](../evidence/r1/verification.json), [ghi chú/lỗi đã sửa](../evidence/r1/verification-notes.md) và receipts. Các check bắt buộc đều PASS, exit 0: unit-integration (33/33 tests, 8.886 giây), lifecycle-demo (lifecycle-03), preservation-delivery. Mechanical validator PASS với errors=[] cho scope hiện tại. Py_compile và git diff --check cũng pass. Không còn failure bắt buộc chưa sửa.
+Kết quả theo [record R1](../evidence/r1/verification.json), [ghi chú/lỗi đã sửa](../evidence/r1/verification-notes.md) và receipts. Các check bắt buộc đều PASS, exit 0: unit-integration (33/33 tests, 8.886 giây), lifecycle-demo (lifecycle-03), preservation-delivery. Mechanical validator PASS với errors=[] cho scope kỹ thuật được chốt trước acceptance. Đối soát đầu lượt closure xác nhận record vẫn PASS tại f70ad029; kết quả runtime được tái dùng, không chạy lại tests. Thay đổi tài liệu ghi nhận acceptance sau đó được kiểm riêng tại [closure consistency](../evidence/r1/closure/consistency-02.json), không sửa receipts lịch sử hoặc gọi chúng là execution mới. Py_compile và git diff --check cũng pass. Không còn failure bắt buộc chưa sửa.
 
 [Receipt tests](../evidence/r1/check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/0820cb5efdd544fe8a51932008738fb1/receipt.json) và [receipt demo](../evidence/r1/check-evidence/747370eb98a78a11bcd595f73989dc1bbb5bc4faea6524cde919383371389f0d/26b068a2ff8b4c90a46e749471e5c5d4/receipt.json) ghi command/cwd/scope hashes. Receipt kiểm bàn giao mới nhất nằm trong record; [mechanical validation](../evidence/r1/mechanical-validation.json) ghi giới hạn của validator.
 
@@ -48,7 +48,7 @@ Self-review, không independent software reviewer. Chưa kiểm live reviewer se
 
 ## R1.9 — đánh giá từng yêu cầu
 
-PASS ở đây là khả năng hỗ trợ/transport đã được chuẩn bị và kiểm trong scope cơ học, không phải đã chạy reviewer thật hoặc owner đã chấp thuận.
+PASS ở đây là khả năng hỗ trợ/transport đã được chuẩn bị và kiểm trong scope cơ học, không phải đã chạy reviewer thật. Quyết định owner được ghi nhận riêng bên dưới, không suy từ PASS kỹ thuật.
 
 |Yêu cầu|Kết quả|Căn cứ/giới hạn|
 |---|---|---|
@@ -79,7 +79,7 @@ KEEP_CURRENT_SYSTEM và RESEARCH_DOSSIER_COMPLETE_WITH_LIMITATIONS giữ nguyên
 
 ## Việc còn lại theo loại
 
-- **Blocking trước first use:** owner chấp thuận dùng giới hạn; với commission thật cần input/permission đúng, current contracts, reviewer execution thực và điều phối tuần tự theo checklist. Không tự tạo dữ kiện còn thiếu.
+- **Blocking trước first use:** owner đã chấp thuận dùng giới hạn; vẫn chờ chỉ thị bắt đầu và commission input thực. Commission thật cần input/permission đúng, current contracts, reviewer execution thực và điều phối tuần tự theo checklist. Không tự tạo dữ kiện còn thiếu.
 - **Optional improvement:** chỉ cân nhắc UX wording/normalization ergonomics hoặc nhiều vòng liên kết khi friction thật yêu cầu.
 - **Cần bằng chứng sử dụng thật:** chất lượng supported/unsupported findings, overhead wrapper so với reviewer, manual normalization, actual calls/token/time và owner feedback. Chưa thu.
 - **Future research:** hiệu quả nhân quả hoặc statistical superiority cần thiết kế kiểm chứng riêng; một commission không đủ.
@@ -87,4 +87,17 @@ KEEP_CURRENT_SYSTEM và RESEARCH_DOSSIER_COMPLETE_WITH_LIMITATIONS giữ nguyên
 
 ## Quyết định owner
 
-Đề nghị owner chấp thuận sử dụng YCIEL R1 như lớp hỗ trợ biên tập tùy chọn trong một commission thực, giữ S3/S4 và G3/G4/G5 hiện có. Đây là yêu cầu nghiệm thu cuối của commission R1, không phải quyền do skill/tool tự đặt. Chưa tự thực hiện live use, FLAGSHIP-018 hoặc phase tiếp theo.
+Owner đã nghiệm thu thực tế trong thông điệp “YCIEL R1 — OPERATIONAL ACCEPTANCE & RELEASE CLOSURE”, tại thread YCIEL hiện có; xem [decision record](../evidence/r1/closure/owner-decision.json).
+
+|Phân lớp|Trạng thái|
+|---|---|
+|Technical self-verification|33/33 và demo/preservation receipts được giữ, tái dùng đúng scope; không independent software review|
+|Operational acceptance|ACCEPTED_WITH_LIMITATIONS|
+|Operational status|READY_FOR_BOUNDED_LIVE_EDITORIAL_USE|
+|Live-use authorization|Được phép dùng tùy chọn trong một commission thật|
+|Live-use execution|NOT_RUN|
+|Human usefulness|NOT_RUN; chưa kiểm chứng|
+|R1 closure|R1_CLOSED_ACCEPTED_WITH_LIMITATIONS|
+|R2 handoff|R2_READY_AWAITING_ACTUAL_COMMISSION_INPUT|
+
+KEEP_CURRENT_SYSTEM. Không thay S3/S4 hoặc G3/G4/G5; không có production certification, reviewer superiority, audience uplift, time saving hoặc predictive validity. Chỉ chuẩn bị [hướng dẫn R2](r2-handoff.md); không khởi chạy FLAGSHIP-018, dispatch, tạo thread/agent, triển khai R3 hoặc mở rộng platform/Skills.
