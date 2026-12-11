@@ -1,6 +1,6 @@
 # Quan sát sau lần dùng thật — chưa thực hiện
 
-Mẫu dùng cho commission tiếp theo được owner cho phép (có thể FLAGSHIP-018); không khởi chạy commission, thử audio, tuyển người nghe hoặc tạo lỗi có chủ ý. Giữ `NOT_RECORDED`, `NOT_RUN`, `NOT_APPLICABLE` khi thiếu dữ kiện, không điền 0 thay unknown.
+Mẫu dùng cho commission thực tế tiếp theo được giao và có lựa chọn dùng YCIEL; ID chưa được chọn. FLAGSHIP-018 đã đóng tại D2 bằng S3/S4 trực tiếp của NarrativeLab, chưa dùng YCIEL; không điền hồi tố kết quả 018 vào mẫu này. Xem [handoff hiện hành](r2-handoff.md). Mẫu không khởi chạy commission, thử audio, tuyển người nghe hoặc tạo lỗi có chủ ý. Giữ `NOT_RECORDED`, `NOT_RUN`, `NOT_APPLICABLE` khi thiếu dữ kiện, không điền 0 thay unknown.
 
 |Trường|Giá trị/locator thực tế|
 |---|---|
