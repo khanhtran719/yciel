@@ -1,0 +1,12 @@
+{
+  "packet_sha256": "4dbc43c0c966b6cb73daa34855d57fd712ba7f99fb91222871da3f324e01026d",
+  "actor_id": "n019-d1-independent-editorial-1",
+  "execution_id": "n019-s3-run-2",
+  "role": "S3",
+  "mode": "independent_review",
+  "format": "yciel.execution/1",
+  "review_sha256": "3d7e8d29b90469806e215933dc17238ed6e62c46de665adb127b9653bfd23cd0",
+  "raw_sha256": "3b46e432be014fb5057bc9b1361853020a98f5f4cec856b59d633901ff25139e",
+  "method": "One fresh read-only CLI S3 on P1, task n019-d1-editorial-1 attempt 2. Coordinator expanded ranges and locators with P1 hashes, added role/format/mode and template modalities. No new assessment or quote edits.",
+  "evidence_reference": "FLAGSHIP-019 evidence/s3-attempt-2.json SHA-256 1e59d2441820827a89f2d421bb74ed0ddd9bbafb2151fcfdbc8a0deab737647a CLI 01a26929-0a84-7611-9204-02cf02feb3d8"
+}

@@ -1,0 +1,10 @@
+{
+  "manifest_sha256": "4dbc43c0c966b6cb73daa34855d57fd712ba7f99fb91222871da3f324e01026d",
+  "auxiliary": {
+    "S3.template.json": "eb14a8827d7e52a34ea4529eeeeb74f610095902b7fc603f138f02eaf418eeae",
+    "REVIEW-S3.md": "199ad162d5a02262b156cfaa958380b1e6e4bed64bb704f753acfaafedea2d11",
+    "S4.template.json": "b0721aa2d8c8c50fa9fb3fe63d6c8c74d5dd18c1d715a5ac7c9d3d5a94cd1af7",
+    "REVIEW-S4.md": "1c134b340a66738524d9eab210304d59a5545ea5c5cc43fb62bec65062b42369",
+    "SUPPLEMENT.md": "0c76ba4521ddaf13613881df4ee0a62ee499014fce44d2ecee7f5daa25518b55"
+  }
+}

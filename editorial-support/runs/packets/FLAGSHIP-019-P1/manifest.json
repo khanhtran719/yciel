@@ -1,0 +1,98 @@
+{
+  "script_id": "draft",
+  "version": "D1",
+  "author_id": "author",
+  "mode": "live",
+  "permission": {
+    "scope": "local_editorial_review",
+    "basis": "owner_authorized",
+    "note": "Ngày 12/12/2026 chủ dự án giao Stage C, cho phép phối hợp YCIEL cho D1 v1 tại commit 1a44dfa, dừng trước D2. Các điểm dừng Stage A và B trong brief là lịch sử. Chỉ dùng nội bộ cục bộ."
+  },
+  "inputs": {
+    "script": {
+      "path": "inputs/script.md",
+      "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc",
+      "lines": 441,
+      "source_path": "/Users/trankhanh/MyFolder/narrative-lab/projects/FLAGSHIP-019/draft-d1.md",
+      "label": "CONTEXT",
+      "provenance": "Supplied intake; Ngày 12/12/2026 chủ dự án giao Stage C, cho phép phối hợp YCIEL cho D1 v1 tại commit 1a44dfa, dừng trước D2. Các điểm dừng Stage A và B trong brief là lịch sử. Chỉ dùng nội bộ cục bộ."
+    },
+    "brief": {
+      "path": "inputs/brief.md",
+      "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494",
+      "lines": 64,
+      "source_path": "/Users/trankhanh/MyFolder/narrative-lab/projects/FLAGSHIP-019/brief-v2.json",
+      "label": "CONTEXT",
+      "provenance": "Supplied intake; Ngày 12/12/2026 chủ dự án giao Stage C, cho phép phối hợp YCIEL cho D1 v1 tại commit 1a44dfa, dừng trước D2. Các điểm dừng Stage A và B trong brief là lịch sử. Chỉ dùng nội bộ cục bộ."
+    },
+    "content_promise": {
+      "path": "inputs/content_promise.md",
+      "sha256": "d75e6ad242d3c941aa2365ab00fecf549b09ddabc0def597a4f67f174a7099b5",
+      "lines": 5,
+      "label": "HYPOTHESIS",
+      "source_path": "/Users/trankhanh/MyFolder/narrative-lab/projects/FLAGSHIP-019/d1-yciel-intake.json",
+      "provenance": "Declared promise, not audience evidence."
+    },
+    "title": {
+      "path": "inputs/title.md",
+      "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae",
+      "lines": 1,
+      "source_path": "/Users/trankhanh/MyFolder/narrative-lab/projects/FLAGSHIP-019/d1-title.txt",
+      "label": "CONTEXT",
+      "provenance": "Supplied title; not market evidence."
+    },
+    "research": {
+      "path": "inputs/research.md",
+      "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860",
+      "lines": 42,
+      "source_path": "/Users/trankhanh/MyFolder/narrative-lab/projects/FLAGSHIP-019/research.md",
+      "label": "INTERPRETATION",
+      "provenance": "S1 FLAGSHIP-019 v1, sổ nguồn S01–S08 và tổng hợp F01–F07 có giới hạn riêng."
+    },
+    "ledger": {
+      "path": "inputs/ledger.md",
+      "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+      "lines": 54,
+      "source_path": "/Users/trankhanh/MyFolder/narrative-lab/projects/FLAGSHIP-019/economic-model.md",
+      "label": "SIMULATION",
+      "provenance": "FLAGSHIP-019 M1–M5 v1, giả định và phép tính theo kỳ bốn tuần."
+    }
+  },
+  "contract_source": "/Users/trankhanh/MyFolder/narrative-lab",
+  "workflow_effect": "NONE",
+  "project_id": "FLAGSHIP-019",
+  "stage": "draft_review",
+  "review_scope": "Một S3 độc lập đọc toàn D1 v1 tiếng Việt và brief v2. Xét hành trình, động cơ và hệ quả, kể chuyện kinh tế, lời hứa, nhịp, độ rõ khi nghe qua văn bản, tiêu đề và mức khớp. Ghi điểm mạnh và vấn đề có chứng cứ, giới hạn và đề xuất kiểm lại. Không chấm điểm, S4, sửa truyện hay cấp gate.",
+  "source_limitations": [
+    "Hư cấu tại Hà Nội tháng 3–6/2026. Không xác nhận thực địa hoặc đại diện thị trường. Tư liệu xưởng ô tô nước ngoài chỉ gợi cơ chế.",
+    "Số liệu và giao dịch mô phỏng. Không suy lãi thực, kết luận pháp lý hay hướng dẫn kỹ thuật.",
+    "Thời lượng chỉ ước tính. Chưa có dữ liệu khán giả, audio hoặc thumbnail."
+  ],
+  "thumbnail": {
+    "kind": "none",
+    "path": null,
+    "inspection_available": false
+  },
+  "review_contract": 2,
+  "format": "yciel.packet/1",
+  "id": "FLAGSHIP-019-P1",
+  "created_at": "2026-12-12T07:08:12.603765+00:00",
+  "files": {
+    "intake.json": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f",
+    "inputs/script.md": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc",
+    "inputs/brief.md": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494",
+    "inputs/content_promise.md": "d75e6ad242d3c941aa2365ab00fecf549b09ddabc0def597a4f67f174a7099b5",
+    "inputs/title.md": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae",
+    "inputs/research.md": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860",
+    "inputs/ledger.md": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+    "contracts/skills/narrative-editorial-review/SKILL.md": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+    "contracts/skills/narrative-integrity-audit/SKILL.md": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+    "contracts/standards/editorial-standard-v1.0.md": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+    "contracts/standards/narrative-writing-standard-v1.0.md": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042",
+    "contracts/standards/research-standard-v1.0.md": "01be48fe331a7533339d6bc35bf84163dd9148c73c69dc79971b6bcfb379d977",
+    "contracts/studio/contracts.md": "d3cd76ee5b3c7286a884bfcd53586367a05bcbd87b0249339a3d654308b4d54d",
+    "contracts/studio/skill-contracts.md": "82abc45f5979831f556ca6b9afbcc9253e302eb2a5436b4f697eb720a6e44eb2",
+    "contracts/studio/integrity-contract.md": "44d394ad294d9935b1840df65f2e2cc5fd5e5b342b1713508b8fe2602988985a",
+    "contracts/workflows/standard-writing-workflow-v1.0.md": "4ab92b13ea657e50b31bf7067a63d9230541d4c38856efc0c34ce043015a05e4"
+  }
+}

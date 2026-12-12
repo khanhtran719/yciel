@@ -1,0 +1,56 @@
+{
+  "format": "yciel.revision/1",
+  "parent_packet_sha256": "4dbc43c0c966b6cb73daa34855d57fd712ba7f99fb91222871da3f324e01026d",
+  "final_packet_sha256": "606e329aefae6eaf037c075c38ebf9946d2f92b846cd667a79656cf734788b3a",
+  "changed_inputs": [
+    "brief",
+    "script"
+  ],
+  "changed_scope": "Thay D1 L177–203 bằng D2 L177–207. Duy tính chênh lệch sau khi Tín nhắc sáng thứ Sáu, rồi chỉ từng tên đã hẹn trước khi dò khách từng phải từ chối. Ngoài đoạn này văn bản giữ nguyên. Chỉ script đổi nội dung. Brief v2 và script cùng đổi ghi chú ủy quyền sang Stage D.",
+  "dispositions": [
+    {
+      "origin_review": "FLAGSHIP-019-S3",
+      "item_type": "finding",
+      "id": "S3-01",
+      "action": "recheck_supplied",
+      "reason": "Tín hỏi về bốn buổi bị gạch trước khi quy tiền ra 24 lượt. Duy trả lời câu hỏi về sáu lượt mỗi tuần bằng cách giở sổ. Tám chỗ trống là khả năng nhận tại tiệm cũ. Tên đã có trong lịch tuần này không thể bù lần nữa. Tín tiếp tục hỏi về ca khó ở điểm mới.",
+      "required_recheck": "Đọc hai nhịp riêng và liền mạch D2 L167–217. So M1–M3 về bốn tuần, tiền, giờ và khách chuyển chỗ. Kiểm khả năng Tín giữ một buổi và điều kiện đổi lịch ở L271–277. NarrativeLab quyết định việc đóng góp ý.",
+      "evidence": [
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 177,
+          "end": 191,
+          "quote": "hai tiệm còn kém một tiệm ba triệu sáu"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 191,
+          "end": 199,
+          "quote": "Mỗi tuần sáu xe. Anh có nhận được không?"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 211,
+          "end": 217,
+          "quote": "Thế còn bên em, anh định cho em nhận xe như xe chị Hạnh vào hôm nào?"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 271,
+          "end": 277,
+          "quote": "Nếu khách hẹn riêng chịu để Tín xem xe"
+        }
+      ],
+      "recheck_claim_ids": [
+        "D2-05",
+        "D2-06",
+        "D2-07",
+        "D2-08"
+      ]
+    }
+  ]
+}

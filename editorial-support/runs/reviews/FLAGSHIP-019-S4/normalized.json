@@ -1,0 +1,759 @@
+{
+  "format": "yciel.review/2",
+  "role": "S4",
+  "packet_sha256": "606e329aefae6eaf037c075c38ebf9946d2f92b846cd667a79656cf734788b3a",
+  "actor_id": "author",
+  "execution_id": "01a2699c-c510-7261-a460-c9a063490c56",
+  "mode": "self_review",
+  "status": "COMPLETE",
+  "read_scope": [
+    {
+      "artifact_id": "script",
+      "start": 1,
+      "end": 445
+    },
+    {
+      "artifact_id": "brief",
+      "start": 1,
+      "end": 64
+    },
+    {
+      "artifact_id": "content_promise",
+      "start": 1,
+      "end": 5
+    },
+    {
+      "artifact_id": "title",
+      "start": 1,
+      "end": 1
+    },
+    {
+      "artifact_id": "research",
+      "start": 1,
+      "end": 42
+    },
+    {
+      "artifact_id": "ledger",
+      "start": 1,
+      "end": 54
+    }
+  ],
+  "strengths": [
+    {
+      "summary": "Tín nhìn vào cuốn sổ khi Duy chìa máy tính. Câu hỏi về sáng thứ Sáu vừa khôi phục phần công bị bỏ sót vừa chuẩn bị cho lần cậu xin chính buổi đó.",
+      "evidence": [
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 183,
+          "end": 187,
+          "quote": "Anh tính cả sáng thứ Sáu chưa?"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 263,
+          "end": 263,
+          "quote": "Anh cho em sáng thứ Sáu."
+        }
+      ]
+    },
+    {
+      "summary": "Duy lần từng cái tên đã hẹn rồi tìm số bị từ chối. Hai động tác phân biệt khách dời lịch và nhu cầu tăng thêm.",
+      "evidence": [
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 201,
+          "end": 207,
+          "quote": "Có cả tuần chẳng có số nào."
+        }
+      ]
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "S4 do chính tác giả thực hiện. S3 độc lập chỉ đọc D1.",
+    "Chỉ kiểm tính nhất quán và số học giả định, không suy lợi nhuận thực hoặc tác động khán giả."
+  ],
+  "disposition": "PASS trong phạm vi tự kiểm D2. Chuyển NarrativeLab đối soát S3-01 và quyết định G4. G5 thuộc chủ dự án.",
+  "audit_scope": "Tác giả tự hậu kiểm D2 v1 trên P2, đọc trọn sáu đầu vào. Xét tính nhất quán nội bộ, trình tự, giới hạn nguồn, cam kết, mô phỏng M1–M5 và các quan hệ kinh tế ở đoạn sửa S3-01. Số tiền dưới đây tính bằng triệu đồng trong bốn tuần, trước công chủ và vốn, trừ khi ghi khác.",
+  "uninspected": [
+    "Không mở lại nguồn bên ngoài hoặc khảo sát thực địa. Không kiểm định pháp lý hay kỹ thuật.",
+    "Không có thumbnail, audio, thử người nghe hoặc kiểm toàn bộ kho tác phẩm."
+  ],
+  "claims": [
+    {
+      "id": "D2-01",
+      "material": true,
+      "status": "PASS",
+      "label": "INTERPRETATION",
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+        "start": 1,
+        "end": 3,
+        "quote": "giao dịch và số tiền đều do tác giả giả định"
+      },
+      "oracle": [
+        {
+          "artifact_id": "brief",
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494",
+          "start": 53,
+          "end": 60,
+          "quote": "No age, name, place, year, price, workshop profitability, customer demand or outcome selected as fact."
+        },
+        {
+          "artifact_id": "research",
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860",
+          "start": 3,
+          "end": 3,
+          "quote": "Không ước lượng thị phần"
+        },
+        {
+          "artifact_id": "research",
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860",
+          "start": 40,
+          "end": 40,
+          "quote": "Không có quan sát thực địa"
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 3,
+          "end": 3,
+          "quote": "Mọi lượng khách, giờ, năng lực, kỳ lương và số tiền do tác giả đặt."
+        }
+      ],
+      "reasoning": "Hà Nội tháng 3–6/2026 cùng người, tiệm và giá thuộc truyện. S01–S08 chỉ gợi cơ chế. D2 không khẳng định quy trình kỹ thuật, mức giá chung, nghĩa vụ pháp lý hoặc hiệu quả đầu tư.",
+      "dependencies": [
+        "brief",
+        "ledger",
+        "research",
+        "script"
+      ],
+      "required_action": "Giữ nhãn hư cấu. Nếu đổi thành tuyên bố thực tế, kiểm lại nguồn theo địa bàn và thời điểm.",
+      "limitations": "Đọc sổ nguồn và phạm vi F01–F07 trong P2. Không xác nhận thực địa hoặc mở lại nguồn ngoài."
+    },
+    {
+      "id": "D2-02",
+      "material": true,
+      "status": "PASS",
+      "label": "SIMULATION",
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+        "start": 129,
+        "end": 149,
+        "quote": "Hôm ấy chị đi xe cô em gái."
+      },
+      "oracle": [
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 61,
+          "end": 75,
+          "quote": "Bạn vừa ghi riêng hai ngày"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 79,
+          "end": 103,
+          "quote": "chị ấy hỏi em nhà mình mở cửa từ mấy giờ"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 129,
+          "end": 141,
+          "quote": "Chỉ nghe được một đầu."
+        },
+        {
+          "artifact_id": "research",
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860",
+          "start": 24,
+          "end": 24,
+          "quote": "Người nhận xe biết điều khách kể"
+        }
+      ],
+      "reasoning": "Tin nhắn tách ngày thay gương (mùng sáu) và ngày dắt xe (mười một). Việc chị về trước sáu giờ cho phép chồng dùng xe lúc bảy giờ. Tín biết chị có đi lấy hoa vì chị đã hỏi giờ mở cửa. Duy chỉ biết chiếc xe chở xô sau cuộc gọi và lời Tín kể.",
+      "dependencies": [
+        "research",
+        "script"
+      ],
+      "required_action": "Nếu rút cuộc gọi, giữ thứ tự phát hiện và đoạn Duy nhớ lại ở L419.",
+      "limitations": "Chưa xác định nguyên nhân xe khó nổ. Câu kể ban đầu được đính chính trong truyện."
+    },
+    {
+      "id": "D2-03",
+      "material": true,
+      "status": "PASS",
+      "label": "SIMULATION",
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+        "start": 111,
+        "end": 123,
+        "quote": "Chị trả tiền công, chưa mua thêm thứ gì."
+      },
+      "oracle": [
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 113,
+          "end": 115,
+          "quote": "Tiền công cả buổi là sáu trăm nghìn"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 121,
+          "end": 123,
+          "quote": "khỏi đợi hai vợ chồng nhớ giống nhau"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 263,
+          "end": 265,
+          "quote": "tưởng gọi lại phải mất thêm sáu trăm"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 347,
+          "end": 347,
+          "quote": "thay dầu chị vẫn làm ở đầu phố cho tiện"
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 7,
+          "end": 9,
+          "quote": "Không tính thêm phụ tùng hay phần sửa tiếp."
+        },
+        {
+          "artifact_id": "research",
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860",
+          "start": 28,
+          "end": 28,
+          "quote": "Khi chưa chốt thêm việc, tiệm chưa có khoản thu đó."
+        }
+      ],
+      "reasoning": "Chị Hạnh đồng ý phí kiểm tra trước khi làm. Mô hình chỉ ghi một buổi H giá 0,60. Tín sợ chị tưởng phải trả thêm nếu gọi lại. Lần gọi sau không phát sinh khoản thu nào trong truyện. L347 vẫn cho phép chị thay dầu chỗ khác.",
+      "dependencies": [
+        "ledger",
+        "research",
+        "script"
+      ],
+      "required_action": "Giữ tách biệt công kiểm tra, thông tin gọi lại và quyết định mua đồ.",
+      "limitations": "Chỉ là thỏa thuận của ca này. Không xác nhận dịch vụ bảo hành hay giá thị trường."
+    },
+    {
+      "id": "D2-04",
+      "material": true,
+      "status": "PASS",
+      "label": "SIMULATION",
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+        "start": 155,
+        "end": 157,
+        "quote": "chưa lấy tiền cọc"
+      },
+      "oracle": [
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 321,
+          "end": 337,
+          "quote": "bảo cô cứ cho người khác thuê"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 339,
+          "end": 345,
+          "quote": "Bác đi mất công rồi."
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 48,
+          "end": 50,
+          "quote": "Chưa trả cọc, mua thiết bị, vay hay nhận tiền của khách cho điểm mới."
+        }
+      ],
+      "reasoning": "Duy đã hỏi giá và báo sớm cho khách, rồi từ chối thuê. Khách tìm hụt cửa hàng là hệ quả của lời báo sớm. Tiền để dành và lương đề nghị chưa biến thành chi phí thực của một cơ sở đang mở.",
+      "dependencies": [
+        "ledger",
+        "script"
+      ],
+      "required_action": "Nếu điểm mới thực sự mở, lập lại lịch vốn, tiền và nghĩa vụ trước khi kết luận.",
+      "limitations": "Không có dữ liệu dòng tiền theo ngày, nợ, tồn kho, giá trị tài sản hay hoàn vốn. Truyện không cần một khoản vay hoặc giả định chi trả để đi tiếp."
+    },
+    {
+      "id": "D2-05",
+      "material": true,
+      "status": "PASS",
+      "label": "SIMULATION",
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+        "start": 177,
+        "end": 191,
+        "quote": "hai tiệm còn kém một tiệm ba triệu sáu"
+      },
+      "oracle": [
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 157,
+          "end": 157,
+          "quote": "sẽ nâng từ chín lên mười triệu"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 167,
+          "end": 175,
+          "quote": "gạch bớt một gạch bên tiệm cũ"
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 7,
+          "end": 7,
+          "quote": "0,12 tiền công và 0,20 vật tư"
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 32,
+          "end": 38,
+          "quote": "B phải bỏ bốn buổi H"
+        },
+        {
+          "artifact_id": "research",
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860",
+          "start": 30,
+          "end": 30,
+          "quote": "không trừ lương hai lần"
+        }
+      ],
+      "reasoning": "S3-01, nhịp tính tiền. Một lượt góp 0,12 + 0,20 − 0,17 = 0,15. Chi tăng 4 + 7 + (10 − 9) = 12. Chỉ 112 − 40 = 72 lượt tăng ròng. Tín nhắc bốn sáng mất đi. Chênh 72 × 0,15 − 12 − 4 × 0,60 = −3,60, trùng B1 − A. Không trừ thêm giờ điều hành.",
+      "dependencies": [
+        "ledger",
+        "research",
+        "script"
+      ],
+      "required_action": "Nếu đổi lương, giờ, kỳ hay số lượt, tính lại mức bù và câu thoại ngay sau.",
+      "limitations": "Giả thiết Tín kín lịch, bên cũ chưa bù, các buổi mất không xếp lại. Không phải tiền mặt bị thiếu để trả lương."
+    },
+    {
+      "id": "D2-06",
+      "material": true,
+      "status": "PASS",
+      "label": "SIMULATION",
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+        "start": 191,
+        "end": 199,
+        "quote": "Mỗi tuần sáu xe. Anh có nhận được không?"
+      },
+      "oracle": [
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 17,
+          "end": 21,
+          "quote": "B · Tín phụ trách điểm mới|112"
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 36,
+          "end": 38,
+          "quote": "B2 · hai nơi cùng kín"
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 42,
+          "end": 44,
+          "quote": "phải lấp lại 24 lượt tại chỗ cũ để ngang A"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 177,
+          "end": 179,
+          "quote": "Cứ cho bên kia kín việc cả bốn tuần."
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 201,
+          "end": 209,
+          "quote": "Chú định tính mỗi ông mấy lần?"
+        },
+        {
+          "artifact_id": "research",
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860",
+          "start": 32,
+          "end": 32,
+          "quote": "Giờ trống chỉ tạo cơ hội, chưa tạo người mua."
+        }
+      ],
+      "reasoning": "S3-01, nhịp kiểm sổ. 3,60 / 0,15 = 24 lượt phải bù ở tiệm cũ, bình quân 6 mỗi tuần. Có thể nhận thêm 88 + 128 − (224 − 40) = 32 lượt, tức 8 mỗi tuần. Bù 23 / 24 / 25 / 32 lượt thì chênh −0,15 / 0 / +0,15 / +1,20. Duy loại các tên đã hẹn rồi mới tìm số từng từ chối. Không có cam kết đủ cầu.",
+      "dependencies": [
+        "ledger",
+        "research",
+        "script"
+      ],
+      "required_action": "Giữ cả điều kiện điểm mới, địa điểm bù và hành động lật sổ. Kiểm lại nếu lịch bị thay.",
+      "limitations": "Điểm mới phải kín theo giả định. B2 mất phần nhỉnh hơn nếu 8 giờ tái kiểm lấn đúng 8 giờ đã bán."
+    },
+    {
+      "id": "D2-07",
+      "material": true,
+      "status": "PASS",
+      "label": "SIMULATION",
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+        "start": 211,
+        "end": 217,
+        "quote": "Thế còn bên em, anh định cho em nhận xe như xe chị Hạnh vào hôm nào?"
+      },
+      "oracle": [
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 45,
+          "end": 49,
+          "quote": "Thế xe nào cần để lâu thì em để đâu anh?"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 255,
+          "end": 259,
+          "quote": "kéo cửa xuống là hết chỗ"
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 13,
+          "end": 28,
+          "quote": "B dành một chỗ tại điểm mới cho việc thường."
+        },
+        {
+          "artifact_id": "research",
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860",
+          "start": 34,
+          "end": 34,
+          "quote": "Một người có quyền bỏ vốn"
+        }
+      ],
+      "reasoning": "Ở B, Tín có 112 giờ thường, 40 giờ việc chung và 8 giờ dự phòng. Cả tám dòng lịch đều đủ 160 giờ mỗi người. Một ca bốn giờ chiếm chỗ duy nhất, lấn việc đã xếp. Quyền giữ sổ hẹn chưa tạo được một buổi trống.",
+      "dependencies": [
+        "ledger",
+        "research",
+        "script"
+      ],
+      "required_action": "Nếu dành ca riêng bên Tín, kiểm lại 112 lượt và mốc sáu lượt ở tiệm cũ.",
+      "limitations": "Xét lịch giả định đã ổn định. Không suy mọi tiệm nhỏ đều phải từ chối ca khó."
+    },
+    {
+      "id": "D2-08",
+      "material": true,
+      "status": "PASS",
+      "label": "SIMULATION",
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+        "start": 271,
+        "end": 277,
+        "quote": "Nếu khách hẹn riêng chịu để Tín xem xe"
+      },
+      "oracle": [
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 111,
+          "end": 117,
+          "quote": "bạn đang làm nốt chiếc thứ tư"
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 22,
+          "end": 26,
+          "quote": "C mỗi người một buổi khác ngày"
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 36,
+          "end": 39,
+          "quote": "C · chia buổi khó, khách đồng ý"
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 44,
+          "end": 44,
+          "quote": "có đủ bốn R thay thì giữ nguyên."
+        }
+      ],
+      "reasoning": "C giữ lương và đổi vai tại tiệm cũ, tách khỏi B. Bốn lượt × 0,15 = 0,60 bằng một buổi. Khi hai bên kín và khách đồng ý, A và C cùng 224 R, 8 H, cùng còn 21,40. Một khách từ chối và mất hẳn buổi sẽ làm giảm 0,60 nếu không có việc thay.",
+      "dependencies": [
+        "ledger",
+        "script"
+      ],
+      "required_action": "Giữ điều kiện khách chọn và phản vấn L275–281.",
+      "limitations": "Sáng chị Hạnh cho thấy có thể đổi thử một lần. Không bảo đảm các khách khác đồng ý."
+    },
+    {
+      "id": "D2-09",
+      "material": true,
+      "status": "PASS",
+      "label": "INTERPRETATION",
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+        "start": 299,
+        "end": 313,
+        "quote": "Gặp anh chứ. Anh nhận từ đầu mà."
+      },
+      "oracle": [
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 227,
+          "end": 241,
+          "quote": "Còn Tín sang thì cứ nhận những người mới đến"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 263,
+          "end": 269,
+          "quote": "theo từ đầu đến cuối"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 321,
+          "end": 327,
+          "quote": "Tháng Sáu em sang."
+        },
+        {
+          "artifact_id": "research",
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860",
+          "start": 36,
+          "end": 36,
+          "quote": "Không suy quản lý làm giảm hạnh phúc."
+        },
+        {
+          "artifact_id": "content_promise",
+          "sha256": "d75e6ad242d3c941aa2365ab00fecf549b09ddabc0def597a4f67f174a7099b5",
+          "start": 3,
+          "end": 3,
+          "quote": "Duy sẽ nhường cho Tín bao nhiêu phần"
+        }
+      ],
+      "reasoning": "Cuộc gọi ở L299 là cảnh Duy hình dung. Duy giữ quyền nhận khách quay lại. Tín có đề nghị ngang lương hiện tại, biết Vinh vẫn giữ khách quen và tự quyết định sau khi thương lượng. Lời tăng lương ở L157 chỉ thuộc phương án mở thêm.",
+      "dependencies": [
+        "content_promise",
+        "research",
+        "script"
+      ],
+      "required_action": "Giữ ranh giới giữa điều Duy tưởng tượng, điều Tín được hứa và điều cậu đã chọn.",
+      "limitations": "Giải thích lựa chọn trong truyện, không chẩn đoán người lao động."
+    },
+    {
+      "id": "D2-10",
+      "material": true,
+      "status": "PASS",
+      "label": "SIMULATION",
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+        "start": 351,
+        "end": 375,
+        "quote": "Thứ Sáu cuối cùng của tháng"
+      },
+      "oracle": [
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 321,
+          "end": 327,
+          "quote": "Em xin làm bên mình hết tháng này."
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 335,
+          "end": 347,
+          "quote": "Ai muốn ghé sau đó thì đã có bạn nhận tiếp."
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 39,
+          "end": 40,
+          "quote": "D · tạm làm một mình nếu kín"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 365,
+          "end": 375,
+          "quote": "thứ Hai em sang"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 375,
+          "end": 387,
+          "quote": "Thế để chị tìm hàng khác."
+        },
+        {
+          "artifact_id": "ledger",
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+          "start": 48,
+          "end": 48,
+          "quote": "Không gán mức chênh này cho tiền thực mất trong truyện."
+        }
+      ],
+      "reasoning": "Năm 2026, thứ Sáu cuối tháng Năm là 29/5, thứ Hai kế là 1/6, thứ Ba là 2/6. Tín bàn giao hẹn, Duy trả nốt công, người được mời làm thử đã từ chối. Khi làm một mình, Duy không thể nhận đồng thời khách vãng lai và ca đã hẹn. D chỉ mô phỏng trần 11,20.",
+      "dependencies": [
+        "ledger",
+        "script"
+      ],
+      "required_action": "Nếu dời tháng, so lại lịch bàn giao, người thay và hẹn đầu tháng Sáu.",
+      "limitations": "Không gán mức giảm mô hình 10,20 cho lần khách bỏ đi. Không ấn định ngày chính xác cho cảnh cuối."
+    },
+    {
+      "id": "D2-11",
+      "material": true,
+      "status": "PASS",
+      "label": "INTERPRETATION",
+      "locator": {
+        "artifact_id": "script",
+        "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+        "start": 429,
+        "end": 445,
+        "quote": "Đây, chú hỏi em ấy nhé."
+      },
+      "oracle": [
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 7,
+          "end": 19,
+          "quote": "Anh cho em hỏi người ta một tí được không?"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 361,
+          "end": 363,
+          "quote": "gạch chữ “giật” cả trên giấy lẫn trong sổ"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 405,
+          "end": 423,
+          "quote": "Cô gật đầu."
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 425,
+          "end": 429,
+          "quote": "Chưa biết bên ấy ai giữ sổ hẹn"
+        },
+        {
+          "artifact_id": "title",
+          "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae",
+          "start": 1,
+          "end": 1,
+          "quote": "Cho tôi gặp thợ Tín"
+        },
+        {
+          "artifact_id": "research",
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860",
+          "start": 26,
+          "end": 26,
+          "quote": "không suy người hỏi tên sẽ mua."
+        }
+      ],
+      "reasoning": "Duy từng muốn hỏi thẳng khách. Bác Tuấn cho thấy lời kể có thể bị ghi sai. Sau khi cô gái xin thêm một nơi và đồng ý cho liên hệ, Duy gọi qua cửa hàng. Anh đưa máy thay vì kể hộ. Người con tự chọn điểm bắt đầu. Cuộc gọi chưa chốt một lịch hẹn hay khoản thu nào cho Tín.",
+      "dependencies": [
+        "research",
+        "script",
+        "title"
+      ],
+      "required_action": "Giữ câu cuối mở và quyền kể của khách.",
+      "limitations": "Chưa nghe lời người mẹ, không xác nhận nguyên nhân, kết quả sửa hay việc Tín trở về."
+    }
+  ],
+  "coverage": {
+    "integrity": {
+      "status": "ASSESSED",
+      "rationale": "Đã kiểm diễn biến và cam kết trong toàn D2, tính lại bằng đồng và đối chiếu bảng giờ, ngày cùng phạm vi S1. S3-01 đã được đọc lại trong mạch L167–217 và L271–277.",
+      "evidence": [
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 129,
+          "end": 149,
+          "quote": "Hôm ấy chị đi xe cô em gái."
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 177,
+          "end": 191,
+          "quote": "hai tiệm còn kém một tiệm ba triệu sáu"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 191,
+          "end": 199,
+          "quote": "Mỗi tuần sáu xe. Anh có nhận được không?"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 271,
+          "end": 277,
+          "quote": "Nếu khách hẹn riêng chịu để Tín xem xe"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 351,
+          "end": 375,
+          "quote": "Thứ Sáu cuối cùng của tháng"
+        },
+        {
+          "artifact_id": "script",
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+          "start": 429,
+          "end": 445,
+          "quote": "Đây, chú hỏi em ấy nhé."
+        }
+      ],
+      "modality": "text"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "packet_sha256": "606e329aefae6eaf037c075c38ebf9946d2f92b846cd667a79656cf734788b3a",
+  "actor_id": "author",
+  "execution_id": "01a2699c-c510-7261-a460-c9a063490c56",
+  "role": "S4",
+  "mode": "self_review",
+  "format": "yciel.execution/1",
+  "review_sha256": "64b4af68fa66a7ded684b80bb8514689f8b82ebaa009f90cece04e9b6779181f",
+  "raw_sha256": "b268d03859d5d2c49bde6d352ffd58cd1b254005c70c988ef1f1c14a2bf476f9",
+  "method": "Tác giả tự kiểm trên sáu đầu vào P2 bằng đọc văn bản và đối chiếu mô hình. Lượt 01a2697f-c12d-7320-885f-557b2f14220a đã để lại d2-checks, dù trạng thái lượt là failed. Lượt 01a2699c-c510-7261-a460-c9a063490c56 tiếp tục, tính lại, so đoạn sửa với D1, kiểm các trích dẫn và hoàn tất S4. Chuẩn hóa từ raw bằng cách thêm format, mở rộng dải đọc, gắn hash P2 cho từng trích dẫn theo đầu vào và ghi hình thức text. Không gọi reviewer riêng.",
+  "evidence_reference": "NarrativeLab thread 01a2689d-8ef3-7e40-88a4-5a1d1243e56e · FLAGSHIP-019 evidence/d2-checks.json SHA-256 db2e16c425ced4d22a06e49bb07e2b6b3ec77defa4c78c660a13cac3486b382b · P2 FLAGSHIP-019-P2"
+}

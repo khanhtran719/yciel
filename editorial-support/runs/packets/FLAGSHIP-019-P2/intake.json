@@ -1,0 +1,42 @@
+{
+  "format": "yciel.intake/2",
+  "project_id": "FLAGSHIP-019",
+  "script_id": "draft",
+  "version": "D2",
+  "author_id": "author",
+  "mode": "live",
+  "permission": {
+    "scope": "local_editorial_review",
+    "basis": "owner_authorized",
+    "note": "Ngày 12/12/2026, chủ dự án giao triển khai Stage D sau Stage C tại 6f8a35a, gồm phối hợp YCIEL trên D2. Chỉ dùng nội bộ cục bộ, dừng trước quyết định G5. Các điểm dừng trước đó trong brief dành cho giai đoạn cũ."
+  },
+  "stage": "final_integrity",
+  "review_scope": "S4 tự kiểm của tác giả trên D2 toàn văn. Kiểm các mốc thời gian, quyền biết và quyết định, phạm vi hư cấu và nguồn, giả định kinh tế bốn tuần, sức chứa và giới hạn. Kiểm lại S3-01 ở D2 L177–207 trong mạch L167–217, cùng M1–M3 và đổi lịch L271–277. Không lặp S3 hoặc cấp gate bên YCIEL.",
+  "content_promise": "Duy muốn trở thành người đầu tiên những tiệm khác gọi sang nhờ mình xem một chiếc xe họ đã bí. Khi cơ hội mở tiệm thứ hai đến, anh phát hiện người đáng gọi nhất có thể là cậu thợ do chính anh dạy.\n\nDuy sẽ nhường cho Tín bao nhiêu phần của cái nghề mà anh đã mất bao năm mới được quyền chọn?\n\nNgười nghe dự kiến là người Việt từng phải chọn giữa làm giỏi một việc và tiến lên một vị trí được coi là tốt hơn. Đây là giả thuyết về sự quan tâm, không có dữ liệu khán giả. Câu chuyện cho họ sống qua cảm giác vừa hãnh diện vừa khó chịu khi người mình dạy được khách nhớ tên. Họ sẽ thấy vì sao mở thêm một cửa vẫn có thể để trống chỗ ở cửa cũ, và vì sao hai lịch làm ra số tiền ngang nhau lại không dễ đổi cho nhau. Không hứa dạy mở tiệm, tìm bệnh xe, tính mức lãi hay tìm một cách sống đúng cho mọi người.",
+  "source_limitations": [
+    "Hư cấu tại Hà Nội tháng 3–6/2026. Không xác nhận thực địa hoặc đại diện thị trường. Tư liệu xưởng ô tô nước ngoài chỉ gợi cơ chế.",
+    "Số liệu và giao dịch mô phỏng. Không suy lãi thực, kết luận pháp lý hay hướng dẫn kỹ thuật.",
+    "Thời lượng chỉ ước tính. Chưa có dữ liệu khán giả, audio hoặc thumbnail."
+  ],
+  "script": "draft-d2.md",
+  "script_sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+  "brief": "brief-v2.json",
+  "title": "d1-title.txt",
+  "thumbnail": {
+    "kind": "none",
+    "path": null,
+    "inspection_available": false
+  },
+  "evidence": {
+    "research": {
+      "path": "research.md",
+      "label": "INTERPRETATION",
+      "provenance": "S1 FLAGSHIP-019 v1, sổ nguồn S01–S08 và tổng hợp F01–F07 có giới hạn riêng."
+    },
+    "ledger": {
+      "path": "economic-model.md",
+      "label": "SIMULATION",
+      "provenance": "FLAGSHIP-019 M1–M5 v1, giả định và phép tính theo kỳ bốn tuần."
+    }
+  }
+}

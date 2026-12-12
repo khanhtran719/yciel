@@ -1,0 +1,22 @@
+{
+  "packet_id": "FLAGSHIP-019-P2",
+  "packet_sha256": "606e329aefae6eaf037c075c38ebf9946d2f92b846cd667a79656cf734788b3a",
+  "reviews": {
+    "S4": {
+      "id": "FLAGSHIP-019-S4",
+      "sha256": "d383b607dda9a4f480f008c1ba09dbdff0d113d305e0d7118f6e0182620d2238"
+    }
+  },
+  "prior_report": {
+    "id": "FLAGSHIP-019-DRAFT",
+    "sha256": "b595c805b06fd559301f1c19a3c49b3ed2777e8d38bce6823c9e9f5611436741"
+  },
+  "format": "yciel.report/1",
+  "id": "FLAGSHIP-019-FINAL",
+  "created_at": "2026-12-12T09:49:57.945146+00:00",
+  "files": {
+    "revision.json": "e6482c68a3ea5788855633a1edabdab16187d59d6335268218ca83c303d6f816",
+    "report.json": "be1b767ec1102d33466c53f4b2de20e23559bcfb950b36a53398a52f13d2357d",
+    "report.md": "4a0ed8c60169a58937b8497920a31e42a35c797885302df0d53503509b08ccc9"
+  }
+}
